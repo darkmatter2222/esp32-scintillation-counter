@@ -94,7 +94,7 @@ void app_main(void) {
     ESP_ERROR_CHECK(pcnt_unit_add_watch_point(unit,-30000));
     // No unqualified glitch filter: it could reject valid short scintillator pulses.
     ESP_ERROR_CHECK(pcnt_unit_enable(unit)); ESP_ERROR_CHECK(pcnt_unit_clear_count(unit)); ESP_ERROR_CHECK(pcnt_unit_start(unit));
-    i2c_config_t ic={.mode=I2C_MODE_MASTER,.sda_io_num=SDA,.scl_io_num=SCL,.sda_pullup_en=GPIO_PULLUP_ENABLE,.scl_pullup_en=GPIO_PULLUP_ENABLE,.master.clk_speed=100000};
+    i2c_config_t ic={.mode=I2C_MODE_MASTER,.sda_io_num=SDA,.scl_io_num=SCL,.sda_pullup_en=GPIO_PULLUP_DISABLE,.scl_pullup_en=GPIO_PULLUP_DISABLE,.master.clk_speed=100000};
     ESP_ERROR_CHECK(i2c_param_config(I2C_NUM_0,&ic)); ESP_ERROR_CHECK(i2c_driver_install(I2C_NUM_0,I2C_MODE_MASTER,0,0,0));
     rates_t rates={0}; rates_push(&rates,0,esp_timer_get_time());
     uint32_t before=0; bool display=false; TickType_t wake=xTaskGetTickCount();

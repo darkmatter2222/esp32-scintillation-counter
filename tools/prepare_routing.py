@@ -20,13 +20,13 @@ for name in ['analog','digital']:
   track('FB',[(60.8625,13.05),(59,13.05),(58,12.05),(55.175,12.05),(55.175,14)])
   track('FB',[(55.175,14),(51.825,14)])
   # Sensor access vias outside package outline: no exposed copper under paddle.
-  track('RAW',[(25.2,26.1),(25.2,27.1)],p.F_Cu);via('RAW',25.2,27.1)
+  track('RAW',[(25.15,26.0),(25.2,27.1)],p.F_Cu);via('RAW',25.2,27.1)
   track('RAW',[(25.2,27.1),(25.2,28),(27.825,28),(27.825,27)])
   track('RAW',[(25.2,27.1),(24.6,26.5),(24.6,25.775),(23.825,25)])
   track('SENSE',[(22.175,25),(21,25),(20.05,25.95),(19.1375,25.95)])
   track('SENSE',[(21,25),(21,22),(20.6,21.6),(20.6,19)])
   track('SENSE',[(20.6,19),(17.4,19)])
-  track('BIAS',[(30.8,19.9),(30.8,18.9)],p.F_Cu);via('BIAS',30.8,18.9)
+  track('BIAS',[(30.85,20.0),(30.8,18.9)],p.F_Cu);via('BIAS',30.8,18.9)
   # F.Cu keepout over center paddle; vias kept clear of full package by rule area.
   for layer,lo,hi,notracks in [(p.F_Cu,(25.9,20.9),(30.1,25.1),True)]:
    z=p.ZONE(b);z.SetLayer(layer);z.SetIsRuleArea(True);z.SetDoNotAllowTracks(notracks);z.SetDoNotAllowVias(True);z.SetDoNotAllowCopperPour(True);o=z.Outline();o.NewOutline()

@@ -20,6 +20,8 @@ Hardware PCNT counts rising EVENT edges on GPIO2 continuously while the screen u
 
 GPIO1 / ADC1 CH0 monitors Rev B bias. Sixteen readings are averaged using ESP32 ADC curve-fitting calibration; the divider/loading factor is 11.11. Missing calibration or ADC read failure shows an error. Bias outside 25.0–28.6 V shows `BIAS ERROR` and suppresses CPS/CPM. Each fault restarts the minute window. This does not detect an open EVENT wire, a stuck comparator or an optically defective crystal/sensor with normal bias. The independent analog OVP circuit operates without firmware.
 
+Internal MCU I²C pullups are disabled; board pullups use the current-limited OLED rail to reduce back-powering during a branch fault.
+
 OLED write failures time out and are retried while PCNT keeps counting. Wi-Fi and Bluetooth are not initialized. USB serial diagnostics report count total, rates/window length, display state, bias and health. The total restarts after a bias fault; no persistent log is stored.
 
 Host tests:
