@@ -1,0 +1,9 @@
+Ref,Description,Candidate MPN,Footprint,Qty,Side,Material allowance USD,Mount
+U1,XIAO ESP32S3,113991114,Draft:XIAO,1,front,7.49,factory-fit
+F1,100mA hold PTC,1206L010YR,Fuse:Fuse_1206_3216Metric,1,front,0.45,factory-fit
+J1,ANALOG link,B5B-PH-SM4-TB(LF)(SN),Connector_JST:JST_PH_B5B-PH-SM4-TB_1x05-1MP_P2.00mm_Vertical,1,front,0.85,factory-fit
+R1,1k,RC0603FR-071KL,Resistor_SMD:R_0603_1608Metric,1,front,0.04,factory-fit
+R2,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1,front,0.04,factory-fit
+TP1,GPIO2,PCB copper,TestPoint:TestPoint_Pad_D1.5mm,1,front,0.00,copper only
+TP2,HEAD_5V,PCB copper,TestPoint:TestPoint_Pad_D1.5mm,1,front,0.00,copper only
+TP3,GND,PCB copper,TestPoint:TestPoint_Pad_D1.5mm,1,front,0.00,copper only

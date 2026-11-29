@@ -1,19 +1,17 @@
 # ESP32 scintillation counter
 
-A modular gamma counter for measuring changes in counts per second (CPS). The proposed instrument pairs a sealed Ø25 × 25 mm NaI(Tl) crystal and a silicon photomultiplier (SiPM) with a USB-powered ESP32-S3 controller for Wi-Fi and Bluetooth Low Energy readout.
+A portable gross-gamma counter for locating elevated radiation by comparing local counts per second. A sealed scintillator couples to a factory-mounted SiPM on the **analog board**. The **digital board** supplies power and sends counts from an ESP32-S3 over USB, Wi-Fi or Bluetooth LE.
 
-**v0.1 · Design baseline.** The hardware, firmware and fabrication outputs are planned. The material estimate is about $157 for one hand-assembled prototype. Sensitivity and maximum count rate await measurement.
+**v0.2 · Revision A, draft 1.** Both boards have editable component-level schematics, component placement and priced candidate BOMs. Copper routing, firmware and prototype measurements are pending. Use this release for design review.
 
-| Start here | Contents |
-|---|---|
-| [Architecture](docs/architecture.md) | Optical stack, board partition and electrical interface |
-| [Hardware](hardware/README.md) | Editable circuit diagrams, board layouts and enclosure work |
-| [Bill of materials](bom/README.md) | Cost assumptions and downloadable CSV |
-| [Firmware](firmware/README.md) | Counter and telemetry scope |
-| [Validation](docs/validation.md) | Count-rate, sensitivity and noise tests |
-| [References](docs/references.md) | Open designs, suppliers and technical documentation |
-| [PDF exports](docs/pdf/README.md) | Revision-matched drawings and reports |
-| [Manufacturing](manufacturing/pcbway/README.md) | PCBWay package contents and naming |
-| [Release history](CHANGELOG.md) | Version notes and artifact status |
+![Optical head and board faces](docs/figures/assembly-revA.png)
 
-See [AGENTS.md](AGENTS.md) for repository conventions and the [release guide](docs/releases.md) for the distinction between a project release and a board revision.
+| Artifact | Analog board | Digital board |
+|---|---|---|
+| Editable KiCad project | [Analog CAD](hardware/analog) | [Digital CAD](hardware/digital) |
+| Circuit drawing | [Analog PDF](docs/pdf/analog-revA-draft1.pdf) | [Digital PDF](docs/pdf/digital-revA-draft1.pdf) |
+| Parts and unit allowances | [Analog BOM](bom/revA-analog.csv) | [Digital BOM](bom/revA-digital.csv) |
+
+[Design and pinout](docs/architecture.md) · [Complete budget](bom/README.md) · [Factory and owner assembly](manufacturing/pcbway/revA-draft1.md) · [Measurement plan](docs/validation.md) · [Engineering references](docs/references.md)
+
+[History](CHANGELOG.md) · [Release guide](docs/releases.md) · [Contributor guide](AGENTS.md)

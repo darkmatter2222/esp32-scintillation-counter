@@ -15,3 +15,10 @@
 | [IAEA Technical Reports Series 423](https://www-pub.iaea.org/MTCD/Publications/PDF/TRS423_web.pdf) | Dead-time models |
 
 These external projects retain their own licenses. Consult the original revision and license when adapting a circuit or layout.
+
+### Revision A component and assembly sources
+
+- [onsemi MicroC-series data sheet](https://www.onsemi.com/pdf/datasheet/microc-series-d.pdf), page 10 for the 6 mm SMT pinout and paddle treatment.
+- [Seeed module pinout](https://wiki.seeedstudio.com/xiao_esp32s3_pin_multiplexing/) and [XIAO mechanical and land-pattern sources](https://github.com/Seeed-Studio/OSHW-XIAO-Series).
+- [MAX5026 boost](https://www.analog.com/en/products/max5026.html), [TLV755P LDO](https://www.ti.com/product/TLV755P), [TLV3201 comparator](https://www.ti.com/product/TLV3201).
+- [PCBWay assembly capabilities](https://www.pcbway.com/assembly-capabilities.html) and [turnkey services](https://www.pcbway.com/pcb-assembly.html). Request specific terms for optical-sensor handling, programming and functional test.

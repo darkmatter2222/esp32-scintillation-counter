@@ -1,7 +1,17 @@
-# Bill of materials
+# Revision A budget
 
-[Prototype budget (CSV)](prototype-budget.csv) estimates one hand-assembled, USB-powered detector at **$156.74**. The Ø25 × 40 mm alternative totals **$189.74**. The earlier $154.25 estimate used a $5 Pico 2; the $7.49 XIAO adds $2.49 and includes an antenna.
+One USB-powered finished detector, in USD. These are planning allowances for one unit before shipping and tax. Unit allowances for electronic parts are provisional until a contract-assembler quote confirms source, MOQ and attrition. The v0.1 historical budget remains in [prototype-budget.csv](prototype-budget.csv).
 
-Board-part rows use historical reference-design costs. The PCB and wiring allowances carry forward from the original budget and need quotes for the integrated head and keyed harness. The optical allowance purchases a full tube. Shipping, tax, tools, minimum orders and paid assembly are excluded. See [supplier links](../docs/references.md).
+| Item | Estimated USD |
+|---|---:|
+| [Analog board fitted parts](revA-analog.csv), including $24.25 SiPM | 35.34 |
+| [Digital board fitted parts](revA-digital.csv), including $7.49 XIAO | 8.87 |
+| Sealed Ø25 × 40 mm NaI(Tl) crystal | 106.50 |
+| Bare PCBs, combined allowance | 20.00 |
+| Precrimped harness, two PHR-5 housings and four populated straight-through circuits | 4.00 |
+| Optical coupling compound, full-tube allowance | 20.00 |
+| Light seal, cradle, fasteners and reflector allowance | 8.00 |
+| USB data/power cable | 5.00 |
+| **Planning total before paid assembly** | **207.71** |
 
-When schematics exist, add per-board assembly BOMs with reference designators, quantity, manufacturer, orderable part number and fitted/DNP status. The budget CSV is a cost model only.
+Using a Ø25 × 25 mm crystal at $73.50 brings the total to **$174.71**. The quoted deliverable should be two fully populated boards, preflashed and function-tested, plus a finished cable. Add PCBWay setup/stencils, double-sided placement, testing, programming, any excess purchased parts, freight and tax. The delivered turnkey price is open. The copper test pads in the board BOMs have zero component cost. Do not duplicate the XIAO's onboard USB and radio parts in the order.

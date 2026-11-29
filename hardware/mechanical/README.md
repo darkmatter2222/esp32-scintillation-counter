@@ -1,3 +1,3 @@
 # Mechanical design
 
-Future source CAD and print exports for the light-tight optical head, strain-relieved harness and controller enclosure belong here. Confirm crystal-can and optical-window dimensions against the purchased part before sizing the cradle.
+The [placement overview](../../docs/figures/assembly-revA.png) shows the optical window, connector and enclosure attachment holes. Use an opaque cradle, a removable light-tight cover and compliant axial retention. Support the sealed can and the PCB independently so plug insertion cannot load the optical window. Verify the external can diameter and window recess first. Printable enclosure CAD is pending.

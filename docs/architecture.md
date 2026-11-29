@@ -1,24 +1,33 @@
-# Detector architecture
+# Revision A, draft 1
 
-The measurement is gross event counts over elapsed time. Pulse height and isotope identification are outside the v0.1 baseline.
+The survey candidate uses a sealed Ø25 × 40 mm NaI(Tl) crystal, with Ø25 × 25 mm as the lower-cost alternative. The additional 15 mm adds 60% active volume at the same face diameter. Actual gain in net counts depends on gamma energy, angle, light collection and threshold. A larger face or multiple sensors remains an option if the first head falls short in side-by-side tests.
 
-| Location | Proposed construction |
-|---|---|
-| Optical head | Sealed Ø25 × 25 mm NaI(Tl) can with a glass window. Center one onsemi MICROFC-60035-SMT-TR (6 × 6 mm) on a thin, bubble-free coupling layer. Independently support the can and PCB inside an opaque cradle. |
-| Detector PCB, crystal side | SiPM facing the optical window. Leave clearance around the window and keep light from the controller LEDs out of the head. |
-| Detector PCB, reverse side | Put the analog input, bias filter and temperature compensation near the SiPM. Provide adjustable bias and threshold, comparator and a local raw-pulse test pad. Keep switching circuitry toward the edge and support the keyed connector mechanically. |
-| Controller | A Seeed XIAO ESP32S3 Standard serves as the main power and digital board for the first prototype. USB-C supplies power. Keep its antenna away from the detector input. |
+### Analog board
 
-### Head interface
+The front carries U3, an onsemi 6 × 6 mm SiPM. Its anode (1) produces a positive voltage across the 100 Ω load R5. The fast terminal (2) is unused. The cathode (3) receives filtered positive bias. Solder pin 4, leave it floating electrically, and leave the center paddle bare per onsemi. The first-pass land pattern uses four 1.8 mm square corner pads at 6.2 mm pitch from the open carrier as a starting point. Verify against the manufacturer's assembly CAD before layout release.
 
-| Signal | Direction | Function |
-|---|---|---|
-| 3.3 V | Controller to head | Head supply. Generate and filter the roughly 30 V SiPM bias locally. |
-| GND | Shared | Supply return and event signal reference |
-| EVENT | Head to controller | Active-high 3.3 V logic. Count rising edges in the ESP32-S3 hardware pulse counter. |
+On the reverse, R6 and D3/D4 limit comparator input excursions. U4 compares the signal against RV1's filtered threshold (nominal adjustment 0–97 mV). Its active-high output drives EVENT through 100 Ω. The load is a deliberate speed/light-threshold tradeoff: the specified 3.4 nF sensor capacitance and 100 Ω give a rough 0.34 µs RC scale. The scintillator decay, optical coupling, threshold, pulse size and comparator recovery determine actual two-pulse resolution. Characterize small pulses before deciding whether to add gain or reduce load resistance.
 
-Connector series, physical pin order, GPIO assignment, power budget, pulse width and board dimensions are open design decisions. The proposed head combines functions from the MicroFC carrier and Mini-SiD on a single PCB. Their published Gerbers describe separate designs.
+Keyed harness power passes through reverse-blocking D1 and a dedicated 3.3 V LDO. U2, L1 and D2 form a boost converter. The divider sets approximately 26.7 V at 25 °C using 1.25 × [1 + 205k / (8.66k + (1.62k ∥ 10k))]. TH1 sits behind the sensor to give the bias a positive temperature coefficient. Verify the actual bias, gain drift, ripple, startup overshoot and component tolerance across the operating temperature range before fitting a sensor to an engineering sample. R4/C5 filter the cathode rail. Keep the boost switching loop compact and distant from RAW; route the high-impedance feedback trace away from EVENT. The raw-pulse pad is for bench probing.
 
-### Alternatives considered
+### Digital board
 
-A sealed Ø25 × 40 mm NaI(Tl) crystal adds $33 and 60% active volume with the same nominal face diameter. A Ø50 × 50 mm crystal gives more area, but a single 6 mm sensor covers only about 1.8% of that face. Light collection and threshold need separate evaluation. BC412 plastic is a lower-cost candidate with no matched sensitivity measurement for the proposed sensor. See the [benchmarks](validation.md) and [source index](references.md).
+Factory-mount the standard XIAO, including its USB-C socket. USB VBUS feeds the analog harness through a 100 mA hold resettable fuse. USB is the only external power inlet. EVENT enters through a 1 kΩ series resistor and has a 100 kΩ pulldown on the GPIO side. The XIAO firmware will route D1/GPIO2 to its PCNT input. Fit the included antenna outside the crystal-can shadow and away from the analog head.
+
+### J1 on both boards
+
+JST PH five-position, keyed, straight-through. Numbers are connector cavity numbers. Follow the molded pin-1 mark and continuity test; wire colors are supplier dependent.
+
+| Pin | Signal | Function |
+|---:|---|---|
+| 1 | GND | Power return |
+| 2 | HEAD_5V | Fused USB supply to analog board |
+| 3 | EVENT | Analog to digital; nominal 3.3 V active high |
+| 4 | NC | Vacant on both ends |
+| 5 | GND | Additional return |
+
+This replaces v0.1's three-wire 3.3 V proposal. With the entire cavity order mirrored, power faces an empty contact and the center signal retains its position. The fuse covers the head branch, and D1 blocks a reversed supply applied at its input. Arbitrary cross-wired cables and excessive input voltage remain outside the design. Validate fault behavior on a current-limited fixture.
+
+### Layout status
+
+The analog outline is 65 × 48 mm, with the SiPM alone on the crystal face. The digital outline is 52 × 40 mm. Both have four M3 clearance holes. The board files contain placed footprints and schematic nets. Plan four layers for analog routing with a continuous ground return. Final stackup, return current paths, assembly clearances and enclosure geometry remain open.
