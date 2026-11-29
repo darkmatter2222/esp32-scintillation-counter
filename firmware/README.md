@@ -1,46 +1,34 @@
-# USB-powered CPS / CPM prototype firmware
+# Rev B counter firmware
 
-ESP-IDF application for the standard XIAO ESP32-S3. **Engineering prototype; not hardware-qualified.** No Wi-Fi/Bluetooth initialization, battery code or user buttons. USB host connection is not required to start. Flashing still requires a data-capable cable and the XIAO service boot procedure if automatic download fails.
+Target: factory-mounted **Seeed XIAO ESP32S3**, 8 MB flash, ESP-IDF 5.5.0 via pinned PlatformIO `espressif32@6.12.0`. The same USB-C port supplies power and programs it. No battery or external programmer is required for normal upload. The XIAO's onboard BOOT/RESET controls remain available for recovery inside the enclosure; no additional user buttons are fitted.
 
-| Connection | GPIO / supply |
-|---|---|
-| EVENT, XIAO D1 | GPIO2, 3.3 V rising pulses |
-| OLED SDA, D4 | GPIO5 |
-| OLED SCL, D5 | GPIO6 |
-| OLED VCC | XIAO regulated 3.3 V |
-| OLED GND | Common ground |
+[Download the compiled engineering firmware](dist/revB-firmware.zip), including verified flash offsets and hashes, or build from source.
 
-J2 order is **GND, 3V3, SCL, SDA**, pins 1–4. No 5 V logic. Actual header orientation and enclosure have not been qualified. Screen is an owner-supplied SSD1306 128×64; firmware tries 0x3C then 0x3D. An ACK does not identify the controller. Verify with the owner's actual module.
+Install PlatformIO Core 6.1.18 on a computer, connect a **data-capable** USB cable, then from this repository:
 
-The PCNT peripheral counts continuously while the OLED transfers. Driver accumulation extends hardware limit crossings. Unsigned delta extraction extends the 32-bit accumulated count into a 64-bit lifetime total; samples must occur before a full 32-bit wrap. Toolchain uses `-fwrapv`; inspect driver build flags and test the signed boundary on target. No clear/reset is performed during normal sampling and no unqualified pulse-width filter is enabled.
-
-CPS uses measured elapsed microseconds, sampled approximately once per second. CPM is actual counts in the latest 60 sampling intervals (nominally 60 seconds), not CPS multiplied by 60; startup displays `---` until the window fills. Scheduling stalls can lengthen this window; USB diagnostics explicitly report its duration. This is not an exact timestamp-per-event 60-second gate. The detector's valid rate ceiling is unknown. Software does not apply an assumed dead-time correction or infer dose.
-
-I2C operations have timeouts; display failure is logged and retried next sample while hardware counting continues. No synthetic events are added. A disconnected head can still appear as zero because the hardware provides no presence/bias telemetry. No claim of self-test or detector-health certification is made.
-
-## Build and flash
-
-Install PlatformIO Core, then from repository root:
-
-```
-python -m platformio run -d firmware
-python -m platformio run -d firmware -t upload
-python -m platformio device monitor -b 115200
+```sh
+pio run -d firmware
+pio run -d firmware -t upload
+pio device monitor -b 115200
 ```
 
-Platform pinned to espressif32 6.12.0 with ESP-IDF. The first build downloads compiler and framework packages. Upload uses generated bootloader, partition table and application offsets. Do not write an application-only binary at address zero. If required, use the module's BOOT/RESET service buttons as documented by Seeed; there are no operating controls in the application.
+If automatic upload fails, use Seeed's documented BOOT/RESET recovery sequence. After flashing, disconnect the computer and use a compliant 5 V USB wall supply. Firmware does not wait for USB enumeration. Charging-only cables supply power but cannot flash firmware.
 
-## Tests
+The OLED is nominal SSD1306 128 × 64, I²C 0x3C or 0x3D, GPIO5 SDA / GPIO6 SCL, 100 kHz, 3.3 V. A visually similar SH1106 display needs a different driver and must not be assumed compatible. Factory fitting the female socket does not include the owner-supplied display.
 
-```
+Hardware PCNT counts rising EVENT edges on GPIO2 continuously while the screen updates once per second. CPS uses actual elapsed sample time. CPM displays counts in the last 60 sample intervals (nominally 60 seconds); startup shows dashes until a complete window exists. The console records actual window microseconds. No unqualified pulse-width filter, dead-time correction, energy spectrum or dose conversion is applied. PCNT overflow watchpoints extend the counter; host tests cover unsigned wrap and 64-bit totals. The maximum reliable pulse rate/width and analog pileup limit must be measured.
+
+GPIO1 / ADC1 CH0 monitors Rev B bias. Sixteen readings are averaged using ESP32 ADC curve-fitting calibration; the divider/loading factor is 11.11. Missing calibration or ADC read failure shows an error. Bias outside 25.0–28.6 V shows `BIAS ERROR` and suppresses CPS/CPM. Each fault restarts the minute window. This does not detect an open EVENT wire, a stuck comparator or an optically defective crystal/sensor with normal bias. The independent analog OVP circuit operates without firmware.
+
+OLED write failures time out and are retried while PCNT keeps counting. Wi-Fi and Bluetooth are not initialized. USB serial diagnostics report count total, rates/window length, display state, bias and health. The total restarts after a bias fault; no persistent log is stored.
+
+Host tests:
+
+```sh
 cc -std=c11 -Wall -Wextra -Werror -Ifirmware/include firmware/test/rates_test.c -o /tmp/rates_test
 /tmp/rates_test
+cc -std=c11 -Wall -Wextra -Werror -Ifirmware/include firmware/test/health_test.c -o /tmp/health_test
+/tmp/health_test
 ```
 
-Host tests passed on 29 November 2026. Target build and physical validation are separate; consult the audit and CI results. Required target tests include PCNT hardware limit crossing, 32-bit accumulation wrap, sustained pulse rate, missing/stuck OLED, USB disconnected and prolonged operation. Maximum safe rate and analog threshold are not established.
-
-## Verified target build
-
-[GitHub build 46289407996](https://github.com/darkmatter2222/esp32-scintillation-counter/actions/runs/46289407996) passed on 29 November 2026 for source `75db320ad0a514d49dfaf228c3bc106fa439d9d8`, PlatformIO 6.1.18 / Espressif32 6.12.0 / ESP-IDF 5.5.0. Host tests passed in the same run. Application uses 13,992 bytes static RAM and 237,845 bytes flash according to the build report; runtime heap/stack headroom is not measured.
-
-The run provides the artifact `prototype-firmware-not-hardware-qualified` (ID 15321795574), SHA-256 `96c219e84a2724aaa4b930dbd4f8e8578b90709a5534407c291892920003186a`. It contains build outputs, not a hardware acceptance certificate. Prefer the PlatformIO upload command above to apply correct offsets. No target board has been flashed or tested.
+See [verification status](../verification/revB/README.md) and [unperformed hardware tests](../docs/revB-readiness.md). Compile success is not a hardware test. Rev B firmware expects the new pin-4 bias monitor and will show an error on a Rev A head.

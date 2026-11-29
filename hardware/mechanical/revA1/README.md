@@ -1,3 +1,5 @@
+> Historical Rev A/A1 snapshot. Superseded for current work by Rev B; see the root README.
+
 # Optical head and enclosure · Rev A1 fit study
 
 ![Assembled detector](../../../docs/figures/mechanical/assembled.jpg)

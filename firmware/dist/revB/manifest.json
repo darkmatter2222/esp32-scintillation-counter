@@ -1,0 +1,28 @@
+{
+  "chip": "esp32s3",
+  "flash_settings": {
+    "flash_mode": "dio",
+    "flash_size": "8MB",
+    "flash_freq": "80m"
+  },
+  "flash_files": {
+    "0x0": "bootloader.bin",
+    "0x8000": "partitions.bin",
+    "0x10000": "firmware.bin"
+  },
+  "sha256": {
+    "partitions.bin": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+    "bootloader.bin": "ec5e1acacc7b8f99ea4b8650ae5c2e61260972cf66137da4bb67e81f5ec4e4fa",
+    "firmware.bin": "0398e70acf797c140950ac93bb7f9231c0133bf9c6fe6bcc4c397ddcb380921d"
+  },
+  "source_sha256": {
+    "firmware/CMakeLists.txt": "7a1b91296bbe601290de99f55019d8fb54f11a54fa4312ed754ffe3e0de518cc",
+    "firmware/include/health.h": "37432e5a6b01ae956103a8a5f304168b7b482dec458eba17bd1b2fee2c3ba2fb",
+    "firmware/include/rates.h": "55b9039a3d42a4d8d698282a71521efb1a0ea92dc5c6b724bc277de92fb333d8",
+    "firmware/platformio.ini": "05dc16574a832baef4f87780677967955c86f13e65a2f045868b89bc43ec9b30",
+    "firmware/src/CMakeLists.txt": "92e93a7ced8c8de2037391e0244595e3af5108bf96ccbc1008cc270db602f09f",
+    "firmware/src/main.c": "1e49313af7b64728b4da5f68d931f23c229f89fea4b9b00869a075c0dd30d8b8",
+    "firmware/test/health_test.c": "cf0f36dfae32e59f17f9fcec9d849d907465cfd12ea5bcb98f529103a66831d3",
+    "firmware/test/rates_test.c": "6c0d8a8b83debd9a8f371cab86b841fcc5fcc6d5caf851fa779db6a3c353bb11"
+  }
+}

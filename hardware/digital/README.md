@@ -1,5 +1,9 @@
-# Digital board · rev A draft 1
+# Rev B digital board
 
-Open digital.kicad_pro. U1 is the factory-soldered XIAO ESP32S3 Standard. Its 14 perimeter contacts follow the Seeed Standard module's land coordinates. Confirm underside-pad isolation, antenna cable routing, connector overhang and access to boot/reset buttons before signoff. The factory supplies a mated cable. See [the harness specification](../../docs/architecture.md).
+60 × 60 mm, four-layer carrier for a factory-mounted Seeed XIAO ESP32S3 (113991114). Its existing USB-C port provides power and firmware access. No second USB connector or battery is required. The carrier adds detector and OLED branch current limiting, EVENT conditioning, ADC bias monitoring and the populated female OLED socket.
 
-J2 now adds an owner-supplied OLED socket (GND/3V3/SCL/SDA), with GPIO6 SCL and GPIO5 SDA and C1 bypass. No routed copper or completed OLED case fit yet. See [audit](../../docs/audit-2026-11-29.md).
+See [pinout](../../docs/architecture.md), [BOM](../../bom/revB-digital.csv), [firmware](../../firmware/README.md), [OLED fit model](../mechanical/revB/README.md) and [PCBWay outputs](../../manufacturing/pcbway/revB/digital).
+
+J2 is GND/3.3V/SCL/SDA from left to right when USB is at the top. Four Ø2.2 mm holes support the nominal OLED at 23.5 × 23.8 mm spacing. The screen is owner supplied and excluded from the assembly BOM. Confirm its real dimensions, supply compatibility and seated height before ordering. A straight unshrouded header remains vulnerable to reversed or offset insertion; install with power removed and use the guide/labels.
+
+The 14 perimeter XIAO pads match the published Seeed land dimensions after translation to the module center. Its unused underside pads, battery contacts and USB signals are not connected to the carrier. Keep vias tented and confirm underside insulation/clearance. Current limiting protects downstream branches; it does not protect the module's own USB port from an out-of-spec source.

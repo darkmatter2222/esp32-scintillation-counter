@@ -1,0 +1,1327 @@
+[
+  {
+    "ref": "C1",
+    "value": "2.2uF 16V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "GRM188R71C225KE15D",
+    "cost": "0.08",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "VIN_PROT",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      67,
+      38,
+      180
+    ]
+  },
+  {
+    "ref": "C2",
+    "value": "2.2uF 16V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "GRM188R71C225KE15D",
+    "cost": "0.08",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "A3V3",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      57,
+      38,
+      180
+    ]
+  },
+  {
+    "ref": "C3",
+    "value": "4.7uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "GRM21BR71C475KA73L",
+    "cost": "0.08",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "A3V3",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      62,
+      8,
+      180
+    ]
+  },
+  {
+    "ref": "C4",
+    "value": "1uF 50V",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "mpn": "GRM31CR71H105KA61L",
+    "cost": "0.18",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "BOOST",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      72,
+      23,
+      180
+    ]
+  },
+  {
+    "ref": "C5",
+    "value": "1uF 50V",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "mpn": "GRM31CR71H105KA61L",
+    "cost": "0.25",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "BIAS",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      35,
+      23,
+      180
+    ]
+  },
+  {
+    "ref": "C6",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "GRM188R71H104KA93D",
+    "cost": "0.08",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "QUIET_3V3",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      13,
+      25,
+      180
+    ]
+  },
+  {
+    "ref": "C7",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "GRM188R71H104KA93D",
+    "cost": "0.08",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "THRESH",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      23,
+      30,
+      180
+    ]
+  },
+  {
+    "ref": "D1",
+    "value": "reverse supply",
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "PMEG4010BEA,115",
+    "cost": "0.34",
+    "side": "back",
+    "pins": {
+      "1": [
+        "K",
+        "VIN_PROT",
+        "passive"
+      ],
+      "2": [
+        "A",
+        "HEAD_5V",
+        "passive"
+      ]
+    },
+    "pos": [
+      65,
+      43,
+      180
+    ]
+  },
+  {
+    "ref": "D2",
+    "value": "40V Schottky",
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "PMEG4010BEA,115",
+    "cost": "0.34",
+    "side": "back",
+    "pins": {
+      "1": [
+        "K",
+        "BOOST",
+        "passive"
+      ],
+      "2": [
+        "A",
+        "SW",
+        "passive"
+      ]
+    },
+    "pos": [
+      68,
+      18,
+      180
+    ]
+  },
+  {
+    "ref": "D3",
+    "value": "BAS70H clamp",
+    "footprint": "Diode_SMD:D_SOD-123F",
+    "mpn": "BAS70H,115",
+    "cost": "0.15",
+    "side": "back",
+    "pins": {
+      "1": [
+        "K",
+        "QUIET_3V3",
+        "passive"
+      ],
+      "2": [
+        "A",
+        "SENSE",
+        "passive"
+      ]
+    },
+    "pos": [
+      22,
+      19,
+      180
+    ]
+  },
+  {
+    "ref": "D4",
+    "value": "BAS70H clamp",
+    "footprint": "Diode_SMD:D_SOD-123F",
+    "mpn": "BAS70H,115",
+    "cost": "0.15",
+    "side": "back",
+    "pins": {
+      "1": [
+        "K",
+        "SENSE",
+        "passive"
+      ],
+      "2": [
+        "A",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      16,
+      19,
+      180
+    ]
+  },
+  {
+    "ref": "J1",
+    "value": "DIGITAL link",
+    "footprint": "Connector_JST:JST_PH_B5B-PH-SM4-TB_1x05-1MP_P2.00mm_Vertical",
+    "mpn": "B5B-PH-SM4-TB(LF)(SN)",
+    "cost": "0.85",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "GND",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "HEAD_5V",
+        "passive"
+      ],
+      "3": [
+        "3",
+        "EVENT",
+        "passive"
+      ],
+      "4": [
+        "4",
+        "BIAS_MON",
+        "passive"
+      ],
+      "5": [
+        "5",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      65,
+      51,
+      180
+    ]
+  },
+  {
+    "ref": "L1",
+    "value": "47uH",
+    "footprint": "Inductor_SMD:L_Taiyo-Yuden_NR-40xx",
+    "mpn": "NRS4018T470MDGJ",
+    "cost": "0.55",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "A3V3",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "SW",
+        "passive"
+      ]
+    },
+    "pos": [
+      68,
+      11,
+      180
+    ]
+  },
+  {
+    "ref": "R1",
+    "value": "205k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-07205KL",
+    "cost": "0.04",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "BOOST",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "FB",
+        "passive"
+      ]
+    },
+    "pos": [
+      56,
+      14,
+      180
+    ]
+  },
+  {
+    "ref": "R2",
+    "value": "8.66k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-078K66L",
+    "cost": "0.04",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "FB",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "TC",
+        "passive"
+      ]
+    },
+    "pos": [
+      51,
+      14,
+      180
+    ]
+  },
+  {
+    "ref": "R3",
+    "value": "1.62k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-071K62L",
+    "cost": "0.04",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "TC",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      45,
+      14,
+      180
+    ]
+  },
+  {
+    "ref": "R4",
+    "value": "1k 1W",
+    "footprint": "Resistor_SMD:R_2512_6332Metric",
+    "mpn": "CRCW25121K00FKEG",
+    "cost": "0.30",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "BOOST",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "BIAS",
+        "passive"
+      ]
+    },
+    "pos": [
+      43,
+      22,
+      180
+    ]
+  },
+  {
+    "ref": "R5",
+    "value": "100R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-07100RL",
+    "cost": "0.04",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "RAW",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      27,
+      27,
+      180
+    ]
+  },
+  {
+    "ref": "R6",
+    "value": "470R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-07470RL",
+    "cost": "0.04",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "RAW",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "SENSE",
+        "passive"
+      ]
+    },
+    "pos": [
+      23,
+      25,
+      180
+    ]
+  },
+  {
+    "ref": "R7",
+    "value": "330k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-07330KL",
+    "cost": "0.04",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "QUIET_3V3",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "TRIM_TOP",
+        "passive"
+      ]
+    },
+    "pos": [
+      12,
+      35,
+      180
+    ]
+  },
+  {
+    "ref": "R8",
+    "value": "100R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-07100RL",
+    "cost": "0.04",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "CMP",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "EVENT",
+        "passive"
+      ]
+    },
+    "pos": [
+      30,
+      35,
+      180
+    ]
+  },
+  {
+    "ref": "RV1",
+    "value": "10k threshold",
+    "footprint": "Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical",
+    "mpn": "TC33X-2-103E",
+    "cost": "0.88",
+    "side": "back",
+    "pins": {
+      "1": [
+        "END",
+        "TRIM_LOW",
+        "passive"
+      ],
+      "2": [
+        "WIPER",
+        "THRESH",
+        "passive"
+      ],
+      "3": [
+        "END",
+        "TRIM_TOP",
+        "passive"
+      ]
+    },
+    "pos": [
+      19,
+      35,
+      180
+    ]
+  },
+  {
+    "ref": "TH1",
+    "value": "10k NTC",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "NTCS0603E3103FLT",
+    "cost": "0.47",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "TC",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      28,
+      19,
+      180
+    ]
+  },
+  {
+    "ref": "TP1",
+    "value": "BIAS",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "PCB copper",
+    "cost": "0.00",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "BIAS",
+        "passive"
+      ]
+    },
+    "pos": [
+      40,
+      27,
+      180
+    ]
+  },
+  {
+    "ref": "TP2",
+    "value": "RAW",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "PCB copper",
+    "cost": "0.00",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "RAW",
+        "passive"
+      ]
+    },
+    "pos": [
+      28,
+      31,
+      180
+    ]
+  },
+  {
+    "ref": "TP3",
+    "value": "THRESH",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "PCB copper",
+    "cost": "0.00",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "THRESH",
+        "passive"
+      ]
+    },
+    "pos": [
+      25,
+      38,
+      180
+    ]
+  },
+  {
+    "ref": "TP4",
+    "value": "EVENT",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "PCB copper",
+    "cost": "0.00",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "EVENT",
+        "passive"
+      ]
+    },
+    "pos": [
+      34,
+      38,
+      180
+    ]
+  },
+  {
+    "ref": "TP5",
+    "value": "GND",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "PCB copper",
+    "cost": "0.00",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "GND",
+        "passive"
+      ]
+    },
+    "pos": [
+      42,
+      45,
+      180
+    ]
+  },
+  {
+    "ref": "TP6",
+    "value": "A3V3",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "PCB copper",
+    "cost": "0.00",
+    "side": "back",
+    "pins": {
+      "1": [
+        "1",
+        "A3V3",
+        "passive"
+      ]
+    },
+    "pos": [
+      53,
+      42,
+      180
+    ]
+  },
+  {
+    "ref": "U1",
+    "value": "3.3V LDO",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "mpn": "TLV75533PDBVR",
+    "cost": "0.75",
+    "side": "back",
+    "pins": {
+      "1": [
+        "IN",
+        "VIN_PROT",
+        "power_in"
+      ],
+      "2": [
+        "GND",
+        "GND",
+        "power_in"
+      ],
+      "3": [
+        "EN",
+        "VIN_PROT",
+        "input"
+      ],
+      "4": [
+        "NC",
+        null,
+        "no_connect"
+      ],
+      "5": [
+        "OUT",
+        "A3V3",
+        "power_out"
+      ]
+    },
+    "pos": [
+      62,
+      38,
+      180
+    ]
+  },
+  {
+    "ref": "U2",
+    "value": "bias boost",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "mpn": "MAX5026EUT+T",
+    "cost": "4.20",
+    "side": "back",
+    "pins": {
+      "1": [
+        "PGND",
+        "GND",
+        "power_in"
+      ],
+      "2": [
+        "GND",
+        "GND",
+        "power_in"
+      ],
+      "3": [
+        "FB",
+        "FB",
+        "input"
+      ],
+      "4": [
+        "SHDN_N",
+        "BOOST_EN",
+        "input"
+      ],
+      "5": [
+        "IN",
+        "A3V3",
+        "power_in"
+      ],
+      "6": [
+        "LX",
+        "SW",
+        "open_collector"
+      ]
+    },
+    "pos": [
+      62,
+      14,
+      0
+    ]
+  },
+  {
+    "ref": "U3",
+    "value": "6mm SiPM",
+    "footprint": "Draft:MicroFC",
+    "mpn": "MICROFC-60035-SMT-TR",
+    "cost": "24.25",
+    "side": "front",
+    "pins": {
+      "1": [
+        "ANODE",
+        "RAW",
+        "passive"
+      ],
+      "2": [
+        "FAST",
+        null,
+        "passive"
+      ],
+      "3": [
+        "CATHODE",
+        "BIAS",
+        "passive"
+      ],
+      "4": [
+        "NC",
+        null,
+        "passive"
+      ]
+    },
+    "pos": [
+      28,
+      23,
+      0
+    ]
+  },
+  {
+    "ref": "U4",
+    "value": "discriminator",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "mpn": "TLV3201AIDBVR",
+    "cost": "1.05",
+    "side": "back",
+    "pins": {
+      "1": [
+        "OUT",
+        "CMP",
+        "output"
+      ],
+      "2": [
+        "GND",
+        "GND",
+        "power_in"
+      ],
+      "3": [
+        "IN+",
+        "SENSE",
+        "input"
+      ],
+      "4": [
+        "IN-",
+        "THRESH",
+        "input"
+      ],
+      "5": [
+        "VCC",
+        "QUIET_3V3",
+        "power_in"
+      ]
+    },
+    "pos": [
+      18,
+      25,
+      180
+    ]
+  },
+  {
+    "ref": "U5",
+    "value": "OVP TLV3012B",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "mpn": "TLV3012BIDBVR",
+    "cost": "0.85",
+    "side": "back",
+    "pos": [
+      62,
+      29,
+      180
+    ],
+    "pins": {
+      "1": [
+        "OUT",
+        "OVP",
+        "output"
+      ],
+      "2": [
+        "GND",
+        "GND",
+        "power_in"
+      ],
+      "3": [
+        "IN+",
+        "OVP_SENSE",
+        "input"
+      ],
+      "4": [
+        "IN-",
+        "REF",
+        "input"
+      ],
+      "5": [
+        "REF",
+        "REF",
+        "output"
+      ],
+      "6": [
+        "VCC",
+        "A3V3",
+        "power_in"
+      ]
+    }
+  },
+  {
+    "ref": "Q1",
+    "value": "OVP shutdown",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "mpn": "MMBT3904LT1G",
+    "cost": "0.08",
+    "side": "back",
+    "pos": [
+      73,
+      29,
+      180
+    ],
+    "pins": {
+      "1": [
+        "B",
+        "BASE",
+        "passive"
+      ],
+      "2": [
+        "E",
+        "GND",
+        "passive"
+      ],
+      "3": [
+        "C",
+        "BOOST_EN",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "R9",
+    "value": "215k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RT0603BRD07215KL",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      55,
+      27,
+      180
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "BOOST",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "OVP_SENSE",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "R10",
+    "value": "10k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RT0603BRD0710KL",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      55,
+      31,
+      180
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "OVP_SENSE",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "R11",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-0710KL",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      68,
+      29,
+      180
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "OVP",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "BASE",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "R12",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-07100KL",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      73,
+      34,
+      180
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "BASE",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "R13",
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-0747KL",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      72,
+      8,
+      180
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "A3V3",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "BOOST_EN",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "R14",
+    "value": "100R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-07100RL",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      9,
+      25,
+      90
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "A3V3",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "QUIET_3V3",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "R15",
+    "value": "330R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-07330RL",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      13,
+      40,
+      180
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "TRIM_LOW",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "R16",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-07100KL",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      19,
+      41,
+      180
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "THRESH",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "TRIM_TOP",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "R17",
+    "value": "100k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RT0603BRD07100KL",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      43,
+      32,
+      180
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "BIAS",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "BIAS_MON",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "R18",
+    "value": "10k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RT0603BRD0710KL",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      43,
+      36,
+      180
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "BIAS_MON",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "R19",
+    "value": "470k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "RC0603FR-07470KL",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      51,
+      21,
+      180
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "BOOST",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "C8",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "GRM188R71C104KA01D",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      62,
+      33,
+      180
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "A3V3",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "C9",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "GRM188R71C104KA01D",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      73,
+      19,
+      180
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "BOOST_EN",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "C10",
+    "value": "10uF 10V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "GRM21BR71A106KE51L",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      9,
+      30,
+      90
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "QUIET_3V3",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    }
+  },
+  {
+    "ref": "C11",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "GRM188R71C104KA01D",
+    "cost": "0.10",
+    "side": "back",
+    "pos": [
+      47,
+      36,
+      90
+    ],
+    "pins": {
+      "1": [
+        "1",
+        "BIAS_MON",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "GND",
+        "passive"
+      ]
+    }
+  }
+]

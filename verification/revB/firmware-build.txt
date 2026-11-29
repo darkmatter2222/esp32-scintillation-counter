@@ -1,0 +1,7 @@
+PASS: local PlatformIO build, 2026-11-29
+PlatformIO Core 6.2.0; espressif32 platform 6.12.0; ESP-IDF 5.5.0; XIAO ESP32S3, 8 MB flash.
+Telemetry disabled using PLATFORMIO_SETTING_ENABLE_TELEMETRY=no.
+RAM 14272 / 327680 bytes; application flash 254325 / 1048576 bytes.
+Host rates_test and health_test passed with -Wall -Wextra -Werror.
+Binary and source SHA256 values: firmware/dist/revB/manifest.json.
+No physical hardware tests performed.

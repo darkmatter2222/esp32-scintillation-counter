@@ -1,0 +1,10 @@
+deck.stl: 4148 triangles; every mesh edge used twice
+display-lid.stl: 1808 triangles; every mesh edge used twice
+dummy-can.stl: 508 triangles; every mesh edge used twice
+dummy-oled.stl: 1084 triangles; every mesh edge used twice
+hood.stl: 1796 triangles; every mesh edge used twice
+oled-guide.stl: 44 triangles; every mesh edge used twice
+oled-spacer.stl: 512 triangles; every mesh edge used twice
+tray.stl: 7612 triangles; every mesh edge used twice
+Nominal positive-volume intersection checks: board/tray (0.01 mm contact lift), OLED/lid, can/deck: empty.
+Actual parts, tolerances, component envelopes, wires and screws not comprehensively modeled. Physical fit pending.

@@ -1,5 +1,7 @@
 name: Prototype firmware checks
 on: [push, pull_request]
+env:
+  PLATFORMIO_SETTING_ENABLE_TELEMETRY: "no"
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -10,15 +12,16 @@ jobs:
           python-version: '3.11'
       - run: pip install platformio==6.1.18
       - run: cc -std=c11 -Wall -Wextra -Werror -Ifirmware/include firmware/test/rates_test.c -o /tmp/rates_test && /tmp/rates_test
+      - run: cc -std=c11 -Wall -Wextra -Werror -Ifirmware/include firmware/test/health_test.c -o /tmp/health_test && /tmp/health_test
       - uses: actions/cache@v4
         with:
           path: ~/.platformio
           key: espidf55-pio612-${{ runner.os }}
       - run: pio run -d firmware
+      - run: python tools/package_firmware.py
       - uses: actions/upload-artifact@v4
         with:
           name: prototype-firmware-not-hardware-qualified
           path: |
-            firmware/.pio/build/xiao_esp32s3/*.bin
-            firmware/.pio/build/xiao_esp32s3/flasher_args.json
+            firmware/dist/revB-firmware.zip
           if-no-files-found: error

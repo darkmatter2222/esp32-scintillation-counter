@@ -1,3 +1,5 @@
+> Historical Rev A/A1 snapshot. Superseded for current work by Rev B; see the root README.
+
 # Turnkey assembly brief · review version
 
 Request a price for matched analog and digital PCBAs, a factory-crimped harness, antenna fitted, firmware loaded and electrical test results for each pair. Confirm procurement of the exact SiPM and standard XIAO. Supply quantities separately for populated sets, bare-board minimum, setup, programming and testing. Procurement may require consigned cut-tape parts. Enclosure and sealed crystal sourcing are separate line items.

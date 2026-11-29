@@ -1,0 +1,6 @@
+REV B ENGINEERING FIRMWARE - HARDWARE NOT QUALIFIED
+Install Python esptool 4.9.0, connect a data USB cable and identify the serial port.
+From this folder (replace PORT with the real port, e.g. COM5 or /dev/ttyACM0):
+python -m esptool --chip esp32s3 --port PORT write_flash --flash_mode dio --flash_freq 80m --flash_size 8MB 0x0 bootloader.bin 0x8000 partitions.bin 0x10000 firmware.bin
+Do not flash these images to a different ESP32 variant. Rev A heads lack the bias monitor.
+Alternatively build/upload with PlatformIO as described in firmware/README.md.

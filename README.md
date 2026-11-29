@@ -1,21 +1,30 @@
 # ESP32 scintillation counter
 
-A portable gross-gamma counter for locating elevated radiation by comparing local counts per second. A sealed scintillator couples to a factory-mounted SiPM on the **analog board**. The **digital board** supplies power and sends counts from an ESP32-S3 to an owner-supplied OLED and USB diagnostics.
+USB-C-powered scintillation counter with a separate analog SiPM head and ESP32-S3 digital board. An owner-supplied OLED shows CPS and a rolling minute count. No battery, radio operation, navigation buttons or dose-rate conversion is required. The XIAO ESP32S3's existing USB-C port powers and programs the whole device.
 
-**Fabrication HOLD — [29 November circuit audit](docs/audit-2026-11-29.md).** USB-only OLED prototype firmware and a female display socket have been added. Both boards remain unrouted; do not send these files for fabrication.
+**Rev B engineering first article: both boards routed; ERC/DRC pass with zero violations and zero unrouted connections. Physical qualification remains unperformed.** See the [audit closure and required physical tests](docs/revB-readiness.md) before ordering. This is a first-article quote/review package, not a promise of noise-free or fail-proof operation.
 
-**v0.3 baseline · Mechanical revision A1.** The first enclosure design includes independent board mounts, a metal-rim crystal seat and a removable optical hood. Download the [CAD, fit-study STLs and illustrated assembly guide](hardware/mechanical/revA1/README.md). The PCB sources remain at revision A draft 1; copper routing and prototype measurements are pending. [Firmware source and tests](firmware/README.md) are now available for engineering validation.
+- [Download the complete first-article ZIP](manufacturing/pcbway/revB-first-article.zip)
+- [PCBWay package and assembly/test instructions](manufacturing/pcbway/revB/README.md)
+- [Analog fabrication/assembly files](manufacturing/pcbway/revB/analog) · [Digital fabrication/assembly files](manufacturing/pcbway/revB/digital)
+- [Firmware, build and flashing instructions](firmware/README.md)
+- [Rev B enclosure, OLED guide, spacers and fit-check STLs](hardware/mechanical/revB/README.md)
+- [CAD and firmware verification](verification/revB/README.md)
 
-![Assembled, exploded and cutaway views](docs/figures/mechanical/overview.jpg)
-
-[Exploded assembly](docs/figures/mechanical/exploded.jpg) · [Cutaway](docs/figures/mechanical/cutaway.jpg) · [Optical interface](docs/figures/mechanical/optical-interface.png) · [Board placement](docs/figures/assembly-revA.png)
-
-| Artifact | Analog board | Digital board |
+| Item | Analog | Digital |
 |---|---|---|
-| Editable KiCad project | [Analog CAD](hardware/analog) | [Digital CAD](hardware/digital) |
-| Circuit drawing | [Analog PDF](docs/pdf/analog-revA-draft1.pdf) | [Digital PDF](docs/pdf/digital-revA-draft1.pdf) |
-| Parts and unit allowances | [Analog BOM](bom/revA-analog.csv) | [Digital BOM](bom/revA-digital.csv) |
+| Size / layers | 80 × 60 mm / 4 | 60 × 60 mm / 4 |
+| Editable source | [KiCad](hardware/analog) | [KiCad](hardware/digital) |
+| Circuit PDF | [Schematic](manufacturing/pcbway/revB/analog/schematic.pdf) | [Schematic](manufacturing/pcbway/revB/digital/schematic.pdf) |
+| BOM with planning allowances | [Analog](bom/revB-analog.csv) | [Digital](bom/revB-digital.csv) |
+| Material allowance per board | $37.82 | $12.65 |
 
-[Design and pinout](docs/architecture.md) · [Complete budget](bom/README.md) · [Factory and owner assembly](manufacturing/pcbway/revA-draft1.md) · [Measurement plan](docs/validation.md) · [Engineering references](docs/references.md)
+The $50.47 combined material allowance is **not a PCBWay quote**. It excludes fabrication, setup, assembly/test labor, shipping/tax, harness, mechanical hardware and optical coupling parts. The owner supplies the screen, crystal and printed enclosure. PCBWay should populate the socket and all electronic parts and complete the staged first-power test before shipping.
 
-[History](CHANGELOG.md) · [Release guide](docs/releases.md) · [Contributor guide](AGENTS.md)
+Rev B adds hardware bias shutdown, stronger filtering, branch current limiting, low-capacitance input clamps, a nonzero threshold floor, and a bias-monitor signal. The firmware displays an error for missing/out-of-range bias. Valid bias alone cannot verify an intact pulse wire or a functioning sensor.
+
+[Board interface](docs/architecture.md) · [Budget basis](bom/README.md) · [Engineering references](docs/references.md) · [History](CHANGELOG.md) · [Release process](docs/releases.md)
+
+Historical Rev A/A1 material and v0.3 release files remain for traceability. Their dimensions, unrouted layout and old pin-4 assignment do not apply to Rev B. Use only matching Rev B boards, harness documentation and firmware.
+
+Ryan Susman · In collaboration with Astra
