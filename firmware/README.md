@@ -38,3 +38,9 @@ cc -std=c11 -Wall -Wextra -Werror -Ifirmware/include firmware/test/rates_test.c 
 ```
 
 Host tests passed on 29 November 2026. Target build and physical validation are separate; consult the audit and CI results. Required target tests include PCNT hardware limit crossing, 32-bit accumulation wrap, sustained pulse rate, missing/stuck OLED, USB disconnected and prolonged operation. Maximum safe rate and analog threshold are not established.
+
+## Verified target build
+
+[GitHub build 46289407996](https://github.com/darkmatter2222/esp32-scintillation-counter/actions/runs/46289407996) passed on 29 November 2026 for source `75db320ad0a514d49dfaf228c3bc106fa439d9d8`, PlatformIO 6.1.18 / Espressif32 6.12.0 / ESP-IDF 5.5.0. Host tests passed in the same run. Application uses 13,992 bytes static RAM and 237,845 bytes flash according to the build report; runtime heap/stack headroom is not measured.
+
+The run provides the artifact `prototype-firmware-not-hardware-qualified` (ID 15321795574), SHA-256 `96c219e84a2724aaa4b930dbd4f8e8578b90709a5534407c291892920003186a`. It contains build outputs, not a hardware acceptance certificate. Prefer the PlatformIO upload command above to apply correct offsets. No target board has been flashed or tested.
