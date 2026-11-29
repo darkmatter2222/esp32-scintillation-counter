@@ -1,0 +1,78 @@
+** Drc report for digital.kicad_pcb **
+** Created on 2026-11-29T17:13:54+0000 **
+
+** Found 0 DRC violations **
+
+** Found 17 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(9.0000 mm, 14.0000 mm): Pad 1 [/GPIO2] of TP1 on F.Cu
+    @(10.1750 mm, 20.0000 mm): Pad 1 [/GPIO2] of R2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(10.1750 mm, 20.0000 mm): Pad 1 [/GPIO2] of R2 on F.Cu
+    @(15.8250 mm, 25.0000 mm): Pad 2 [/GPIO2] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(16.9175 mm, 5.9200 mm): Pad 2 [/GPIO2] of U1 on F.Cu
+    @(9.0000 mm, 14.0000 mm): Pad 1 [/GPIO2] of TP1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(10.7750 mm, 26.0000 mm): Pad 2 [/GND] of C1 on F.Cu
+    @(11.8250 mm, 20.0000 mm): Pad 2 [/GND] of R2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(5.0000 mm, 23.0000 mm): PTH pad 1 [/GND] of J2
+    @(10.7750 mm, 26.0000 mm): Pad 2 [/GND] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(19.0000 mm, 32.5000 mm): Pad 1 [/GND] of J1 on F.Cu
+    @(27.0000 mm, 32.5000 mm): Pad 5 [/GND] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(10.7750 mm, 26.0000 mm): Pad 2 [/GND] of C1 on F.Cu
+    @(19.0000 mm, 32.5000 mm): Pad 1 [/GND] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.0000 mm, 32.5000 mm): Pad 5 [/GND] of J1 on F.Cu
+    @(43.0000 mm, 32.0000 mm): Pad 1 [/GND] of TP3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(11.8250 mm, 20.0000 mm): Pad 2 [/GND] of R2 on F.Cu
+    @(33.0825 mm, 5.9200 mm): Pad 13 [/GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.0825 mm, 3.3800 mm): Pad 14 [/VBUS] of U1 on F.Cu
+    @(37.6000 mm, 21.0000 mm): Pad 1 [/VBUS] of F1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(44.0000 mm, 27.0000 mm): Pad 1 [/HEAD_5V] of TP2 on F.Cu
+    @(40.4000 mm, 21.0000 mm): Pad 2 [/HEAD_5V] of F1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.4000 mm, 21.0000 mm): Pad 2 [/HEAD_5V] of F1 on F.Cu
+    @(21.0000 mm, 32.5000 mm): Pad 2 [/HEAD_5V] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.1750 mm, 25.0000 mm): Pad 1 [/EVENT] of R1 on F.Cu
+    @(23.0000 mm, 32.5000 mm): Pad 3 [/EVENT] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(5.0000 mm, 25.5400 mm): PTH pad 2 [/D3V3] of J2
+    @(9.2250 mm, 26.0000 mm): Pad 1 [/D3V3] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(9.2250 mm, 26.0000 mm): Pad 1 [/D3V3] of C1 on F.Cu
+    @(33.0825 mm, 8.4600 mm): Pad 12 [/D3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(5.0000 mm, 28.0800 mm): PTH pad 3 [/OLED_SCL] of J2
+    @(16.9175 mm, 16.0800 mm): Pad 6 [/OLED_SCL] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(5.0000 mm, 30.6200 mm): PTH pad 4 [/OLED_SDA] of J2
+    @(16.9175 mm, 13.5400 mm): Pad 5 [/OLED_SDA] of U1 on F.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **

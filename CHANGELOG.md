@@ -1,3 +1,9 @@
+# Unreleased — USB OLED audit
+
+- Added circuit audit with explicit fabrication hold, fault calculations and first-article acceptance scope.
+- Added OLED socket, bypass capacitor, connector documentation and prototype CPS/CPM firmware with host tests.
+- Added author/repository silkscreen. Routing, full component legends, optical fit and physical qualification remain open.
+
 # Changelog
 
 ## [v0.3](releases/v0.3.md)

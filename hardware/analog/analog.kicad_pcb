@@ -7467,8 +7467,41 @@
 			)
 		)
 	)
+	(gr_text "Ryan Susman | In collaboration with Astra"
+		(at 32.5 40 0)
+		(layer "F.SilkS")
+		(uuid "39cb4064-7926-47d2-855b-0dbbcf285961")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "PROTOTYPE - DO NOT FABRICATE"
+		(at 32.5 45 0)
+		(layer "F.SilkS")
+		(uuid "4e1215cd-1465-4c2e-ae58-75cf5b7a52c7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "github.com/darkmatter2222/esp32-scintillation-counter"
+		(at 32.5 42 0)
+		(layer "F.SilkS")
+		(uuid "725d2f5f-7ffd-4030-9f7e-521aeb10d2c1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
 	(gr_text "WINDOW TO SENSOR"
-		(at 28 43 0)
+		(at 28 37 0)
 		(layer "F.SilkS")
 		(uuid "e0b5ffa6-3f45-489a-8ac6-ded4b6937a28")
 		(effects

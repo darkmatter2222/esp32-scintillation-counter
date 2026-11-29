@@ -35,3 +35,7 @@ The analog outline is 65 × 48 mm, with the SiPM alone on the crystal face. The 
 ### Enclosure integration · v0.3
 
 The [Rev A1 mechanical fit study](../hardware/mechanical/revA1/README.md) adds a pocketed polished optical disk, an independently supported crystal rim and a removable hood. The crystal–disk and disk–SiPM interfaces each receive a thin grease film. Refer to the A1 CAD and measured can geometry when specifying the cradle.
+
+### USB-only OLED update · 29 November 2026
+
+New digital J2 is a factory-fitted 1×4 female 2.54 mm socket: pin 1 GND, 2 XIAO 3.3 V, 3 SCL/D5/GPIO6, 4 SDA/D4/GPIO5. C1 provides 100 nF bypass at the socket. The owner supplies the OLED. Keep the analog J1 interface unchanged; no OLED signals run to the analog board. Analog and digital boards remain unrouted. Firmware now implements local counts and USB diagnostics, with no radio startup. Read the [audit](audit-2026-11-29.md) before making manufacturing decisions.

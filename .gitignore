@@ -1,6 +1,10 @@
+firmware/.pio/
+firmware/sdkconfig.*
+!firmware/sdkconfig.defaults
+*-backups/
+*.lck
 *.kicad_prl
 *.kicad_pcb-bak
 *.kicad_sch-bak
-*-backups/
 fp-info-cache
 ~*.lck

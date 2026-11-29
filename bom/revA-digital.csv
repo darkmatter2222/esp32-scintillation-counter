@@ -7,3 +7,5 @@ R2,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1,front,0.04,factory-fit
 TP1,GPIO2,PCB copper,TestPoint:TestPoint_Pad_D1.5mm,1,front,0.00,copper only
 TP2,HEAD_5V,PCB copper,TestPoint:TestPoint_Pad_D1.5mm,1,front,0.00,copper only
 TP3,GND,PCB copper,TestPoint:TestPoint_Pad_D1.5mm,1,front,0.00,copper only
+J2,OLED female socket 1x4 2.54mm,SSW-104-01-G-S,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical,1,front,1.0,factory-fit; verify mating height
+C1,100nF OLED bypass,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,1,front,0.08,factory-fit

@@ -1,0 +1,87 @@
+** Drc report for digital.kicad_pcb **
+** Created on 2026-11-29T17:10:45+0000 **
+
+** Found 11 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    Local override; warning
+    @(11.0000 mm, 20.0000 mm): Footprint R2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    Local override; warning
+    @(15.0000 mm, 25.0000 mm): Footprint R1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TestPoint'.
+    Local override; warning
+    @(9.0000 mm, 14.0000 mm): Footprint TP1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'.
+    Local override; warning
+    @(4.0000 mm, 36.0000 mm): Footprint H3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TestPoint'.
+    Local override; warning
+    @(44.0000 mm, 27.0000 mm): Footprint TP2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Fuse'.
+    Local override; warning
+    @(39.0000 mm, 21.0000 mm): Footprint F1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TestPoint'.
+    Local override; warning
+    @(43.0000 mm, 32.0000 mm): Footprint TP3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'.
+    Local override; warning
+    @(48.0000 mm, 36.0000 mm): Footprint H4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_JST'.
+    Local override; warning
+    @(23.0000 mm, 32.0000 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'.
+    Local override; warning
+    @(48.0000 mm, 4.0000 mm): Footprint H2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'.
+    Local override; warning
+    @(4.0000 mm, 4.0000 mm): Footprint H1
+
+** Found 11 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(9.0000 mm, 14.0000 mm): Pad 1 [/GPIO2] of TP1 on F.Cu
+    @(10.1750 mm, 20.0000 mm): Pad 1 [/GPIO2] of R2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(10.1750 mm, 20.0000 mm): Pad 1 [/GPIO2] of R2 on F.Cu
+    @(15.8250 mm, 25.0000 mm): Pad 2 [/GPIO2] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(16.9175 mm, 5.9200 mm): Pad 2 [/GPIO2] of U1 on F.Cu
+    @(9.0000 mm, 14.0000 mm): Pad 1 [/GPIO2] of TP1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(19.0000 mm, 32.5000 mm): Pad 1 [/GND] of J1 on F.Cu
+    @(27.0000 mm, 32.5000 mm): Pad 5 [/GND] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(11.8250 mm, 20.0000 mm): Pad 2 [/GND] of R2 on F.Cu
+    @(19.0000 mm, 32.5000 mm): Pad 1 [/GND] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.0000 mm, 32.5000 mm): Pad 5 [/GND] of J1 on F.Cu
+    @(43.0000 mm, 32.0000 mm): Pad 1 [/GND] of TP3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.0825 mm, 5.9200 mm): Pad 13 [/GND] of U1 on F.Cu
+    @(11.8250 mm, 20.0000 mm): Pad 2 [/GND] of R2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.0825 mm, 3.3800 mm): Pad 14 [/VBUS] of U1 on F.Cu
+    @(37.6000 mm, 21.0000 mm): Pad 1 [/VBUS] of F1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(44.0000 mm, 27.0000 mm): Pad 1 [/HEAD_5V] of TP2 on F.Cu
+    @(40.4000 mm, 21.0000 mm): Pad 2 [/HEAD_5V] of F1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.4000 mm, 21.0000 mm): Pad 2 [/HEAD_5V] of F1 on F.Cu
+    @(21.0000 mm, 32.5000 mm): Pad 2 [/HEAD_5V] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.1750 mm, 25.0000 mm): Pad 1 [/EVENT] of R1 on F.Cu
+    @(23.0000 mm, 32.5000 mm): Pad 3 [/EVENT] of J1 on F.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **

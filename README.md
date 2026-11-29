@@ -1,8 +1,10 @@
 # ESP32 scintillation counter
 
-A portable gross-gamma counter for locating elevated radiation by comparing local counts per second. A sealed scintillator couples to a factory-mounted SiPM on the **analog board**. The **digital board** supplies power and sends counts from an ESP32-S3 over USB, Wi-Fi or Bluetooth LE.
+A portable gross-gamma counter for locating elevated radiation by comparing local counts per second. A sealed scintillator couples to a factory-mounted SiPM on the **analog board**. The **digital board** supplies power and sends counts from an ESP32-S3 to an owner-supplied OLED and USB diagnostics.
 
-**v0.3 · Mechanical revision A1.** The first enclosure design includes independent board mounts, a metal-rim crystal seat and a removable optical hood. Download the [CAD, fit-study STLs and illustrated assembly guide](hardware/mechanical/revA1/README.md). The PCB sources remain at revision A draft 1; copper routing, firmware and prototype measurements are pending.
+**Fabrication HOLD — [29 November circuit audit](docs/audit-2026-11-29.md).** USB-only OLED prototype firmware and a female display socket have been added. Both boards remain unrouted; do not send these files for fabrication.
+
+**v0.3 baseline · Mechanical revision A1.** The first enclosure design includes independent board mounts, a metal-rim crystal seat and a removable optical hood. Download the [CAD, fit-study STLs and illustrated assembly guide](hardware/mechanical/revA1/README.md). The PCB sources remain at revision A draft 1; copper routing and prototype measurements are pending. [Firmware source and tests](firmware/README.md) are now available for engineering validation.
 
 ![Assembled, exploded and cutaway views](docs/figures/mechanical/overview.jpg)
 
