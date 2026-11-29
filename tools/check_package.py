@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 from zipfile import ZipFile
 
+from package_pcbway_upload import KIT, build, verify
+
 ROOT = Path(__file__).resolve().parents[1]
 ORDER = ROOT / "manufacturing/pcbway/revB"
 
@@ -67,3 +69,6 @@ verify_archive(ORDER.parent / "revB-first-article.zip", files)
 expected = json.loads(files.pop("SHA256SUMS.json").read_text())
 assert expected == {name:digest(p) for name,p in files.items()}
 print("Firmware binaries, source manifests and complete order archive match")
+
+verify(KIT.read_bytes(), build())
+print("PCBWay upload kit matches the audited sources")

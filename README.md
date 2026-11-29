@@ -4,7 +4,7 @@ USB-C-powered scintillation counter with a separate analog SiPM head and ESP32-S
 
 **Rev B.1 analog + Rev B digital: engineering first article.** The bias regulation/shutdown overlap has been corrected in the routed design. Physical USB, optical and fault qualification remains outstanding. See the [end-to-end audit](docs/assembly-only-audit.md).
 
-**Rev B engineering first article: both boards routed; ERC/DRC pass with zero violations and zero unrouted connections. Physical qualification remains unperformed.** See the [audit closure and required physical tests](docs/revB-readiness.md) before ordering. This is a first-article quote/review package, not a promise of noise-free or fail-proof operation.
+**Ordering from PCBWay:** [Download the upload kit](manufacturing/pcbway/PCBWay-upload-kit.zip) and extract it once. Open one PCB + Assembly inquiry per folder. Each contains its own Gerbers, BOM, centroid and assembly details. The included START-HERE.txt lists the order settings.
 
 - [Download the complete first-article ZIP](manufacturing/pcbway/revB-first-article.zip)
 - [PCBWay package and assembly instructions](manufacturing/pcbway/revB/README.md)
