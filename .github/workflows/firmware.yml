@@ -10,4 +10,15 @@ jobs:
           python-version: '3.11'
       - run: pip install platformio==6.1.18
       - run: cc -std=c11 -Wall -Wextra -Werror -Ifirmware/include firmware/test/rates_test.c -o /tmp/rates_test && /tmp/rates_test
+      - uses: actions/cache@v4
+        with:
+          path: ~/.platformio
+          key: espidf55-pio612-${{ runner.os }}
       - run: pio run -d firmware
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prototype-firmware-not-hardware-qualified
+          path: |
+            firmware/.pio/build/xiao_esp32s3/*.bin
+            firmware/.pio/build/xiao_esp32s3/flasher_args.json
+          if-no-files-found: error

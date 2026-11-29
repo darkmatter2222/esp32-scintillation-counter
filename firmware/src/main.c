@@ -70,7 +70,8 @@ void app_main(void) {
         xTaskDelayUntil(&wake,pdMS_TO_TICKS(1000));
         int count; ESP_ERROR_CHECK(pcnt_unit_get_count(unit,&count)); int64_t now=esp_timer_get_time();
         uint32_t current=(uint32_t)count; rates_push(&rates,count_delta(current,before),now); before=current;
-        if(!display)display=display_init(); if(display)display=draw(&rates);
+        if (!display) { display = display_init(); }
+        if (display) { display = draw(&rates); }
         unsigned oldest=(rates.pos+61-(rates.used-1))%61;
         printf("total=%" PRIu64 ",cps=%.3f,window_counts=%" PRIu64 ",window_us=%" PRId64 ",oled=%d\n",rates.total,rates_cps(&rates),rates_cpm(&rates),rates.time[rates.pos]-rates.time[oldest],display);
     }
