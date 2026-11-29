@@ -1,0 +1,10 @@
+item,selection,quantity,unit_usd,extended_usd,basis
+Crystal,Shalom EO 541-001 sealed NaI(Tl) 25 x 25 mm,1,73.50,73.50,Listed price at planning
+SiPM,onsemi MICROFC-60035-SMT-TR,1,24.25,24.25,Single cut tape
+Carrier components,MicroFC carrier parts excluding SiPM,1,1.03,1.03,Historical BOM subtotal
+Analog front end,Mini-SiD rev 4.1 component set,1,7.47,7.47,Historical BOM subtotal
+Controller,Seeed Studio XIAO ESP32S3 Standard 113991114,1,7.49,7.49,Single board with antenna
+PCB fabrication,Prototype board allowance,1,10.00,10.00,Estimate pending layout
+Coupling compound,Molykote 4 full tube,1,20.00,20.00,Allowance
+Housing,Opaque cradle foam fasteners and seal,1,8.00,8.00,Allowance
+Wiring,Internal harness and USB cable,1,5.00,5.00,Allowance
