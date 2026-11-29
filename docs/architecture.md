@@ -31,3 +31,7 @@ This replaces v0.1's three-wire 3.3 V proposal. With the entire cavity order mir
 ### Layout status
 
 The analog outline is 65 × 48 mm, with the SiPM alone on the crystal face. The digital outline is 52 × 40 mm. Both have four M3 clearance holes. The board files contain placed footprints and schematic nets. Plan four layers for analog routing with a continuous ground return. Final stackup, return current paths, assembly clearances and enclosure geometry remain open.
+
+### Enclosure integration · v0.3
+
+The [Rev A1 mechanical fit study](../hardware/mechanical/revA1/README.md) adds a pocketed polished optical disk, an independently supported crystal rim and a removable hood. The crystal–disk and disk–SiPM interfaces each receive a thin grease film. Refer to the A1 CAD and measured can geometry when specifying the cradle.

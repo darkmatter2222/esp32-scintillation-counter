@@ -11,7 +11,7 @@ Request a price for matched analog and digital PCBAs, a factory-crimped harness,
 
 ### Owner setup after the design is released
 
-With USB unplugged, seat the sealed crystal in the cradle. Put a thin film of optical grease between the glass window and the SiPM; keep air bubbles out. For a factory-reflected, sealed NaI crystal, keep the can closed. White reflector belongs around exposed scintillator sides if specified by the optical supplier. Keep the window-to-sensor contact clear. A white wrap alone admits room light; close the opaque cover around the optical joint before power-up. Plug in the keyed cable, then USB-C. The planned workflow requires no soldering, crimping, flashing or analog adjustment at home.
+For the A1 fit study, use the [mechanical assembly guide](../../hardware/mechanical/revA1/README.md#final-owner-assembly-after-fitting). The optical disk bridges the window to the factory-mounted SiPM, and the metal rim carries the retention load. Supply the hood, pad, seals and disk together if mechanical assembly is included in the quote.
 
 ### Outstanding before a production order
 

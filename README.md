@@ -2,9 +2,11 @@
 
 A portable gross-gamma counter for locating elevated radiation by comparing local counts per second. A sealed scintillator couples to a factory-mounted SiPM on the **analog board**. The **digital board** supplies power and sends counts from an ESP32-S3 over USB, Wi-Fi or Bluetooth LE.
 
-**v0.2 · Revision A, draft 1.** Both boards have editable component-level schematics, component placement and priced candidate BOMs. Copper routing, firmware and prototype measurements are pending. Use this release for design review.
+**v0.3 · Mechanical revision A1.** The first enclosure design includes independent board mounts, a metal-rim crystal seat and a removable optical hood. Download the [CAD, fit-study STLs and illustrated assembly guide](hardware/mechanical/revA1/README.md). The PCB sources remain at revision A draft 1; copper routing, firmware and prototype measurements are pending.
 
-![Optical head and board faces](docs/figures/assembly-revA.png)
+![Assembled, exploded and cutaway views](docs/figures/mechanical/overview.jpg)
+
+[Exploded assembly](docs/figures/mechanical/exploded.jpg) · [Cutaway](docs/figures/mechanical/cutaway.jpg) · [Optical interface](docs/figures/mechanical/optical-interface.png) · [Board placement](docs/figures/assembly-revA.png)
 
 | Artifact | Analog board | Digital board |
 |---|---|---|
