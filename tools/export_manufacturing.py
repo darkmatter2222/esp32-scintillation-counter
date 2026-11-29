@@ -5,7 +5,7 @@ R=Path(__file__).resolve().parents[1];O=R/'manufacturing/pcbway/revB';V=R/'verif
 def run(*args):subprocess.run(['kicad-cli',*map(str,args)],check=True,stdout=subprocess.DEVNULL)
 for side in ['analog','digital']:
  folder=O/side;gerber=folder/'gerbers';gerber.mkdir(parents=True,exist_ok=True);src=R/f'hardware/{side}/{side}'
- run('pcb','drc','--exit-code-violations','-o',V/f'{side}-drc.txt',str(src)+'.kicad_pcb')
+ run('pcb','drc','--schematic-parity','--exit-code-violations','-o',V/f'{side}-drc.txt',str(src)+'.kicad_pcb')
  run('sch','erc','--exit-code-violations','-o',V/f'{side}-erc.txt',str(src)+'.kicad_sch')
  run('pcb','export','gerbers','--layers','F.Cu,In1.Cu,In2.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,B.Paste,Edge.Cuts','-o',str(gerber)+'/',str(src)+'.kicad_pcb')
  run('pcb','export','drill','--excellon-separate-th','--generate-map','--map-format','pdf','-o',str(gerber)+'/',str(src)+'.kicad_pcb')

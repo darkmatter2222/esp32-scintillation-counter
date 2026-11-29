@@ -3,6 +3,7 @@
 part="assembly";
 can_d=29;can_l=46;window_d=24;window_recess=.25;
 rim_aperture=25.4;guide_d=12;guide_t=2;grease_each=.075;
+harness_depth=10; // Additional space below downward-facing analog J1 for plug and wire bend.
 pcb_top=12;sipm_h=.65;contact=pcb_top+sipm_h;
 seat=contact+2*grease_each+guide_t-window_recess;
 deck_bottom=12.75;deck_top=16.8;cx=28;cy=23;hood_bore=can_d+1.6;
@@ -21,9 +22,9 @@ module disk(z,d,h){pin([cx,cy],z,d/2,h);}
 module ring(p,z,od,id,h){difference(){pin(p,z,od/2,h);pin(p,z-eps,id/2,h+2*eps);}}
 module board(x,y,w,h,z,holes){difference(){translate([x,y,z])cube([w,h,1.6]);for(p=holes)pin(p,z-eps,1.6,1.7);}}
 module tray(){difference(){union(){
- difference(){shell(-5,-8,158,76,4,0,deck_bottom);shell(-2.6,-5.6,153.2,71.2,2,2.8,30);}
- for(p=concat(ah,dh))pin(p,2.6,3.2,7.8);
- for(p=concat(outer,[[89,-4],[89,64]]))pin(p,1,3.3,deck_bottom-1);
+ difference(){shell(-5,-8,158,76,4,-harness_depth,deck_bottom+harness_depth);shell(-2.6,-5.6,153.2,71.2,2,2.8-harness_depth,30+harness_depth);}
+ for(p=concat(ah,dh))pin(p,2.6-harness_depth,3.2,7.8+harness_depth);
+ for(p=concat(outer,[[89,-4],[89,64]]))pin(p,1-harness_depth,3.3,deck_bottom-1+harness_depth);
  }for(p=concat(ah,dh))pin(p,4,1.25,8);
  for(p=concat(outer,[[89,-4],[89,64]]))pin(p,5,1.25,10);
  // USB plug opening; connector on XIAO at global x118, board top12.
@@ -42,6 +43,8 @@ module display_lid(){difference(){
  difference(){shell(85,-8,68,76,3,deck_bottom,18);shell(87.4,-5.6,63.2,71.2,1,deck_bottom-eps,15.6);}
  for(p=[[89,-4],[149,-4],[89,64],[149,64]])pin(p,deck_bottom,3.3,18);
  }
+ // Internal passage in the digital lid wall, aligned with the analog cable exit.
+ translate([84,44,deck_bottom-eps])cube([5,11,5]);
  // Window clears glass; no load on display surface.
  translate([105.5,31,oled_top+2.5])cube([25,19,12]);
  translate([110.5,-9,12])cube([15,12,9]);
@@ -71,7 +74,7 @@ module dummy_can(){difference(){disk(seat,can_d,can_l);disk(seat-eps,window_d,wi
 module assembly(){color("dimgray")tray();color("green")analog();color("darkgreen")digital();color("black")sensor();color("gray",.4)deck();color("silver",.5)dummy_can();color("black",.3)hood();color("blue")oled_dummy();color("gray",.3)display_lid();for(p=oh)at(p,pcb_top)color("white")spacer();color("black")oled_guide();}
 assert(oled_gap>8.51,"Socket clearance");
 assert(seat-deck_bottom>=1.4,"Rim shoulder thickness");
-if(part=="tray")tray();else if(part=="deck")translate([0,0,-deck_bottom])deck();
+if(part=="tray")translate([0,0,harness_depth])tray();else if(part=="deck")translate([0,0,-deck_bottom])deck();
 else if(part=="hood")translate([0,0,-deck_top])hood();
 else if(part=="display-lid")translate([-85,0,-deck_bottom])display_lid();
 else if(part=="oled-guide")translate([-102.75,-24.5,-pcb_top])oled_guide();
@@ -79,6 +82,8 @@ else if(part=="oled-spacer")spacer();
 else if(part=="dummy-oled")translate([-104.25,-26,-oled_bottom+2.5])oled_dummy();
 else if(part=="dummy-can")translate([-cx,-cy,-seat])dummy_can();
 else if(part=="check-board-tray")intersection(){tray();translate([0,0,.01])union(){analog();digital();}}
+// B.1 polarized reservoir body bound, including the rectangular base.
+else if(part=="check-reservoir-tray")intersection(){tray();translate([46-4.2,51-4.2,10.4-6.2])cube([8.4,8.4,6.2]);}
 else if(part=="check-display-lid")intersection(){display_lid();oled_dummy();}
 else if(part=="check-crystal-deck")intersection(){dummy_can();deck();}
 else assembly();

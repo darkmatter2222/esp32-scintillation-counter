@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,9.0.2+dfsg-1*%
-%TF.CreationDate,2026-11-29T18:04:38+00:00*%
+%TF.CreationDate,2026-11-29T21:03:17+00:00*%
 %TF.ProjectId,digital,64696769-7461-46c2-9e6b-696361645f70,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Copper,L1,Top*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 9.0.2+dfsg-1) date 2026-11-29 18:04:38*
+G04 Created by KiCad (PCBNEW 9.0.2+dfsg-1) date 2026-11-29 21:03:17*
 %MOMM*%
 %LPD*%
 G01*
@@ -125,9 +125,10 @@ X21917500Y-3380000D03*
 %TO.N,/GPIO2*%
 X21917500Y-5920000D03*
 %TO.P,U1,3*%
-%TO.N,N/C*%
+%TO.N,unconnected-(U1-D2-Pad3)*%
 X21917500Y-8460000D03*
 %TO.P,U1,4*%
+%TO.N,unconnected-(U1-D3-Pad4)*%
 X21917500Y-11000000D03*
 %TO.P,U1,5*%
 %TO.N,/OLED_SDA*%
@@ -136,15 +137,19 @@ X21917500Y-13540000D03*
 %TO.N,/OLED_SCL*%
 X21917500Y-16080000D03*
 %TO.P,U1,7*%
-%TO.N,N/C*%
+%TO.N,unconnected-(U1-D6-Pad7)*%
 X21917500Y-18620000D03*
 %TO.P,U1,8*%
+%TO.N,unconnected-(U1-D7-Pad8)*%
 X38082500Y-18620000D03*
 %TO.P,U1,9*%
+%TO.N,unconnected-(U1-D8-Pad9)*%
 X38082500Y-16080000D03*
 %TO.P,U1,10*%
+%TO.N,unconnected-(U1-D9-Pad10)*%
 X38082500Y-13540000D03*
 %TO.P,U1,11*%
+%TO.N,unconnected-(U1-D10-Pad11)*%
 X38082500Y-11000000D03*
 %TO.P,U1,12*%
 %TO.N,/D3V3*%
@@ -220,7 +225,7 @@ X45862500Y-35000000D03*
 %TO.N,/D3V3*%
 X45862500Y-35950000D03*
 %TO.P,U3,4*%
-%TO.N,N/C*%
+%TO.N,unconnected-(U3-FAULT_N-Pad4)*%
 X48137500Y-35950000D03*
 %TO.P,U3,5*%
 %TO.N,/ILIM3*%
@@ -248,7 +253,7 @@ X45862500Y-20000000D03*
 %TO.N,/D3V3*%
 X45862500Y-20950000D03*
 %TO.P,U2,4*%
-%TO.N,N/C*%
+%TO.N,unconnected-(U2-FAULT_N-Pad4)*%
 X48137500Y-20950000D03*
 %TO.P,U2,5*%
 %TO.N,/ILIM2*%

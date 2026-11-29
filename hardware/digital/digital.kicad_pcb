@@ -94,7 +94,16 @@
 	(net 12 "/OLED_SCL")
 	(net 13 "/OLED_SDA")
 	(net 14 "/VBUS")
-	(footprint "JST_PH_B5B-PH-SM4-TB_1x05-1MP_P2.00mm_Vertical"
+	(net 15 "unconnected-(U1-D2-Pad3)")
+	(net 16 "unconnected-(U1-D3-Pad4)")
+	(net 17 "unconnected-(U1-D6-Pad7)")
+	(net 18 "unconnected-(U1-D7-Pad8)")
+	(net 19 "unconnected-(U1-D8-Pad9)")
+	(net 20 "unconnected-(U1-D9-Pad10)")
+	(net 21 "unconnected-(U1-D10-Pad11)")
+	(net 22 "unconnected-(U3-FAULT_N-Pad4)")
+	(net 23 "unconnected-(U2-FAULT_N-Pad4)")
+	(footprint "Connector_JST:JST_PH_B5B-PH-SM4-TB_1x05-1MP_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "02bf4626-fee6-405a-bf4d-1fd81362ee12")
 		(at 8 43 90)
@@ -462,7 +471,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "02f2d9fc-6bd7-4eaf-809b-89274301662c")
 		(at 18.25 28)
@@ -516,7 +525,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 2.2 0)
@@ -559,7 +568,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint_Pad_D1.5mm"
+	(footprint "TestPoint:TestPoint_Pad_D1.5mm"
 		(layer "F.Cu")
 		(uuid "07b4350f-56c7-4458-92b6-9cb529732e76")
 		(at 53 24)
@@ -658,7 +667,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "MountingHole_3.2mm_M3"
+	(footprint "MountingHole:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
 		(uuid "0b127458-50b9-49bd-95bc-2e2577dce952")
 		(at 4 56)
@@ -712,7 +721,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 3.2 0)
@@ -755,7 +764,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "C_0603_1608Metric"
+	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "188060a9-e226-4210-8509-33fb18ae21f3")
 		(at 52 30)
@@ -950,7 +959,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "272e53ca-b367-45f0-a19e-75a2e2e69d8e")
 		(at 18.25 51.8)
@@ -1004,7 +1013,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 2.2 0)
@@ -1047,7 +1056,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Fuse_1206_3216Metric"
+	(footprint "Fuse:Fuse_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "2c18b2ec-2895-40d5-82fb-0d41f6cef024")
 		(at 47 13)
@@ -1242,7 +1251,7 @@
 			)
 		)
 	)
-	(footprint "C_0603_1608Metric"
+	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "310a75c6-6e7b-4c06-a08b-0bc55bf1ccdc")
 		(at 43 15)
@@ -1437,7 +1446,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole_3.2mm_M3"
+	(footprint "MountingHole:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
 		(uuid "34869602-5cfa-4575-b76f-065e27417db2")
 		(at 4 4)
@@ -1491,7 +1500,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 3.2 0)
@@ -1534,7 +1543,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "XIAO"
+	(footprint "Draft:XIAO"
 		(layer "F.Cu")
 		(uuid "37d32476-73b9-4218-90e3-67a91f6560b9")
 		(at 30 11)
@@ -1616,12 +1625,14 @@
 			(at -8.0825 -2.54)
 			(size 2.75 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 15 "unconnected-(U1-D2-Pad3)")
 			(uuid "c3001464-1b1c-45d2-b095-aad5cd7f5a95")
 		)
 		(pad "4" smd rect
 			(at -8.0825 0)
 			(size 2.75 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 16 "unconnected-(U1-D3-Pad4)")
 			(uuid "a1f2b679-8e3b-4ed8-9941-b421dd4c2a88")
 		)
 		(pad "5" smd rect
@@ -1642,30 +1653,35 @@
 			(at -8.0825 7.62)
 			(size 2.75 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 17 "unconnected-(U1-D6-Pad7)")
 			(uuid "982818a9-fdb4-45f6-b760-5270d56ab456")
 		)
 		(pad "8" smd rect
 			(at 8.0825 7.62)
 			(size 2.75 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 18 "unconnected-(U1-D7-Pad8)")
 			(uuid "920fec36-3516-4e4a-b39f-022db83ea65b")
 		)
 		(pad "9" smd rect
 			(at 8.0825 5.08)
 			(size 2.75 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 19 "unconnected-(U1-D8-Pad9)")
 			(uuid "68100806-df8a-4ea9-853a-a3a3a9ae3ba4")
 		)
 		(pad "10" smd rect
 			(at 8.0825 2.54)
 			(size 2.75 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 20 "unconnected-(U1-D9-Pad10)")
 			(uuid "ca496ebd-76e5-4018-b5f1-213767ca8d28")
 		)
 		(pad "11" smd rect
 			(at 8.0825 0)
 			(size 2.75 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 21 "unconnected-(U1-D10-Pad11)")
 			(uuid "4ac08ea5-bb04-4d22-b0ba-bf84a399b81e")
 		)
 		(pad "12" smd rect
@@ -1691,7 +1707,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "MountingHole_3.2mm_M3"
+	(footprint "MountingHole:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
 		(uuid "386aaa40-baae-44b8-805c-d5578d946b39")
 		(at 56 4)
@@ -1745,7 +1761,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 3.2 0)
@@ -1788,7 +1804,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "3e9c77bf-6518-47fe-9a6d-89eacbb8c992")
 		(at 14 21)
@@ -1983,7 +1999,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "45f939ce-c7e4-4d15-8777-f8821fc5cb2d")
 		(at 41.75 28)
@@ -2037,7 +2053,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 2.2 0)
@@ -2080,7 +2096,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PinSocket_1x04_P2.54mm_Vertical"
+	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "487396e6-0458-417d-a1af-4091e55bcc7e")
 		(at 26.19 28 90)
@@ -2345,7 +2361,7 @@
 			)
 		)
 	)
-	(footprint "R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "4f2d099b-6c2a-47a0-b829-2a8abde347c4")
 		(at 14 25)
@@ -2540,7 +2556,7 @@
 			)
 		)
 	)
-	(footprint "R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "51b8de34-77fd-4072-b36f-aa12cfa73701")
 		(at 53 19)
@@ -2735,7 +2751,7 @@
 			)
 		)
 	)
-	(footprint "C_0603_1608Metric"
+	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "53215f94-bba3-4a76-b5b5-206ed170ee1b")
 		(at 15 35)
@@ -2930,7 +2946,7 @@
 			)
 		)
 	)
-	(footprint "C_0603_1608Metric"
+	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "5c1df867-44a1-4a5d-a4db-34836e44e11f")
 		(at 47 25)
@@ -3125,7 +3141,7 @@
 			)
 		)
 	)
-	(footprint "SOT-23-6"
+	(footprint "Package_TO_SOT_SMD:SOT-23-6"
 		(layer "F.Cu")
 		(uuid "5f82e2b3-039f-4a15-a6f3-ec0331437f68")
 		(at 47 35)
@@ -3442,6 +3458,7 @@
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 22 "unconnected-(U3-FAULT_N-Pad4)")
 			(uuid "0282d40b-cd36-4dea-8bfe-5ca795b290dc")
 		)
 		(pad "5" smd roundrect
@@ -3473,7 +3490,7 @@
 			)
 		)
 	)
-	(footprint "R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "64753cfc-66a7-4efc-9837-21e26b34d7df")
 		(at 7 33)
@@ -3668,7 +3685,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "78d0837b-cc6c-4b32-b09d-850515232e51")
 		(at 41.75 51.8)
@@ -3722,7 +3739,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 2.2 0)
@@ -3765,7 +3782,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "SOT-23-6"
+	(footprint "Package_TO_SOT_SMD:SOT-23-6"
 		(layer "F.Cu")
 		(uuid "7efb930e-ba18-4f5f-8cdf-1d9922889026")
 		(at 47 20)
@@ -4082,6 +4099,7 @@
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 23 "unconnected-(U2-FAULT_N-Pad4)")
 			(uuid "d2da5440-c6e3-43f9-8419-13c6868adfc0")
 		)
 		(pad "5" smd roundrect
@@ -4113,7 +4131,7 @@
 			)
 		)
 	)
-	(footprint "R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "86e7a305-dfa0-4b03-a6ab-5560fef9dec9")
 		(at 39 23)
@@ -4308,7 +4326,7 @@
 			)
 		)
 	)
-	(footprint "R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "8b7c5583-0d6e-48e8-8020-99295fc4cb8d")
 		(at 10 30)
@@ -4503,7 +4521,7 @@
 			)
 		)
 	)
-	(footprint "R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a53156c7-7674-4a19-9309-5271749bdbe2")
 		(at 53 34)
@@ -4698,7 +4716,7 @@
 			)
 		)
 	)
-	(footprint "C_0603_1608Metric"
+	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c9dd1fe2-f504-49ac-9d8e-697dadb02da8")
 		(at 47 40)
@@ -4893,7 +4911,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint_Pad_D1.5mm"
+	(footprint "TestPoint:TestPoint_Pad_D1.5mm"
 		(layer "F.Cu")
 		(uuid "dad3545b-ef0e-4f64-8ea4-44139940d6be")
 		(at 53 45)
@@ -4992,7 +5010,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "MountingHole_3.2mm_M3"
+	(footprint "MountingHole:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
 		(uuid "dae79c52-d333-47dc-932d-f10d77438a2a")
 		(at 56 56)
@@ -5046,7 +5064,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 3.2 0)
@@ -5089,7 +5107,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint_Pad_D1.5mm"
+	(footprint "TestPoint:TestPoint_Pad_D1.5mm"
 		(layer "F.Cu")
 		(uuid "dbe068ba-1100-497f-8b43-3c1f9d6c68fe")
 		(at 10 17)
@@ -5188,7 +5206,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "C_0603_1608Metric"
+	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "dcfbe769-a151-4c46-a79e-54d8d173d800")
 		(at 47 44)
@@ -5383,7 +5401,7 @@
 			)
 		)
 	)
-	(footprint "R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "f2b9323a-4f1f-4690-a159-d0bbf3fe1c72")
 		(at 35 22)

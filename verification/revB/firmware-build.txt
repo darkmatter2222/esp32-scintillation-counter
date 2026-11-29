@@ -1,7 +1,10 @@
 PASS: local PlatformIO build, 2026-11-29
-PlatformIO Core 6.2.0; espressif32 platform 6.12.0; ESP-IDF 5.5.0; XIAO ESP32S3, 8 MB flash.
+PlatformIO Core 6.1.18; espressif32 platform 6.12.0; ESP-IDF 5.5.0; XIAO ESP32S3, 8 MB flash.
 Telemetry disabled using PLATFORMIO_SETTING_ENABLE_TELEMETRY=no.
 RAM 14272 / 327680 bytes; application flash 254321 / 1048576 bytes.
 Host rates_test and health_test passed with -Wall -Wextra -Werror.
 Binary and source SHA256 values: firmware/dist/revB/manifest.json.
 No physical hardware tests performed.
+
+Rev B.1 verification: rebuilt from clean target dependencies. Repackaged the resulting bootloader, partition table and application; flash mapping matches generated flasher_args.json. Both firmware archives and the outer first-article ZIP were checked byte for byte.
+esptool 4.9.0: ESP32-S3 application checksum and image validation hash valid. Offline merge of the exact three packaged binaries succeeded at 0x0, 0x8000 and 0x10000 (320256 bytes including padding). USB transfer and real boot remain untested.

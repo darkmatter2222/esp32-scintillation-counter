@@ -16,7 +16,6 @@ with tempfile.TemporaryDirectory() as td:
    for pad in f.Pads():
     if pad.GetNumber() in ['', 'MP']:continue
     want=nets.get((ref,pad.GetNumber()),'');got=pad.GetNetname()
-    if want.startswith('unconnected-'):want=''
     assert want==got,(side,ref,pad.GetNumber(),want,got)
   bom={x['Designator'] for x in csv.DictReader(open(R/f'bom/revB-{side}.csv'))}
   assert refs==bom,(refs^bom)

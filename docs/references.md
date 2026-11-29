@@ -22,3 +22,8 @@ These external projects retain their own licenses. Consult the original revision
 - [Seeed module pinout](https://wiki.seeedstudio.com/xiao_esp32s3_pin_multiplexing/) and [XIAO mechanical and land-pattern sources](https://github.com/Seeed-Studio/OSHW-XIAO-Series).
 - [MAX5026 boost](https://www.analog.com/en/products/max5026.html), [TLV755P LDO](https://www.ti.com/product/TLV755P), [TLV3201 comparator](https://www.ti.com/product/TLV3201).
 - [PCBWay assembly capabilities](https://www.pcbway.com/assembly-capabilities.html) and [turnkey services](https://www.pcbway.com/pcb-assembly.html). Request specific terms for optical-sensor handling, programming and functional test.
+
+### B.1 bias changes
+
+- [TI LM4040-N](https://www.ti.com/lit/ds/symlink/lm4040-n.pdf), specifically the 10.0 V A-grade industrial SOT-23 option. Pin 1 is cathode, pin 2 anode and pin 3 floats on both independent strings.
+- [Panasonic EEE-FK1H470P](https://industrial.panasonic.com/ww/products/pt/aluminum-cap-smd/models/EEEFK1H470P), polarized 47 µF / 50 V output reservoir.

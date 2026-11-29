@@ -10,6 +10,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - run: python verification/revB/bias_transients.py
+      - run: python tools/check_package.py
       - run: pip install platformio==6.1.18
       - run: cc -std=c11 -Wall -Wextra -Werror -Ifirmware/include firmware/test/rates_test.c -o /tmp/rates_test && /tmp/rates_test
       - run: cc -std=c11 -Wall -Wextra -Werror -Ifirmware/include firmware/test/health_test.c -o /tmp/health_test && /tmp/health_test
