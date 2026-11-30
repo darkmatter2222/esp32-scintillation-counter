@@ -1,3 +1,5 @@
+**SAFETY HOLD — 30 November 2026. Do not order, assemble or power B.2 from these files. The misuse audit found unresolved protection gaps. Previous readiness statements and numerical transient safety claims are superseded. See [complete audit](../../../docs/safety-audit-2026-11-30.md).**
+
 # PCBWay Rev B.2 engineering first article
 
 **Matched engineering prototype: analog B.2, digital B.2.** The component scope includes U6–U9 (four LM4040AIM3-10.0/NOPB) and polarized C12 (positive to BOOST). The head adds an OPA2320 preamplifier, gain switch and multiturn threshold. See TUNING-AND-ACCEPTANCE.md.

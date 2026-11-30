@@ -34,6 +34,10 @@ def archive(files):
 
 
 def build():
+    import json
+    status = json.loads((ROOT / "verification/revB2/safety-status.json").read_text())
+    if status["status"] != "RELEASED":
+        raise RuntimeError("B.2 SAFETY HOLD: ordering packages withdrawn; see docs/safety-audit-2026-11-30.md")
     files = {"START-HERE.txt": GUIDE.encode()}
     for board, revision in (("analog", "Analog-B2"), ("digital", "Digital-B2")):
         folder = ORDER / board

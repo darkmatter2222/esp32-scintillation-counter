@@ -1,0 +1,5 @@
+Control topology: fixed feedback survives switch opening; RV1 is on low-voltage threshold nets.
+R28 at hypothetical 200 mA: 0.400 W versus 0.1 W rating: OVERLOAD.
+R14 with downstream short at 3.3 V: 0.1089 W versus 0.1 W rating: NO MARGIN.
+Nominal C4+C12 energy at 28.9 V: 21.59 mJ.
+HOLD enforced. Physical fault tests NOT PERFORMED. Hardware is NOT cleared.

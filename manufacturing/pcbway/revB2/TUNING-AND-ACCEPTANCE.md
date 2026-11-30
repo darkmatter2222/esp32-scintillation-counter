@@ -1,3 +1,5 @@
+**SAFETY HOLD — 30 November 2026. Do not order, assemble or power B.2 from these files. The misuse audit found unresolved protection gaps. Previous readiness statements and numerical transient safety claims are superseded. See [complete audit](../../../docs/safety-audit-2026-11-30.md).**
+
 # Rev B.2: adjustable low-energy counter
 
 **Fabrication status: engineering first article, not hardware-qualified.** Use the matched analog B.2 and digital B.2 files in [Rev-B2-PCBWay.zip](../manufacturing/pcbway/Rev-B2-PCBWay.zip). Earlier B.1/B archives do not contain this amplifier. Mechanical Rev 2B still names the suspended housing; it is a different revision sequence.

@@ -1,0 +1,3 @@
+**SAFETY HOLD — 30 November 2026. Do not order, assemble or power B.2 from these files. The misuse audit found unresolved protection gaps. Previous readiness statements and numerical transient safety claims are superseded. See [complete audit](../../docs/safety-audit-2026-11-30.md).**
+
+The two B.2 top-level ordering archives were withdrawn. Individual CAD, plots, older archives and historical manifests are retained as engineering records, not approved alternatives. Already downloaded archives cannot be recalled; discard them for ordering. No electronics revision is certified misuse-proof by this audit.

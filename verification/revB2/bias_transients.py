@@ -1,3 +1,5 @@
+# WITHDRAWN AS HARDWARE VALIDATION: assumed 0.18–1.1 W is not a validated MAX5026 model.
+# Retained only as an abstract stress calculation; see safety-audit-2026-11-30.md.
 """Behavioral time-domain stress test; assumptions are printed in the test record.
 
 The boost stage delivers bounded average power with a two-microsecond feedback
