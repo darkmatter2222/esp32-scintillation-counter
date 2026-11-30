@@ -11,6 +11,10 @@ B.3 implements resistor fault-power corrections and protected EVENT/bias-monitor
 - [Firmware — B.3 requires the new bias scale](firmware/README.md)
 - [Original B.2 misuse audit](docs/safety-audit-2026-11-30.md) — historical baseline
 
+## Intended owner workflow
+
+The next revision must support USB power, firmware upload and automatic electrical startup diagnostics without owner bench tests. Electrical qualification and per-unit acceptance belong to the assembler/test service before shipment. See the [factory acceptance requirements](docs/factory-acceptance.md). These are requirements, not completed B.3 features or an accepted factory quote.
+
 ## Mechanical assembly
 
 The [Rev 2B suspended detector](docs/rev2B-suspension.md) is the existing mechanical concept for the Landers, Frary & Clark CD V-715 Model 1A case. Its electronics references and fit claims predate B.3. Recheck component clearance, insulation, cables, trimmer/switch access and closed-lid suspension travel before approving it with B.3. The donor's original R/h scale does not calibrate this counter.
