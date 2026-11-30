@@ -2,7 +2,7 @@
 
 ## Revision 2A · LF&C CD V-715 Model 1A retrofit
 
-Matched rectangular B.1/B electronics, three-piece internal detector mount, protected optical chamber, free-standing sight-glass OLED, panel USB and a full half-case reservation for the bank. Added factory references, owner-photo estimates, CAD checks and print meshes. [Assembly and physical acceptance](docs/rev2A-retrofit.md).
+Matched rectangular B.1/B electronics, four-post lid-suspended internal detector mount, protected optical chamber, free-standing sight-glass OLED, panel USB and a full half-case reservation for the bank. Added factory references, owner-photo estimates, CAD checks and print meshes. [Assembly and physical acceptance](docs/rev2A-retrofit.md).
 
 ## Revision C engineering prototype
 

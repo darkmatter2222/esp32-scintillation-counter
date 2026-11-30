@@ -2,7 +2,7 @@ Item,Qty,Specification,Source or reference
 Analog and digital PCBAs,1 matched pair,Analog B.1 80 x 60 mm and digital B 60 x 60 mm,manufacturing/pcbway/Rev-2A-PCBWay.zip
 Donor shell and sight glass,1,Landers Frary & Clark CD V-715 Model 1A,Owner supplied
 Sealed crystal,1,Shalom EO 541-001 25 x 25 mm NaI(Tl) active size,Existing selection
-Printed insert,1 set,Opaque plate plus cup plus hood; fit gauge is a separate print,hardware/mechanical/rev2A/fit-check-STLs.zip
+Printed insert,1 set,Opaque plate plus cup plus hood and insulating drill-to-fit carrier; separate thin template,hardware/mechanical/rev2A/fit-check-STLs.zip
 Optical grease,1 small dab,Eljen EJ-550 or compatible optical coupling grease,Eljen
 Head harness,1,Pololu 5633 PH-style 5-pin 2 mm female/female 100 mm; verify straight-through,https://www.pololu.com/product/5633
 OLED jumpers,4,Adafruit 1954 male/female 150 mm 2.54 mm,https://www.adafruit.com/product/1954
@@ -17,4 +17,7 @@ Seals,1 each,Opaque 35 x 1 mm and 30 x 0.8 mm ID x section O-rings,Metric seal s
 Hood gasket,about 330 mm,1 mm black silicone cord cut to fit continuous rectangular groove,Seal supplier
 Cushion and shims,as fitted,Closed-cell black foam and measured matching PET shims,Owner fit
 Cable seal,small amount,Opaque neutral-cure electronics-grade sealant compatible with wire jacket,Electronics supplier
-Retention and insulation,as fitted,Thin removable interlocking pads; strap and anchors for bank; removable OLED adhesive; insulating sheet; opaque tape,Owner fit
+Retention and insulation,as fitted,Strap and anchors for bank; removable OLED adhesive; insulating sheet; opaque tape,Owner fit
+Carrier fasteners,4,Original donor screws and washers; match protrusion and thread engagement to original stack,Retain from LF&C board
+Hanger fasteners,4,M3 x 8 pan head with thin washers; engage printed bosses from lid side,Metric hardware
+Lateral damping rings,2,Soft opaque 29 mm ID x 1 mm section; fit to measured can,Metric seals

@@ -33,10 +33,10 @@ def check_mesh(data):
 def main():
     mech = ROOT / 'hardware/mechanical/rev2A'
     with ZipFile(mech / 'fit-check-STLs.zip') as kit:
-        assert set(kit.namelist()) == {'cup.stl', 'plate.stl', 'hood.stl', 'gauge.stl'}
+        assert set(kit.namelist()) == {'cup.stl', 'plate.stl', 'hood.stl', 'template.stl', 'carrier.stl'}
         sizes = {p:check_mesh(kit.read(p)) for p in kit.namelist()}
-        assert sizes['gauge.stl'] == (103, 96, 72), sizes
-    print('Closed print meshes and gauge dimensions verified')
+        assert sizes['template.stl'] == (194, 108, .8), sizes
+    print('Closed print meshes and transfer template dimensions verified')
     folder = ROOT / 'manufacturing/pcbway'
     with ZipFile(folder / 'PCBWay-upload-kit.zip') as original, ZipFile(folder / 'Rev-2A-PCBWay.zip') as kit:
         assert set(kit.namelist()) == set(original.namelist())

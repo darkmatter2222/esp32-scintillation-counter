@@ -1,6 +1,6 @@
-Geometries in cache: 96
-Geometry cache size in bytes: 955624
-CGAL Polyhedrons in cache: 24
-CGAL cache size in bytes: 29965600
-Total rendering time: 0:00:14.204
+Geometries in cache: 129
+Geometry cache size in bytes: 1288488
+CGAL Polyhedrons in cache: 36
+CGAL cache size in bytes: 74255632
+Total rendering time: 0:00:26.982
 Current top level object is empty.
