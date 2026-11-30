@@ -1,5 +1,10 @@
 {
-  "hardware/analog/analog.kicad_pcb": "aec71df56b07ab1fb4d0d0ba7a303cab9f8fcc71862f1fa3a40d87a89fb3de93",
+  "hardware/analog/Draft.pretty/MicroFC.kicad_mod": "63df43e1167a2c9914bd820c1c69833c93e1c1b2b6346909e886d778f2fbe9d9",
+  "hardware/analog/DraftCircuits.kicad_sym": "c978361ed91de4223447d39a15a93b38c78adba154984fb38b208368ce28f3e7",
+  "hardware/analog/analog.kicad_pcb": "9c56c9defc44db1d6b729724904bdccfcca381c2b2e4791433fcd6b7ed7cbab7",
+  "hardware/analog/analog.kicad_pro": "82af32037f01978d370135b66270df7956ca0b2016c7214c5c8589637ca3a6fc",
   "hardware/analog/analog.kicad_sch": "097545f3f9603979f6ab070c4d4db3d5f53c0db812e399fb7bc4f75610fb755e",
-  "hardware/analog/design.json": "74bc60c55bef092bf11f3ce226729a3e3bcc34b66c2faf0d4c19b45977029084"
+  "hardware/analog/design.json": "74bc60c55bef092bf11f3ce226729a3e3bcc34b66c2faf0d4c19b45977029084",
+  "hardware/analog/fp-lib-table": "b3be514e69f85be604104c1e6d537e39573ccb2e7a549ab97eae703a5583814a",
+  "hardware/analog/sym-lib-table": "5e10447b7afd111cac4a7cc5ea1c17aa9fb2752d82cfde1c7242ed340c5e150e"
 }

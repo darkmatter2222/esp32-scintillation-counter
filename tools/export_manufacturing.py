@@ -5,6 +5,12 @@ R=Path(__file__).resolve().parents[1];O=R/'manufacturing/pcbway/revB3';V=R/'veri
 def run(*args):subprocess.run(['kicad-cli',*map(str,args)],check=True,stdout=subprocess.DEVNULL)
 for side in ['analog','digital']:
  folder=O/side;gerber=folder/'gerbers';gerber.mkdir(parents=True,exist_ok=True);src=R/f'hardware/{side}/{side}'
+ project=json.loads(src.with_suffix('.kicad_pro').read_text())['board']['design_settings']
+ assert not project['drc_exclusions'], 'Release must not hide DRC exclusions'
+ for rule in ['min_clearance','min_track_width','min_via_annular_width','min_text_thickness']:
+  assert project['rules'][rule]>=.15,(side,rule)
+ for rule in ['clearance','shorting_items','unconnected_items','invalid_outline']:
+  assert project['rule_severities'][rule]=='error',(side,rule)
  run('pcb','drc','--schematic-parity','--exit-code-violations','-o',V/f'{side}-drc.txt',str(src)+'.kicad_pcb')
  run('sch','erc','--exit-code-violations','-o',V/f'{side}-erc.txt',str(src)+'.kicad_sch')
  run('pcb','export','gerbers','--layers','F.Cu,In1.Cu,In2.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,B.Paste,Edge.Cuts','-o',str(gerber)+'/',str(src)+'.kicad_pcb')
@@ -32,6 +38,6 @@ for side in ['analog','digital']:
  (folder/'positions-kicad.csv').unlink()
  with zipfile.ZipFile(folder/'gerbers.zip','w',zipfile.ZIP_DEFLATED) as z:
   for p in sorted(gerber.iterdir()):z.write(p,p.name)
- hashes={str(p.relative_to(R)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((R/f'hardware/{side}').iterdir()) if p.suffix in ['.kicad_pcb','.kicad_sch','.json']}
+ hashes={str(p.relative_to(R)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((R/f'hardware/{side}').rglob('*')) if p.is_file() and (p.suffix in ['.kicad_pcb','.kicad_sch','.kicad_pro','.kicad_mod','.kicad_sym','.json'] or p.name in ['fp-lib-table','sym-lib-table'])}
  (folder/'source-sha256.json').write_text(json.dumps(hashes,indent=2)+'\n')
  print(side,len(fitted),'assembly items; Gerbers/drills/CPL/BOM/PDF exported')

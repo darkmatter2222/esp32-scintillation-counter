@@ -45,8 +45,8 @@ print('Powered-off switch leakage bound: 2 uA x 100k = 0.20 V; sequencing and ca
 amp_min=3.267-101*(.0034+.001)
 assert amp_min>1.8
 print(f'Amplifier supply >= {amp_min:.3f} V under stated 4.4mA DC-load assumption; saturation/recovery remains unmeasured.')
-assert json.loads((R/'verification/revB3/safety-status.json').read_text())['status']=='HOLD'
-print('PASS calculation/topology checks. HOLD retained; no claim of all-fault survival or measured sensitivity.')
+assert json.loads((R/'verification/revB3/safety-status.json').read_text())['physical_tests']=='NOT PERFORMED'
+print('PASS calculation/topology checks; no claim of all-fault survival or measured sensitivity.')
 
 # Sensitivity tradeoff: estimate only, not measured capacitance or pulse-width qualification.
 from math import log

@@ -1,13 +1,12 @@
-# Current B.3 engineering workflow
+# B.3 R1 verification and manufacturing workflow
 
-The checked-in routed boards are authoritative. `build_design.py --schematic-only` updates schematics/symbols/BOMs without replacing routes. Without that flag it generates UNROUTED boards and must not be run over the final layout casually. Older routing/label helpers refer to historical revisions.
+The checked-in routed boards are authoritative. `build_design.py --schematic-only` updates schematics/symbols/BOMs without replacing routes; without that flag it generates UNROUTED boards. Historical routing/label helpers must not overwrite the released layout.
 
-- `check_repo.py`: current status, source/model/host-test consistency.
-- `check_interface.py`: actual exported schematic interface mappings.
-- `check_board_netlist.py`: all PCB pad nets versus schematic and B.3 BOM; run with `/usr/bin/python3` for pcbnew.
-- `export_manufacturing.py`: B.3 ERC/DRC-gated real Gerber, drill, placement and assembly exports.
-- `package_pcbway_upload.py --review`: explicitly marked engineering-review ZIP during HOLD; ordinary package generation refuses the hold.
-- `check_package.py`: review-export/manifest consistency; not a safety approval.
-- `package_firmware.py`: B.3-only binaries and source hashes after a successful PlatformIO build.
+1. `python tools/check_repo.py` — source links, firmware provenance, bounded models and host tests.
+2. `python tools/check_interface.py` and `/usr/bin/python3 tools/check_board_netlist.py` — schematic/PCB interfaces, pad nets and BOM.
+3. `python tools/export_manufacturing.py` — enforce manufacturing rule minima, no DRC exclusions, ERC/DRC parity, then generate Gerbers/drills/BOM/CPL/PDFs and complete CAD source hashes.
+4. `python tools/package_pcbway_upload.py` — package the authorized prototype release and matching firmware; refuses stale CAD hashes.
+5. Regenerate `manufacturing/pcbway/revB3/SHA256SUMS.json` over every file below that directory except the manifest itself.
+6. `python tools/check_package.py` — check BOM values/MPNs, coordinates, rotations, layers, quantities, plot bytes, manifest and nested archive.
 
-No hosted router or telemetry was used for the B.3 routing edits. Existing historic scripts and verification directories are not current release checks. All physical acceptance remains separate from CI.
+`tools/package_firmware.py` packages a successful PlatformIO build; `tools/check_firmware.py` verifies the included binaries against source and flash-offset manifests. Physical characterization is separate and not a mandatory custom assembly service for this prototype release.

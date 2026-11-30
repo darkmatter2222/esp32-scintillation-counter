@@ -1,5 +1,10 @@
 {
+  "hardware/digital/Draft.pretty/XIAO.kicad_mod": "0aa3a6382134aa305cb7d3108e0687b74022fc65d6f3dda4f82c18a22fa6f1ea",
+  "hardware/digital/DraftCircuits.kicad_sym": "a193c69e7b6c4d687c2f17ee8c585b90db20724d85b6011c88690c71a0b4e87d",
   "hardware/digital/design.json": "4fee4923af79854c88d1091d61a2630c57652f0b3a06de693e5c39e9309dd747",
-  "hardware/digital/digital.kicad_pcb": "7aafd6a439b5b61e093023968cf5da7fe4536a56fb48e512776e19a8ae85b263",
-  "hardware/digital/digital.kicad_sch": "48f146416fa8b61ddf80e19807de01665736a55e6e35127a57d75aebb8253049"
+  "hardware/digital/digital.kicad_pcb": "d276885f6a1d0f235b73b30180380e4113fc234f48c875c213f0df826e7f09b1",
+  "hardware/digital/digital.kicad_pro": "2ffa01c483e2dd26ba9c17a0ef0b4fb7195039a1fdae5f9ad938311ca7340f58",
+  "hardware/digital/digital.kicad_sch": "48f146416fa8b61ddf80e19807de01665736a55e6e35127a57d75aebb8253049",
+  "hardware/digital/fp-lib-table": "b3be514e69f85be604104c1e6d537e39573ccb2e7a549ab97eae703a5583814a",
+  "hardware/digital/sym-lib-table": "5e10447b7afd111cac4a7cc5ea1c17aa9fb2752d82cfde1c7242ed340c5e150e"
 }

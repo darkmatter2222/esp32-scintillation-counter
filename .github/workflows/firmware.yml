@@ -10,7 +10,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      # Transient model withdrawn as hardware validation; enforce the release hold.
+      # Transient model withdrawn as hardware validation; check bounded calculations.
       - run: python verification/revB3/safety_audit.py
       - run: pip install numpy scipy
       - run: python verification/revB3/front_end.py

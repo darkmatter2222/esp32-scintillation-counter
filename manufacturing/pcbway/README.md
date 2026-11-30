@@ -1,7 +1,7 @@
-# B.3 manufacturing status — HOLD
+# B.3 R1 turnkey prototype order
 
-**Do not submit an order from the historical ZIPs or the B.3 review exports.** B.3 is an engineering protection revision awaiting the remaining [acceptance gates](../../docs/revB3-protection.md). This page supersedes all earlier ordering instructions.
+[Download Rev-B3-R1-PCBWay-Turnkey.zip](Rev-B3-R1-PCBWay-Turnkey.zip) · [Upload instructions](../../docs/pcbway-order-guide.md) · [Audit](../../docs/audit-2026-11-30-release.md).
 
-Current editable CAD and BOMs identify B.3. The `revB3/` directory contains generated review exports, not an approved manufacturing release. [Rev-B3-ENGINEERING-REVIEW.zip](Rev-B3-ENGINEERING-REVIEW.zip) contains the matched review package with HOLD notices. It is for engineering review and quoting only, not authorization to fabricate or populate.
+Extract the outer kit and create one analog and one digital PCB + Assembly order. Each board folder supplies its Gerbers ZIP, BOM CSV, centroid CSV and assembly-details ZIP. The kit also includes compiled firmware for the owner to flash.
 
-B.2 ordering ZIPs were withdrawn. B/B.1/C/2A archives are historical snapshots and must not be substituted. A future approved package must identify the qualified board revisions, matching B.3 firmware, manufacturer-verified substitutions and recorded bench results.
+Status: prototype fabrication release after desktop checks. No custom factory test or owner bench-test prerequisite is imposed. Physical performance remains unmeasured. Older archives, including the previous B.3 review ZIP, are superseded; use only the R1 kit for this order.

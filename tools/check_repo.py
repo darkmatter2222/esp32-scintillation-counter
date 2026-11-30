@@ -1,4 +1,4 @@
-"""Check current B.3 source/model/host consistency. Does not clear hardware HOLD."""
+"""Check current B.3 source/model/host consistency. Does not establish physical qualification."""
 import csv,json,re,subprocess,sys,tempfile
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]
@@ -22,4 +22,4 @@ with tempfile.TemporaryDirectory() as td:
   out=str(Path(td)/name)
   subprocess.run(['cc','-std=c11','-Wall','-Wextra','-Werror','-I'+str(R/'firmware/include'),str(R/f'firmware/test/{name}_test.c'),'-o',out],check=True)
   subprocess.run([out],check=True)
-print('PASS B.3 sources, links, bounded models and native firmware tests. Hardware HOLD unchanged.')
+print('PASS B.3 sources, links, bounded models and native firmware tests. Physical performance remains unmeasured.')

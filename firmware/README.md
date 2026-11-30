@@ -1,4 +1,4 @@
-**B.3 engineering HOLD. Hardware acceptance is incomplete.** See [status](../docs/revB3-protection.md).
+**B.3 prototype firmware.** Included in the [B.3 R1 order kit](../manufacturing/pcbway/README.md). Physical performance is unmeasured; no mandatory custom factory test is part of this order.
 
 # Counter firmware for electronics B.3
 
@@ -37,4 +37,4 @@ cc -std=c11 -Wall -Wextra -Werror -Ifirmware/include firmware/test/health_test.c
 /tmp/health_test
 ```
 
-See [verification status](../verification/revB/README.md) and [unperformed hardware tests](../docs/revB-readiness.md). Compile success is not a hardware test. Rev B firmware expects the new pin-4 bias monitor and will show an error on a Rev A head.
+See [current verification](../verification/revB3/README.md) and the [audit](../docs/audit-2026-11-30-release.md). Compile success is not a hardware test. No analog pulse-injection path or firmware-controlled head disconnect exists on B.3; normal bias alone cannot prove a working optical/counting chain.

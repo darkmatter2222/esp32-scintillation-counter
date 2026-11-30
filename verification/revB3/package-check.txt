@@ -1,3 +1,4 @@
+PASS B.3 current source hashes, binary hashes, flash settings/offsets and firmware ZIP.
 analog 67 assembly items: values, MPNs, placement, source hashes and plots match
 digital 27 assembly items: values, MPNs, placement, source hashes and plots match
-PASS review package; ordinary ordering remains blocked by HOLD.
+PASS prototype ordering package, including rotations and complete source provenance.

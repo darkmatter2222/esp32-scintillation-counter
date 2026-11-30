@@ -1,6 +1,6 @@
 # B.3 protection changes and feedback disposition
 
-**30 November 2026 — engineering HOLD. No physical B.3 board has been powered or fault-tested.**
+**Historical engineering assessment, superseded for ordering by the [B.3 R1 prototype release](audit-2026-11-30-release.md).** No physical B.3 board has been powered or fault-tested. The qualification work below is optional characterization for this prototype, not a mandatory prerequisite to fabrication.
 
 B.3 replaces the editable B.2 electronics. Its changes are real schematic, routed-PCB, BOM and firmware changes, not just proposed substitutions. Existing board dimensions and PH-5 assignments are retained. Unchanged mechanical files remain a prior concept, not a new clearance certification.
 
@@ -35,7 +35,7 @@ For head divider Rt=100k and Rb=10k, series Rs=10k and ADC pulldown Rp=100k:
 
 A 4.5-ohm switch resistance adds 0.000495 to that factor. Resistor tolerance, diode/switch leakage and ADC calibration error are larger effects and require measurement. At 26.7 V bias expect roughly 2.04 V ADC, not B.2's 2.40 V. B.3 firmware is intentionally not interchangeable with the older divider layout.
 
-The EVENT resistor is deliberately lower than the ADC resistor to preserve short pulses. Its larger 1 W package retains fault-power margin: the conservative +30 V / -1% resistance bound is about 0.337 W. With an assumed 50 pF path capacitance and 3.0 V high, the estimated crossing time to the worst-case 3.465 V MCU high threshold is about 0.31 microseconds. This is not a measured capacitance or guaranteed minimum pulse width; it is why a blanket “less than 10 ns” claim is not used for the complete revised signal path.
+The EVENT resistor is deliberately lower than the ADC resistor to preserve short pulses. Its larger 1 W package retains fault-power margin: the conservative +30 V / -1% resistance bound is about 0.337 W. With an assumed 50 pF path capacitance and 3.0 V high, the estimated crossing time to the 2.599 V MCU high threshold (0.75 × a 3.465 V supply) is about 0.31 microseconds. This is not a measured capacitance or guaranteed minimum pulse width; it is why a blanket “less than 10 ns” claim is not used for the complete revised signal path.
 
 A dedicated reference can sink fault current; an ordinary LDO output must not be assumed to do so. At +30 V on both signal inputs, calculated sink current remains below the reference's 15 mA operating maximum. This calculation does not establish transient overshoot or minimum/maximum diode voltage across temperature. The TMUX powered-off leakage specification and 100k pulldowns give a 0.20 V DC bound under the specified 2 uA leakage assumption; actual rail collapse and C6 discharge must be scoped.
 
@@ -61,7 +61,7 @@ A dedicated reference can sink fault current; an ordinary LDO output must not be
 | Parts and assembly | Manufacturer must confirm availability, exact sensor land pattern/orientation, polarity and no optical-window contamination. No live stock guarantee. |
 | Firmware and sensitivity | Native tests and build evidence are recorded separately. Physical ADC calibration, display, counting, pulse fidelity, source/background separation and noise tests outstanding. |
 
-Because these gates remain, the repository cannot honestly be described as having all safety issues resolved. The hold is retained rather than interpreting the other AI's lower concern level as measured proof. Review exports are available to make the implemented changes inspectable; they are not fabrication authorization.
+These measurements remain outstanding. The owner-authorized B.3 R1 prototype release supersedes the earlier ordering hold without labeling any unperformed test PASS. See the current order guide; this historical assessment is not the assembly contract.
 
 ## Bring-up record to complete before changing status
 

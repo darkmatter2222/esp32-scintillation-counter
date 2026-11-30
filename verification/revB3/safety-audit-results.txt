@@ -5,5 +5,5 @@ R8: conservative 3.333 V short bound 0.0239 W / 0.10 W rating; ambient derating/
 Bias scale 13.10; max 4.5-ohm switch adds 0.000495.
 Powered-off switch leakage bound: 2 uA x 100k = 0.20 V; sequencing and capacitor discharge need bench verification.
 Amplifier supply >= 2.823 V under stated 4.4mA DC-load assumption; saturation/recovery remains unmeasured.
-PASS calculation/topology checks. HOLD retained; no claim of all-fault survival or measured sensitivity.
+PASS calculation/topology checks; no claim of all-fault survival or measured sensitivity.
 Assuming 50pF and 3.0V high, VIH crossing estimate 309ns; real minimum pulse width must be measured.

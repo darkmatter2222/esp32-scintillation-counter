@@ -19,4 +19,10 @@ jobs:
           version=$(cat VERSION)
           [[ "$version" =~ ^v[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
           test -s "releases/$version.md"
-          gh release create "$version" --target "$GITHUB_SHA" --title "$version" --notes-file "releases/$version.md"
+          gh release create "$version" --target "$GITHUB_SHA" --title "$version" --notes-file "releases/$version.md" \
+            manufacturing/pcbway/Rev-B3-R1-PCBWay-Turnkey.zip \
+            firmware/dist/revB3-firmware.zip \
+            manufacturing/pcbway/Rev-B3-R1-SHA256SUMS.txt \
+            'manufacturing/pcbway/revB3/analog/assembly-F.pdf#Analog-front-assembly.pdf' \
+            'manufacturing/pcbway/revB3/analog/assembly-B.pdf#Analog-back-assembly.pdf' \
+            'manufacturing/pcbway/revB3/digital/assembly-F.pdf#Digital-front-assembly.pdf'

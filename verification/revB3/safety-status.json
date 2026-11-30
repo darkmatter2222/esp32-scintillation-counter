@@ -1,6 +1,7 @@
 {
   "revision": "B.3",
-  "status": "HOLD",
+  "package_revision": "R1",
+  "status": "PROTOTYPE_RELEASE",
   "physical_tests": "NOT PERFORMED",
-  "reason": "Protection changes require complete electrical and physical qualification."
+  "reason": "Owner-authorized first prototype fabrication and turnkey assembly after desktop verification. Custom factory qualification is optional; performance is not physically validated."
 }

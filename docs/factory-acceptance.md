@@ -1,6 +1,6 @@
 # Factory acceptance and owner startup workflow
 
-Status: requirements for the next electronics revision, not evidence of implementation or acceptance. B.3 remains on hold. No factory has yet agreed to execute this procedure.
+Status: archived proposal for a future qualification program. Superseded for the B.3 R1 prototype order by [the current order guide](pcbway-order-guide.md). None of the redesign or custom testing below is mandatory for this owner-authorized prototype. These features and tests are not claimed as implemented or completed. No factory has agreed to this proposal.
 
 ## Owner workflow
 
