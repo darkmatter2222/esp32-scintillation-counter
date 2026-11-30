@@ -11,7 +11,7 @@ B.3 replaces the editable B.2 electronics. Its changes are real schematic, route
 | R28 may overheat | 100 ohm, 1206, 0.25 W RC1206FR-07100RL; rerouted to the larger footprint | 3.333 V / -1% resistance fault calculation is approximately 0.112 W. Closed-case temperature and abnormal supply behavior unmeasured. |
 | R14 has no short margin | 220 ohm RC0603FR-07220RL | Same bound approximately 0.051 W versus 0.1 W. |
 | R8 has no output-short margin | 470 ohm RC0603FR-07470RL | Same bound approximately 0.024 W versus 0.1 W; output drive can reduce actual dissipation. |
-| Protect MCU inputs | Each input has 10 kohm / 0.25 W series resistance and BAT54S clamps. Upper clamps terminate at a dedicated 3.0 V LM4040 sink, not at the MCU supply. TMUX1511 isolates the two signals when its supply is absent. | Added current-sink capacity and powered-off isolation address omissions in a simple diode-to-3V3 proposal. Positive DC fault calculations are bounded to +30 V with healthy protection. Negative faults, fast transients, power sequencing, tolerances and actual clamp voltage still need qualification; not an all-fault guarantee. |
+| Protect MCU inputs | EVENT has 2.7 kohm / 1 W series resistance; BIAS_MON has 10 kohm / 0.25 W. Both have BAT54S clamps. Upper clamps terminate at a dedicated 3.0 V LM4040 sink, not at the MCU supply. TMUX1511 isolates the two signals when its supply is absent. | Added current-sink capacity and powered-off isolation address omissions in a simple diode-to-3V3 proposal. Positive DC fault calculations are bounded to +30 V with healthy protection. Negative faults, fast transients, power sequencing, tolerances and actual clamp voltage still need qualification; not an all-fault guarantee. |
 | Bias scale change | R5=10k, R6=100k, new B.3 firmware scale **13.10** | The suggested 11.21 assumes R6 remains 1M. B.3 uses 100k to bound powered-off leakage voltage, so 11.21 is not correct here. |
 | C17 part identity uncertain | GRM188C71C475KE21D, 4.7 uF, 16 V, X7S, same 0603 footprint | Manufacturer-authored datasheet available. This is a deliberate dielectric/MPN change from the previous R71 listing, not an assertion they are identical. Confirm effective capacitance and supply availability. |
 | Stale ordering links | Replaced current landing pages and introduced explicit review/hold status | Old firmware and old order archives are not B.3-compatible release files. |
@@ -24,7 +24,7 @@ Digital J1 retains: 1 GND, 2 HEAD_5V, 3 EVENT, 4 BIAS_MON, 5 GND. Neither the ga
 
 | Signal | Entry resistor | Clamped node | Isolator pins | MCU node / pulldown |
 |---|---|---|---|---|
-| EVENT | R1 10k, 1206 | EVENT_CLAMP, D1 | U5 2 -> 3, enable 1 | GPIO2, R2 100k |
+| EVENT | R1 2.7k, 2512, 1 W | EVENT_CLAMP, D1 | U5 2 -> 3, enable 1 | GPIO2, R2 100k |
 | BIAS_MON | R5 10k, 1206 | BIAS_CLAMP, D2 | U5 5 -> 6, enable 4 | BIAS_ADC, R6 100k |
 
 D1/D2 BAT54S: pin 1 GND, pin 2 CLAMP_3V0, pin 3 signal. U4 LM4040AIM3-3.0: pin 1 cathode at CLAMP_3V0, pin 2 anode at GND, pin 3 unused. R9 feeds the reference from D3V3; C7 bypasses it. U5 has its own C8 bypass; unused channels are grounded and disabled.
@@ -34,6 +34,8 @@ For head divider Rt=100k and Rb=10k, series Rs=10k and ADC pulldown Rp=100k:
 `Vbias/Vadc = 1 + Rs/Rp + Rt/Rb + Rt/Rp + Rt*Rs/(Rb*Rp) = 13.10`.
 
 A 4.5-ohm switch resistance adds 0.000495 to that factor. Resistor tolerance, diode/switch leakage and ADC calibration error are larger effects and require measurement. At 26.7 V bias expect roughly 2.04 V ADC, not B.2's 2.40 V. B.3 firmware is intentionally not interchangeable with the older divider layout.
+
+The EVENT resistor is deliberately lower than the ADC resistor to preserve short pulses. Its larger 1 W package retains fault-power margin: the conservative +30 V / -1% resistance bound is about 0.337 W. With an assumed 50 pF path capacitance and 3.0 V high, the estimated crossing time to the worst-case 3.465 V MCU high threshold is about 0.31 microseconds. This is not a measured capacitance or guaranteed minimum pulse width; it is why a blanket “less than 10 ns” claim is not used for the complete revised signal path.
 
 A dedicated reference can sink fault current; an ordinary LDO output must not be assumed to do so. At +30 V on both signal inputs, calculated sink current remains below the reference's 15 mA operating maximum. This calculation does not establish transient overshoot or minimum/maximum diode voltage across temperature. The TMUX powered-off leakage specification and 100k pulldowns give a 0.20 V DC bound under the specified 2 uA leakage assumption; actual rail collapse and C6 discharge must be scoped.
 
@@ -76,3 +78,5 @@ For fault tests record supply capability, fault location/duration, voltage wavef
 - [Yageo RC1206FR-07100RL](https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100RL): exact resistor specification.
 - [Murata GRM188C71C475KE21 manufacturer datasheet](https://www.mouser.com/datasheet/2/281/1/GRM188C71C475KE21_01A-1985653.pdf): C17 replacement specification.
 - [MAX5026](https://www.analog.com/media/en/technical-documentation/data-sheets/MAX5025-MAX5028.pdf): converter limits and topology; no validated transient model is claimed.
+
+- [Vishay CRCW datasheet](https://www.vishay.com/docs/20035/dcrcwe3.pdf): 2512 resistor ratings and derating.

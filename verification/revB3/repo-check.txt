@@ -1,11 +1,13 @@
+PASS B.3 current source hashes, binary hashes, flash settings/offsets and firmware ZIP.
 R28: conservative 3.333 V short bound 0.1122 W / 0.25 W rating; ambient derating/temperature still require measurement.
 R14: conservative 3.333 V short bound 0.0510 W / 0.10 W rating; ambient derating/temperature still require measurement.
 R8: conservative 3.333 V short bound 0.0239 W / 0.10 W rating; ambient derating/temperature still require measurement.
-+30 V on both signal inputs: reference-current bound 5.961 mA (<15 mA); NOT a measured clamp-voltage or transient result.
++30 V on both signal inputs: reference-current bound 13.343 mA (<15 mA); NOT a measured clamp-voltage or transient result.
 Bias scale 13.10; max 4.5-ohm switch adds 0.000495.
 Powered-off switch leakage bound: 2 uA x 100k = 0.20 V; sequencing and capacitor discharge need bench verification.
 Amplifier supply >= 2.823 V under stated 4.4mA DC-load assumption; saturation/recovery remains unmeasured.
 PASS calculation/topology checks. HOLD retained; no claim of all-fault survival or measured sensitivity.
+Assuming 50pF and 3.0V high, VIH crossing estimate 309ns; real minimum pulse width must be measured.
 10 C   BOOST 26.222..27.166 V   sensor 25.880..26.923 V
 25 C   BOOST 26.366..27.318 V   sensor 26.023..27.073 V
 40 C   BOOST 26.555..27.532 V   sensor 26.210..27.286 V

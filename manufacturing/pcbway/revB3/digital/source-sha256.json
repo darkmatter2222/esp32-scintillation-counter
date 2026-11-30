@@ -1,5 +1,5 @@
 {
-  "hardware/digital/design.json": "12de73388595ab66d2036983e715e742be8cf0be5312bcb510963e0e6bb2f2f1",
-  "hardware/digital/digital.kicad_pcb": "b197b9c6e2f9b553785cefc2fd8cff501224c3cfa1bfecc7f921c2a636ea7890",
-  "hardware/digital/digital.kicad_sch": "4b270849b935d12e2ef7f037fdc37cd8da47136b7f549c8a205270360dc1b841"
+  "hardware/digital/design.json": "4fee4923af79854c88d1091d61a2630c57652f0b3a06de693e5c39e9309dd747",
+  "hardware/digital/digital.kicad_pcb": "7aafd6a439b5b61e093023968cf5da7fe4536a56fb48e512776e19a8ae85b263",
+  "hardware/digital/digital.kicad_sch": "48f146416fa8b61ddf80e19807de01665736a55e6e35127a57d75aebb8253049"
 }

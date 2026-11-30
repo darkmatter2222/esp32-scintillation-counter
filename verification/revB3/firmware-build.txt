@@ -1,6 +1,10 @@
-B.3 firmware build status at source publication:
+B.3 firmware: ESP32 target build and packaging PASS in GitHub Actions.
+Run: https://github.com/darkmatter2222/esp32-scintillation-counter/actions/runs/46461066114
+Source commit: 5d598f9f996528925d293b36492ba8a107ee1536
+Artifact ID: 15399825653
+Downloaded artifact SHA256: 1958e29ff04afd3830b2418e9c9859a83236db6a3d8317619b054f53acff194f
+Artifact digest, every manifest firmware-source hash and all image hashes verified locally.
+Subsequent R1/layout/docs changes do not change the hashed firmware sources.
 Native health/scaling and rate tests: PASS.
-ESP32 target build: in progress locally (first installation of pinned toolchain and ESP-IDF).
-No old binary is claimed to match the B.3 source. GitHub Actions builds B.3 separately
-and publishes a revision-named engineering firmware artifact on success.
+Local clean target build encountered mirror/storage issues; CI provides the successful target-build evidence.
 Physical flashing and hardware acceptance: NOT PERFORMED.

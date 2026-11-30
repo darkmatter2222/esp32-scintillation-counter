@@ -18128,7 +18128,7 @@
 			)
 		)
 	)
-	(gr_text "1 GND  2 +5V  3 EVENT  4 BIAS/11  5 GND"
+	(gr_text "1 GND  2 +5V  3 EVENT  4 BIAS_MON  5 GND"
 		(at 50 58 0)
 		(layer "B.SilkS")
 		(uuid "563068fc-24c9-4a11-af7c-01f448701b76")

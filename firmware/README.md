@@ -6,7 +6,7 @@ This firmware source now targets the B.3 electrical divider. Do not flash it to 
 
 Target: factory-mounted **Seeed XIAO ESP32S3**, 8 MB flash, ESP-IDF 5.5.0 via pinned PlatformIO `espressif32@6.12.0`. The same USB-C port supplies power and programs it. No battery or external programmer is required for normal upload. The XIAO's onboard BOOT/RESET controls remain available for recovery inside the enclosure; no additional user buttons are fitted.
 
-Build the B.3 firmware from source using the commands below. A compiled image is available only after a successful B.3 build; older files under `dist/revB` are historical and incompatible.
+[Download the compiled B.3 engineering firmware](dist/revB3-firmware.zip), with flash instructions and verified source/image hashes, or build it using the commands below. It was built successfully by [GitHub Actions](https://github.com/darkmatter2222/esp32-scintillation-counter/actions/runs/46461066114). Older files under `dist/revB` are historical and incompatible.
 
 Install PlatformIO Core 6.1.18 on a computer, connect a **data-capable** USB cable, then from this repository:
 

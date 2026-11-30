@@ -56,7 +56,7 @@ def build(review=False):
         with (folder / "BOM.csv").open(newline="") as source:
             rows = csv.DictReader(source)
             data = io.StringIO(newline="")
-            writer = csv.writer(data)
+            writer = csv.writer(data,lineterminator="\n")
             writer.writerow(["Designator", "Quantity", "Manufacturer Part Number", "Value", "Package", "Side"])
             for row in rows:
                 writer.writerow([row[k] for k in ("Designator", "Quantity", "MPN", "Value", "Footprint", "Side")])

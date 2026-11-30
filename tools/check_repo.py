@@ -14,6 +14,7 @@ for name in ['README.md','firmware/README.md','hardware/analog/README.md','hardw
  for target in re.findall(r'\]\(([^)]+)\)',p.read_text()):
   if '://' in target or target.startswith('#'):continue
   assert (p.parent/target.split('#')[0]).exists(),(name,target)
+subprocess.run([sys.executable,str(R/'tools/check_firmware.py')],check=True)
 for name in ['safety_audit.py','bias_corners.py','front_end.py','test_compare_source.py']:
  subprocess.run([sys.executable,str(R/'verification/revB3'/name)],check=True)
 with tempfile.TemporaryDirectory() as td:

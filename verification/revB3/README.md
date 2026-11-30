@@ -13,7 +13,7 @@ All physical tests are **NOT PERFORMED**. See [change disposition and remaining 
 | Ideal front-end stability / trigger model | PASS; `front-end-model-results.txt`; not a measured keV threshold or noise qualification |
 | Native firmware tests | Bias scale/health and rate/window tests pass |
 | Background/source log tool | Parsing, invalid-window rejection and rate-comparison tests pass |
-| ESP32 target build | See firmware build record; no binary is considered current merely because an older image exists |
+| ESP32 target build | PASS in GitHub Actions; downloaded B.3 artifact digest and current firmware-source/image hashes verified; see `firmware-build.txt` |
 | Manufacturing review package | Generated real exports and consistency check; see `package-check.txt` |
 | Visual review | Analog/digital front assembly PDFs inspected; no physical fit claim |
 

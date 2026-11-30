@@ -36,7 +36,7 @@ for side in ('analog','digital'):
   text('SW1: 1-2 = 11x | 2-3 = 21x',18,51,p.B_SilkS,.8)
   text('TP7 AMP',6,20,p.B_SilkS)
   text('TP8 BASE',33,18,p.B_SilkS)
-  text('1 GND  2 +5V  3 EVENT  4 BIAS/11  5 GND',50,58,p.B_SilkS)
+  text('1 GND  2 +5V  3 EVENT  4 BIAS_MON  5 GND',50,58,p.B_SilkS)
   # Component IDs next to bodies; legend carries values on opposite face.
   for f in b.GetFootprints():
    if f.GetReference() not in d:continue

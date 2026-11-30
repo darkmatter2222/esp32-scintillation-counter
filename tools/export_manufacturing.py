@@ -24,11 +24,11 @@ for side in ['analog','digital']:
   doc.save(str(pdf)+'.tmp');doc.close();os.replace(str(pdf)+'.tmp',pdf)
  rows=list(csv.DictReader(open(R/f'bom/revB3-{side}.csv')));fitted=[x for x in rows if not x['Designator'].startswith('TP')]
  with open(folder/'BOM.csv','w') as f:
-  w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(fitted)
+  w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator="\n");w.writeheader();w.writerows(fitted)
  positions=list(csv.DictReader(open(folder/'positions-kicad.csv')));refs={x['Designator'] for x in fitted};positions=[x for x in positions if x['Ref'] in refs]
  assert {x['Ref'] for x in positions}==refs
  with open(folder/'CPL.csv','w') as f:
-  w=csv.DictWriter(f,fieldnames=list(positions[0]));w.writeheader();w.writerows(positions)
+  w=csv.DictWriter(f,fieldnames=list(positions[0]),lineterminator="\n");w.writeheader();w.writerows(positions)
  (folder/'positions-kicad.csv').unlink()
  with zipfile.ZipFile(folder/'gerbers.zip','w',zipfile.ZIP_DEFLATED) as z:
   for p in sorted(gerber.iterdir()):z.write(p,p.name)

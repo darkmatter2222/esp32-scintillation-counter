@@ -126,10 +126,10 @@
   },
   {
     "ref": "R1",
-    "value": "10k",
-    "footprint": "Resistor_SMD:R_1206_3216Metric",
-    "mpn": "RC1206FR-0710KL",
-    "cost": ".10",
+    "value": "2.7k",
+    "footprint": "Resistor_SMD:R_2512_6332Metric",
+    "mpn": "CRCW25122K70FKEG",
+    "cost": ".15",
     "side": "front",
     "pins": {
       "1": [
@@ -144,9 +144,9 @@
       ]
     },
     "pos": [
-      14.0,
-      25.0,
-      0.0
+      10,
+      24.5,
+      0
     ]
   },
   {
