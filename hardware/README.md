@@ -1,3 +1,3 @@
 # Hardware
 
-Open the .kicad_pro in either the [analog board](analog/) or [digital board](digital/) directory with KiCad 9. Each project includes its schematic, PCB placement, symbols and candidate footprints. See the [face views](../docs/figures/assembly-revA.png) and [mechanical scope](mechanical/README.md). Board revision A is in design review.
+Revision 2A uses [analog B.1](analog/) and [digital B](digital/) on the [CD V-715 insert](../docs/rev2A-retrofit.md). Open either KiCad 9 project for its routed PCB, schematic, symbols and footprints. The two sets of mounting holes match this insert. [Round Rev C sources](revC/) belong to the previous cylindrical probe.

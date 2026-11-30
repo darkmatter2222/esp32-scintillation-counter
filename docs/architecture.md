@@ -1,6 +1,6 @@
-# Rev B architecture and interface
+# Electrical architecture for the Rev 2A retrofit and Rev B boards
 
-A compliant 5 V USB source connects to the factory-mounted XIAO ESP32S3's USB-C port. Its 5 V rail feeds a PTC and TPS2553-limited detector branch. A separate TPS2553 limits the OLED's 3.3 V branch. No battery is connected. Firmware leaves Wi-Fi/Bluetooth uninitialized.
+A compliant 5 V USB source connects to the factory-mounted XIAO ESP32S3's USB-C port. Its 5 V rail feeds a PTC and TPS2553-limited detector branch. A separate TPS2553 limits the OLED's 3.3 V branch. In the Rev 2A donor, the enclosed power bank supplies this USB input. No raw cell connects to either board. The [retrofit power modes](rev2A-retrofit.md#usb-and-battery-modes) describe service and charging. Firmware leaves Wi-Fi/Bluetooth uninitialized.
 
 The analog head uses reverse-polarity protection, a TLV75533 LDO, MAX5026 boost from the protected USB input, two 10 V references in the converter feedback string, and a separate pair in the independent TLV3012B overvoltage shutdown, 1 kΩ / 1 µF bias filter, MICROFC-60035 SiPM, 100 Ω anode load, low-capacitance clamps and TLV3201 discriminator. R15 and the small RV1 trim span bound the nominal threshold near 20 mV across the whole travel. No production or owner adjustment is specified. The comparator supply has an additional RC filter. EVENT goes to the ESP32 hardware pulse counter.
 

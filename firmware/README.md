@@ -1,4 +1,6 @@
-# Rev B counter firmware
+# Counter firmware for Rev 2A and Rev B
+
+The LF&C retrofit uses the existing rectangular board pair and this firmware image. To flash through its panel port, disconnect the bank from the XIAO and seat the panel extension in the XIAO USB-C receptacle. For portable use connect the bank's regulated 5 V USB output to the XIAO. See the [power-mode table](../docs/rev2A-retrofit.md#usb-and-battery-modes).
 
 Target: factory-mounted **Seeed XIAO ESP32S3**, 8 MB flash, ESP-IDF 5.5.0 via pinned PlatformIO `espressif32@6.12.0`. The same USB-C port supplies power and programs it. No battery or external programmer is required for normal upload. The XIAO's onboard BOOT/RESET controls remain available for recovery inside the enclosure; no additional user buttons are fitted.
 

@@ -1,5 +1,5 @@
 # PCBWay manufacturing
 
-Use the [Rev B first-article package](revB/README.md). It contains actual routed-board Gerbers, drills, BOM/CPL and assembly PDFs. Read [remaining physical tests](../../docs/revB-readiness.md) before ordering.
+The **Rev 2A LF&C retrofit** uses the matched rectangular [PCBWay upload kit](Rev-2A-PCBWay.zip). Extract once and upload each board's four files in a separate PCB + Assembly inquiry. The folders identify the physical boards as Analog-B1 and Digital-B. [Retrofit assembly](../../docs/rev2A-retrofit.md) · [Fabrication settings](revB/README.md) · [Checks and outstanding fit tests](../../verification/rev2A/README.md).
 
-`revA-draft1.md` is historical and not an ordering instruction for the current boards.
+The [round Rev C kit](Rev-C-PCBWay.zip) belongs to the earlier cylindrical housing.

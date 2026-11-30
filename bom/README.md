@@ -1,4 +1,6 @@
-# Rev B cost basis
+# Rev 2A parts and electronics cost basis
+
+The [owner parts list](rev2A-owner.csv) covers the LF&C insert, bank, port, screen leads and optical parts. Rev 2A reuses the rectangular B.1/B board population.
 
 Current electronic planning allowances: analog **$49.72**, digital **$12.65**, combined **$62.37 per pair**. These are carried/estimated material allowances, not current distributor prices or a PCBWay quotation. Added protection parts use explicit provisional allowances. No OLED or crystal is included. Testpoints are fabricated copper and cost no purchased part.
 
