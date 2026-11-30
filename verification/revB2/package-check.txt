@@ -1,0 +1,4 @@
+analog: 67 BOM/placement rows and Gerber files match
+digital: 20 BOM/placement rows and Gerber files match
+Firmware binaries, source manifests and complete order archive match
+PCBWay upload kit matches the audited sources

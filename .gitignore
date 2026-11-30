@@ -8,3 +8,6 @@ firmware/sdkconfig.*
 *.kicad_sch-bak
 fp-info-cache
 ~*.lck
+
+__pycache__/
+*.pyc

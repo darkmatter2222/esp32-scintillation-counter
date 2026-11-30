@@ -1,3 +1,7 @@
+## Current B.2 workflow
+
+`build_design.py --schematic-only` updates schematics/symbols/BOMs while preserving routed boards. `label_revB2.py` is idempotent. Export and package scripts now target revB2. `compare_source.py` compares settled USB log windows; see docs/revB2-low-energy.md. Current validation is in verification/revB2; older reports remain historical.
+
 # Engineering tools
 
 Run from repository root. `check_interface.py`, `check_board_netlist.py` and `export_manufacturing.py` validate/export the current routed CAD. The PCB pad comparison uses `/usr/bin/python3` with KiCad 9's pcbnew module. The export script uses Python with PyMuPDF and `kicad-cli`.

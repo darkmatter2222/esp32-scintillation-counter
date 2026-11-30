@@ -1,3 +1,5 @@
+> **Electronics update:** current CAD is B.2. Use [B.2 circuit, tuning and order files](revB2-low-energy.md). Electrical values and B.1/B order links below are historical. Mechanical fit remains subject to physical verification.
+
 # Revision 2A · CD V-715 Model 1A retrofit
 
 The detector hangs from the **four factory PCB mounting posts**. The factory screws hold an insulating replacement carrier. Four separate fasteners secure the sealed optical cartridge to its underside. The digital PCB sits on the lid-facing side of the carrier beside the cup. The other end is open for the strapped USB power bank after trimming the carrier to the donor. The OLED attaches behind the sight glass on flexible leads and the selector opening stays covered. Neither PCB carries the crystal's weight.

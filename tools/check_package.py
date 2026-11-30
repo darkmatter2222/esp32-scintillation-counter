@@ -8,7 +8,7 @@ from zipfile import ZipFile
 from package_pcbway_upload import KIT, build, verify
 
 ROOT = Path(__file__).resolve().parents[1]
-ORDER = ROOT / "manufacturing/pcbway/revB"
+ORDER = ROOT / "manufacturing/pcbway/revB2"
 
 
 def digest(path):
@@ -65,7 +65,7 @@ with ZipFile(ORDER / "revB-firmware.zip") as archive:
         assert archive.read(name) == (firmware / Path(name).name).read_bytes()
 
 files = {str(p.relative_to(ORDER)):p for p in ORDER.rglob("*") if p.is_file()}
-verify_archive(ORDER.parent / "revB-first-article.zip", files)
+verify_archive(ORDER.parent / "revB2-first-article.zip", files)
 expected = json.loads(files.pop("SHA256SUMS.json").read_text())
 assert expected == {name:digest(p) for name,p in files.items()}
 print("Firmware binaries, source manifests and complete order archive match")

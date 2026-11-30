@@ -1,0 +1,7 @@
+10 C   BOOST 26.222..27.166 V   sensor 25.882..26.925 V
+25 C   BOOST 26.366..27.318 V   sensor 26.024..27.075 V
+40 C   BOOST 26.555..27.532 V   sensor 26.212..27.287 V
+1984 bounded DC cases; OVP rising envelope 27.858..28.787 V
+Minimum normal/trip separation 0.326 V; minimum branch current 166.4 uA
+SiPM modeled operating overvoltage 1.104..2.961 V; maximum static at trip 4.568 V
+48 behavioral cases; peak BIAS 28.543 V; peak BOOST 28.816 V; latest initial 25 V crossing 118.7 ms

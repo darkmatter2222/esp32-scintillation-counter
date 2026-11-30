@@ -1,0 +1,1 @@
+PASS: native rates and bias health tests compiled with -Wall -Wextra -Werror and passed.

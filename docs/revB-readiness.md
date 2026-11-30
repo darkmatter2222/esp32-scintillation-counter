@@ -1,3 +1,5 @@
+> **Electronics update:** current CAD is B.2. Use [B.2 circuit, tuning and order files](revB2-low-energy.md). Electrical values and B.1/B order links below are historical. Mechanical fit remains subject to physical verification.
+
 # Rev B: audit closure and first-article readiness
 
 **Rev B.1 resolves the static regulation/OVP overlap. The populated assembly remains physically unqualified.** The PCBWay package contains real fabrication outputs, not placement-only placeholders. The ordering scope covers populated boards only. The engineering characterization below is outstanding and is outside the purchase order. CAD checks cannot establish that a scintillation detector is quiet, efficient, or safe under every fault.

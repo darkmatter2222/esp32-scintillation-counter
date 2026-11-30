@@ -1074,7 +1074,7 @@
 				)
 			)
 		)
-		(property "Value" "100mA hold PTC"
+		(property "Value" "500mA hold PTC"
 			(at 0 1.83 0)
 			(layer "F.Fab")
 			(uuid "c1b43a8d-e94b-4524-a18b-c73acffb6978")
@@ -2574,7 +2574,7 @@
 				)
 			)
 		)
-		(property "Value" "210k"
+		(property "Value" "100k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "1db6d622-c440-46d7-9bbe-abc088f62ca4")
@@ -3800,7 +3800,7 @@
 				)
 			)
 		)
-		(property "Value" "130mA power limit"
+		(property "Value" "head current limit ~270mA"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(uuid "6f934228-a005-404f-8073-952678ccee41")
@@ -5995,7 +5995,7 @@
 			)
 		)
 	)
-	(gr_text "F1 100mA PTC"
+	(gr_text "F1 500mA PTC"
 		(at 10 14 0)
 		(layer "B.SilkS")
 		(uuid "08af5592-63d8-4719-9ecd-b81e44b2c94c")
@@ -6211,7 +6211,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "R3 210k"
+	(gr_text "R3 100k"
 		(at 30 22 0)
 		(layer "B.SilkS")
 		(uuid "a75e92ab-2728-4019-9888-7dab1286e95b")

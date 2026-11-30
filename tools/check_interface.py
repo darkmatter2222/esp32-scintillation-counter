@@ -16,6 +16,6 @@ with tempfile.TemporaryDirectory() as t:
         assert nets['digital']['J2',pin]=='/'+name,pin
     for pin,name in [('1','BIAS_ADC'),('2','GPIO2'),('5','OLED_SDA'),('6','OLED_SCL'),('12','D3V3')]:
         assert nets['digital']['U1',pin]=='/'+name,pin
-    for pin,name in [('1','CMP'),('2','GND'),('3','SENSE'),('4','THRESH'),('5','QUIET_3V3')]:
+    for pin,name in [('1','CMP'),('2','GND'),('3','CMP_IN'),('4','THRESH'),('5','QUIET_3V3')]:
         assert nets['analog']['U4',pin]=='/'+name,pin
 print('PASS: PH-5 straight-through nets, OLED order, XIAO assignments, comparator pin map')

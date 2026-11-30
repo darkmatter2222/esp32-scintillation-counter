@@ -1,12 +1,20 @@
 # ESP32 scintillation counter
 
+## Current electronics: B.2 adjustable low-energy prototype
+
+**Engineering first article — physical performance unqualified.** The analog head now has an OPA2320 preamplifier, 11x/21x gain switch, multiturn threshold control and explicit trigger hysteresis. The digital board has increased head startup current headroom. Both board outlines and the five-wire interface are retained.
+
+[Matched B.2 PCBWay upload kit](manufacturing/pcbway/Rev-B2-PCBWay.zip) · [Tuning and acceptance procedure](docs/revB2-low-energy.md) · [Verification results](verification/revB2/README.md) · [Analog BOM](bom/revB2-analog.csv) · [Digital BOM](bom/revB2-digital.csv)
+
+Use the B.2 kit for the sensitivity revision. The B.1/B kits referenced in historical mechanical documents are archived electronics and omit the amplifier. Mechanical Rev 2B below remains the suspension design; confirm access/clearance for the new component-side controls. Existing count-only firmware is compatible; no calibrated keV threshold is claimed.
+
 ## Revision 2B · Widthwise suspended detector
 
 The sealed crystal, SiPM and analog board move together on four captive printed flexures inside a Landers, Frary & Clark CD V-715 Model 1A. The digital board and battery bank stay on the lid carrier. The four original lid posts are preserved.
 
 ![Installed detector and original lid mounting concept](hardware/mechanical/rev2B/installed.jpg)
 
-[Engineering drawing set (PDF)](hardware/mechanical/rev2B/assembly-views.pdf) · [Assembly and fit dimensions](docs/rev2B-suspension.md) · [Fit-check STL kit](hardware/mechanical/rev2B/fit-check-STLs.zip) · [Parts and five-wire cable](bom/rev2B-owner.csv) · [Motion and circuit audit](verification/rev2B/README.md) · [Matched PCBWay electronics](manufacturing/pcbway/Rev-2A-PCBWay.zip)
+[Engineering drawing set (PDF)](hardware/mechanical/rev2B/assembly-views.pdf) · [Assembly and fit dimensions](docs/rev2B-suspension.md) · [Fit-check STL kit](hardware/mechanical/rev2B/fit-check-STLs.zip) · [Parts and five-wire cable](bom/rev2B-owner.csv) · [Motion and circuit audit](verification/rev2B/README.md) · [Matched B.2 PCBWay electronics](manufacturing/pcbway/Rev-B2-PCBWay.zip)
 
 ## Archived Revision 2A · Civil Defense meter retrofit
 

@@ -1,3 +1,5 @@
+> **Electronics update:** current CAD is B.2. Use [B.2 circuit, tuning and order files](revB2-low-energy.md). Electrical values and B.1/B order links below are historical. Mechanical fit remains subject to physical verification.
+
 # Rev B assembly-only audit · 29 November 2026
 
 **Release status: B.1 analog and B digital are ready for an engineering first article.** The previous board could regulate above its protection threshold. Independent reference strings in the two feedback paths resolve that overlap in the tested component budget. Physical performance remains unqualified. The order covers two fully populated boards. The owner connects the harness, installs optics and display, closes the head, and flashes firmware through the XIAO USB-C port.

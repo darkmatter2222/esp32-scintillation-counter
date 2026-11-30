@@ -6,21 +6,21 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-ORDER = ROOT / "manufacturing/pcbway/revB"
-KIT = ORDER.parent / "PCBWay-upload-kit.zip"
+ORDER = ROOT / "manufacturing/pcbway/revB2"
+KIT = ORDER.parent / "Rev-B2-PCBWay.zip"
 GUIDE = """Extract this ZIP once. Create two separate PCB + Assembly inquiries.
 Use the Gerbers, BOM, Centroid, and Assembly-details files from the same folder
 in PCBWay's Gerber, BOM, pick-and-place, and other assembly files fields.
 
-Analog-B1: 80 x 60 mm, double-sided component population.
-Digital-B: 60 x 60 mm, front SMT plus front through-hole OLED socket.
+Analog-B2: 80 x 60 mm, double-sided component population.
+Digital-B2: 60 x 60 mm, front SMT plus front through-hole OLED socket.
 Both: 4-layer FR-4, 1.6 mm, ENIG, 1 oz outer copper, opaque mask, white legend,
 tented vias. Request turnkey parts sourcing and board population. Quote matching
 quantities of the two boards. Each BOM quantity is per board.
 
 Ship populated boards. Owner supplies the straight-through PH-5 cable, OLED,
-crystal, optical coupling and enclosure, and installs firmware. Exclude functional
-testing, adjustment, programming and final device assembly from the quote.
+crystal, optical coupling and enclosure, and installs firmware. Ask for a separate quote for the electrical acceptance and initial threshold
+adjustment in docs/revB2-low-energy.md. Owner performs final optical calibration.
 Engineering first article. Physical startup and optical performance are unverified.
 """
 
@@ -35,7 +35,7 @@ def archive(files):
 
 def build():
     files = {"START-HERE.txt": GUIDE.encode()}
-    for board, revision in (("analog", "Analog-B1"), ("digital", "Digital-B")):
+    for board, revision in (("analog", "Analog-B2"), ("digital", "Digital-B2")):
         folder = ORDER / board
         prefix = f"{revision}/{revision}-"
         layers = ("gtl", "g1", "g2", "gbl", "gts", "gbs", "gto", "gbo", "gtp", "gbp", "gm1", "drl")
@@ -55,6 +55,7 @@ def build():
         files[prefix + "BOM.csv"] = data.getvalue().encode()
         files[prefix + "Centroid-mm.csv"] = (folder / "CPL.csv").read_bytes()
         docs = {p.name: p.read_bytes() for p in folder.glob("*.pdf")}
+        docs["TUNING-AND-ACCEPTANCE.md"] = (ORDER / "TUNING-AND-ACCEPTANCE.md").read_bytes()
         docs["Board-and-assembly-specification.md"] = (ORDER / "README.md").read_bytes()
         files[prefix + "Assembly-details.zip"] = archive(docs)
     return files

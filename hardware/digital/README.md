@@ -1,3 +1,9 @@
+# Current digital electronics: B.2
+
+Use [B.2 tuning and acceptance](../../docs/revB2-low-energy.md), [current BOM](../../bom/revB2-digital.csv), and [matched PCBWay kit](../../manufacturing/pcbway/Rev-B2-PCBWay.zip). Editable sources in this folder now represent B.2. Same board outline, mounting holes and PH-5 pin assignments. Physical qualification is pending.
+
+## Historical B.1/B description (superseded electrically)
+
 # Rev B digital board
 
 60 × 60 mm, four-layer carrier for a factory-mounted Seeed XIAO ESP32S3 (113991114). Its existing USB-C port provides power and firmware access. No second USB connector or battery is required. The carrier adds detector and OLED branch current limiting, EVENT conditioning, ADC bias monitoring and the populated female OLED socket.

@@ -2,7 +2,7 @@
 Run /usr/bin/python3 tools/build_design.py. Do not overwrite routed boards casually.
 Hand routing / autorouter session is a separate step; final boards are authoritative.
 """
-import json,csv,uuid
+import json,csv,uuid,argparse
 from pathlib import Path
 import pcbnew as p
 ROOT=Path(__file__).resolve().parents[1]
@@ -11,6 +11,9 @@ def q(s):return json.dumps(str(s))
 def mm(x,y):return p.VECTOR2I(p.FromMM(x),p.FromMM(y))
 def txt(b,s,x,y,layer,size=.8):
  t=p.PCB_TEXT(b);t.SetText(s);t.SetPosition(mm(x,y));t.SetLayer(layer);t.SetTextSize(mm(max(size,.8),max(size,.8)));t.SetTextThickness(p.FromMM(.12));t.SetMirrored(layer==p.B_SilkS);b.Add(t);return t
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--schematic-only',action='store_true',help='Preserve routed boards; export schematic, symbols and BOM only')
+args=parser.parse_args()
 for side in ['analog','digital']:
  folder=ROOT/'hardware'/side;a=json.loads((folder/'design.json').read_text())
  for c in a:
@@ -19,7 +22,7 @@ for side in ['analog','digital']:
  (folder/'design.json').write_text(json.dumps(a,indent=2)+'\n')
  lib=[];instances=[];wires=[];schid=uid(side)
  # Explicit off-board/through-passive power sources. No flags on signal inputs.
- flags=['GND','HEAD_5V','VIN_PROT','QUIET_3V3'] if side=='analog' else ['GND','FUSED_5V']
+ flags=['GND','HEAD_5V','VIN_PROT','QUIET_3V3','AMP_VCC'] if side=='analog' else ['GND','FUSED_5V']
  schema=a+[dict(ref='#FLG'+str(i+1),value='PWR_FLAG',footprint='',mpn='',pins={'1':['SOURCE',net,'power_out']}) for i,net in enumerate(flags)]
  for i,c in enumerate(schema):
   ref=c['ref'];key='B_'+ref.replace('#','');x=20.32+(i%7)*76.2;y=25.4+(i//7)*43.18;n=len(c['pins']);sid=uid(side+ref)
@@ -31,8 +34,12 @@ for side in ['analog','digital']:
    xx=x+10.16;yy=y+2.54*j;net=v[1]
    if net is None:wires.append(f'(no_connect(at {xx:.2f} {yy:.2f})(uuid {uid(side+ref+pin+"nc")}))')
    else:wires.append(f'(wire(pts(xy {xx:.2f} {yy:.2f})(xy {xx+5.08:.2f} {yy:.2f}))(stroke(width 0)(type default))(uuid {uid(side+ref+pin+"wire")}))(label {q(net)}(at {xx+5.08:.2f} {yy:.2f} 0)(effects(font(size .9 .9))(justify left bottom))(uuid {uid(side+ref+pin+"label")}))')
- (folder/(side+'.kicad_sch')).write_text(f'(kicad_sch(version 20250114)(generator eeschema)(uuid {schid})(paper "A2")(title_block(title "{side.upper()} Rev B - first article")(rev "B engineering")(comment 1 "Named nets connect; physical qualification pending"))(lib_symbols'+''.join(lib)+')'+''.join(instances+wires)+'(sheet_instances(path "/"(page "1"))))')
+ (folder/(side+'.kicad_sch')).write_text(f'(kicad_sch(version 20250114)(generator eeschema)(uuid {schid})(paper "A1")(title_block(title "{side.upper()} Rev B.2 - adjustable low-energy prototype")(rev "B.2 engineering")(comment 1 "Named nets connect; physical qualification pending"))(lib_symbols'+''.join(lib)+')'+''.join(instances+wires)+'(sheet_instances(path "/"(page "1"))))')
  (folder/'DraftCircuits.kicad_sym').write_text('(kicad_symbol_lib(version 20231120)(generator kicad_symbol_editor)'+''.join(s.replace('DraftCircuits:','') for s in lib)+')')
+ with open(ROOT/f'bom/revB2-{side}.csv','w') as out:
+  writer=csv.writer(out);writer.writerow(['Designator','Value','MPN','Footprint','Quantity','Side','Material allowance USD','Assembly'])
+  for c in a:writer.writerow([c['ref'],c['value'],c['mpn'],c['footprint'],1,c['side'],c['cost'],'PCB feature - no part' if c['ref'].startswith('TP') else 'FIT'])
+ if args.schematic_only:continue
  b=p.BOARD();b.SetCopperLayerCount(4);b.SetBoardThickness(p.FromMM(1.6)) if hasattr(b,'SetBoardThickness') else None
  nets={}
  for net in sorted({v[1] for c in a for v in c['pins'].values() if v[1]}):
@@ -78,7 +85,7 @@ for side in ['analog','digital']:
  txt(b,'Ryan Susman | In collaboration with Astra',w/2,h-4,p.F_SilkS,.8)
  txt(b,'github.com/darkmatter2222/esp32-scintillation-counter',w/2,h-2,p.F_SilkS,.65)
  p.SaveBoard(str(folder/(side+'.kicad_pcb')),b)
- with open(ROOT/f'bom/revB-{side}.csv','w') as out:
+ with open(ROOT/f'bom/revB2-{side}.csv','w') as out:
   writer=csv.writer(out);writer.writerow(['Designator','Value','MPN','Footprint','Quantity','Side','Material allowance USD','Assembly'])
   for c in a:writer.writerow([c['ref'],c['value'],c['mpn'],c['footprint'],1,c['side'],c['cost'],'PCB feature - no part' if c['ref'].startswith('TP') else 'FIT'])
  print(side,len(a),'components')

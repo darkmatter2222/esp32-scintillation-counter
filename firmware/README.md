@@ -1,3 +1,7 @@
+## B.2 hardware compatibility
+
+The existing image works with B.2: same EVENT polarity/pin and bias-divider scaling. RV1 and SW1 are physical controls; firmware does not set or measure them. After an adjustment discard the rolling minute and wait at least 65 seconds. Use [the B.2 tuning procedure](../docs/revB2-low-energy.md) and `python tools/compare_source.py background.log source.log` for source comparisons.
+
 # Counter firmware for Rev 2B, Rev 2A and Rev B
 
 The LF&C retrofit uses the existing rectangular board pair and this firmware image. To flash through its panel port, disconnect the bank from the XIAO and seat the panel extension in the XIAO USB-C receptacle. For portable use connect the bank's regulated 5 V USB output to the XIAO. See the [power-mode table](../docs/rev2A-retrofit.md#usb-and-battery-modes).

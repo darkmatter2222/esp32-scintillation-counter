@@ -1,3 +1,5 @@
+> **Electronics update:** current CAD is B.2. Use [B.2 circuit, tuning and order files](revB2-low-energy.md). Electrical values and B.1/B order links below are historical. Mechanical fit remains subject to physical verification.
+
 # Widthwise detector suspension · CD V-715 Model 1A
 
 [Drawing set](../hardware/mechanical/rev2B/assembly-views.pdf) · [Fit-check STLs](../hardware/mechanical/rev2B/fit-check-STLs.zip) · [Editable CAD](../hardware/mechanical/rev2B/insert.scad) · [Owner BOM](../bom/rev2B-owner.csv) · [Verification](../verification/rev2B/README.md)

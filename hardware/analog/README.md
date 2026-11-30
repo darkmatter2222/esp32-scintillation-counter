@@ -1,3 +1,9 @@
+# Current analog electronics: B.2
+
+Use [B.2 tuning and acceptance](../../docs/revB2-low-energy.md), [current BOM](../../bom/revB2-analog.csv), and [matched PCBWay kit](../../manufacturing/pcbway/Rev-B2-PCBWay.zip). Editable sources in this folder now represent B.2. Same board outline, mounting holes and PH-5 pin assignments. Physical qualification is pending.
+
+## Historical B.1/B description (superseded electrically)
+
 # Rev B.1 analog head
 
 80 × 60 mm, four-layer board; sensor front, electronics and PH-5 connector back. The canonical editable sources are `analog.kicad_sch` and the **routed** `analog.kicad_pcb`. `design.json` records the component/net/pin-type/placement contract. Generating placement again overwrites routing; use Git history and review changes.
