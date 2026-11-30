@@ -11,11 +11,12 @@ jobs:
         with:
           python-version: '3.11'
       # Transient model withdrawn as hardware validation; enforce the release hold.
-      - run: python verification/revB2/safety_audit.py
+      - run: python verification/revB3/safety_audit.py
       - run: pip install numpy scipy
-      - run: python verification/revB2/front_end.py
-      - run: python verification/revB2/test_compare_source.py
-      # Ordering archives withdrawn; package check is intentionally unavailable during HOLD.
+      - run: python verification/revB3/front_end.py
+      - run: python verification/revB3/test_compare_source.py
+      - run: python tools/check_package.py
+      - run: python tools/check_repo.py
       - run: pip install platformio==6.1.18
       - run: cc -std=c11 -Wall -Wextra -Werror -Ifirmware/include firmware/test/rates_test.c -o /tmp/rates_test && /tmp/rates_test
       - run: cc -std=c11 -Wall -Wextra -Werror -Ifirmware/include firmware/test/health_test.c -o /tmp/health_test && /tmp/health_test
@@ -27,7 +28,7 @@ jobs:
       - run: python tools/package_firmware.py
       - uses: actions/upload-artifact@v4
         with:
-          name: prototype-firmware-not-hardware-qualified
+          name: B3-prototype-firmware-not-hardware-qualified
           path: |
-            firmware/dist/revB-firmware.zip
+            firmware/dist/revB3-firmware.zip
           if-no-files-found: error

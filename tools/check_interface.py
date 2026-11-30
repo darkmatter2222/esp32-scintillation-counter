@@ -19,3 +19,8 @@ with tempfile.TemporaryDirectory() as t:
     for pin,name in [('1','CMP'),('2','GND'),('3','CMP_IN'),('4','THRESH'),('5','QUIET_3V3')]:
         assert nets['analog']['U4',pin]=='/'+name,pin
 print('PASS: PH-5 straight-through nets, OLED order, XIAO assignments, comparator pin map')
+
+for ref, pins in {'D1': {'1':'GND','2':'CLAMP_3V0','3':'EVENT_CLAMP'}, 'D2': {'1':'GND','2':'CLAMP_3V0','3':'BIAS_CLAMP'}, 'U4': {'1':'CLAMP_3V0','2':'GND'}, 'U5': {'1':'D3V3','2':'EVENT_CLAMP','3':'GPIO2','4':'D3V3','5':'BIAS_CLAMP','6':'BIAS_ADC','7':'GND','14':'D3V3'}}.items():
+    for pin, net in pins.items():
+        assert nets['digital'][ref,pin]=='/'+net,(ref,pin,net)
+print('PASS B.3 diode, shunt and powered-off isolation pin mapping')

@@ -2,7 +2,7 @@
 
 # Rev B.2: adjustable low-energy counter
 
-**Fabrication status: engineering first article, not hardware-qualified.** Use the matched analog B.2 and digital B.2 files in [Rev-B2-PCBWay.zip](../manufacturing/pcbway/Rev-B2-PCBWay.zip). Earlier B.1/B archives do not contain this amplifier. Mechanical Rev 2B still names the suspended housing; it is a different revision sequence.
+**Fabrication status: engineering first article, not hardware-qualified.** The B.2 ordering archive was withdrawn; see the current manufacturing landing page. Earlier B.1/B archives do not contain this amplifier. Mechanical Rev 2B still names the suspended housing; it is a different revision sequence.
 
 This revision addresses low pulse sensitivity, inadequate adjustment range, comparator retriggering risk, narrow protection margin and startup power headroom. No physical board or optical measurement has been performed. A clean CAD check is not a promise of 20 keV sensitivity, source identification or a specified maximum count rate.
 
@@ -88,4 +88,4 @@ BOM prices are provisional material allowances, not live supplier quotes. Added 
 - [C&K JS series](https://www.ckswitches.com/media/1422/js.pdf): JS102011SA switch geometry and contact options.
 - [TI TPS2553](https://www.ti.com/lit/ds/symlink/tps2553.pdf): current-limit programming, startup and capacitance.
 
-See [verification results](../verification/revB2/README.md). These references inform the design; they do not constitute qualification of this assembled board.
+See [verification results](../../../verification/revB2/README.md). These references inform the design; they do not constitute qualification of this assembled board.

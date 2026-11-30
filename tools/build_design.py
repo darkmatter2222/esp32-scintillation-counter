@@ -34,9 +34,9 @@ for side in ['analog','digital']:
    xx=x+10.16;yy=y+2.54*j;net=v[1]
    if net is None:wires.append(f'(no_connect(at {xx:.2f} {yy:.2f})(uuid {uid(side+ref+pin+"nc")}))')
    else:wires.append(f'(wire(pts(xy {xx:.2f} {yy:.2f})(xy {xx+5.08:.2f} {yy:.2f}))(stroke(width 0)(type default))(uuid {uid(side+ref+pin+"wire")}))(label {q(net)}(at {xx+5.08:.2f} {yy:.2f} 0)(effects(font(size .9 .9))(justify left bottom))(uuid {uid(side+ref+pin+"label")}))')
- (folder/(side+'.kicad_sch')).write_text(f'(kicad_sch(version 20250114)(generator eeschema)(uuid {schid})(paper "A1")(title_block(title "{side.upper()} Rev B.2 - adjustable low-energy prototype")(rev "B.2 engineering")(comment 1 "Named nets connect; physical qualification pending"))(lib_symbols'+''.join(lib)+')'+''.join(instances+wires)+'(sheet_instances(path "/"(page "1"))))')
+ (folder/(side+'.kicad_sch')).write_text(f'(kicad_sch(version 20250114)(generator eeschema)(uuid {schid})(paper "A1")(title_block(title "{side.upper()} Rev B.3 - adjustable low-energy prototype")(rev "B.3 engineering")(comment 1 "Named nets connect; physical qualification pending"))(lib_symbols'+''.join(lib)+')'+''.join(instances+wires)+'(sheet_instances(path "/"(page "1"))))')
  (folder/'DraftCircuits.kicad_sym').write_text('(kicad_symbol_lib(version 20231120)(generator kicad_symbol_editor)'+''.join(s.replace('DraftCircuits:','') for s in lib)+')')
- with open(ROOT/f'bom/revB2-{side}.csv','w') as out:
+ with open(ROOT/f'bom/revB3-{side}.csv','w') as out:
   writer=csv.writer(out);writer.writerow(['Designator','Value','MPN','Footprint','Quantity','Side','Material allowance USD','Assembly'])
   for c in a:writer.writerow([c['ref'],c['value'],c['mpn'],c['footprint'],1,c['side'],c['cost'],'PCB feature - no part' if c['ref'].startswith('TP') else 'FIT'])
  if args.schematic_only:continue
@@ -85,7 +85,7 @@ for side in ['analog','digital']:
  txt(b,'Ryan Susman | In collaboration with Astra',w/2,h-4,p.F_SilkS,.8)
  txt(b,'github.com/darkmatter2222/esp32-scintillation-counter',w/2,h-2,p.F_SilkS,.65)
  p.SaveBoard(str(folder/(side+'.kicad_pcb')),b)
- with open(ROOT/f'bom/revB2-{side}.csv','w') as out:
+ with open(ROOT/f'bom/revB3-{side}.csv','w') as out:
   writer=csv.writer(out);writer.writerow(['Designator','Value','MPN','Footprint','Quantity','Side','Material allowance USD','Assembly'])
   for c in a:writer.writerow([c['ref'],c['value'],c['mpn'],c['footprint'],1,c['side'],c['cost'],'PCB feature - no part' if c['ref'].startswith('TP') else 'FIT'])
  print(side,len(a),'components')

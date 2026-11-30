@@ -1,3 +1,7 @@
+## B.3 engineering protection revision — 2026-11-30
+
+Resized/respecified R28, R14 and R8; added separate input clamp sink and powered-off isolation; changed input resistor/loading and firmware bias scale to 13.10; corrected C17 MPN; rerouted boards; updated current documentation, checks and review exports. HOLD remains for explicit unresolved protection and physical acceptance gates. See docs/revB3-protection.md.
+
 # B.2 electronics — 2026-11-30
 
 Added OPA2320 preamp/baseline, 11x/21x gold-contact switch, 12-turn threshold, controlled hysteresis and testpoints. Revised OVP margin/filter and head startup current allowance. Preserved outline/interface/compatible firmware. Added circuit models, source-comparison utility, tuning/acceptance procedure and matched fabrication exports. Hardware and optical performance remain unqualified.

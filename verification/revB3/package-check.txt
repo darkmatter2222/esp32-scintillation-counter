@@ -1,0 +1,3 @@
+analog 67 assembly items: values, MPNs, placement, source hashes and plots match
+digital 27 assembly items: values, MPNs, placement, source hashes and plots match
+PASS review package; ordinary ordering remains blocked by HOLD.

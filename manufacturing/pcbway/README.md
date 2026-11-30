@@ -1,9 +1,7 @@
-# Current order: B.2
+# B.3 manufacturing status — HOLD
 
-Use [Rev-B2-PCBWay.zip](Rev-B2-PCBWay.zip) for the adjustable low-energy revision. Extract once and submit Analog-B2 and Digital-B2 as separate matched orders. See [tuning/acceptance](../../docs/revB2-low-energy.md). Older ZIPs below are historical.
+**Do not submit an order from the historical ZIPs or the B.3 review exports.** B.3 is an engineering protection revision awaiting the remaining [acceptance gates](../../docs/revB3-protection.md). This page supersedes all earlier ordering instructions.
 
-# PCBWay manufacturing
+Current editable CAD and BOMs identify B.3. The `revB3/` directory contains generated review exports, not an approved manufacturing release. [Rev-B3-ENGINEERING-REVIEW.zip](Rev-B3-ENGINEERING-REVIEW.zip) contains the matched review package with HOLD notices. It is for engineering review and quoting only, not authorization to fabricate or populate.
 
-The **Rev 2B and 2A LF&C retrofits** use the matched rectangular [PCBWay upload kit](Rev-2A-PCBWay.zip). Extract once and upload each board's four files in a separate PCB + Assembly inquiry. The folders identify the physical boards as Analog-B1 and Digital-B. [Retrofit assembly](../../docs/rev2B-suspension.md) · [Fabrication settings](revB/README.md) · [Checks and outstanding fit tests](../../verification/rev2A/README.md).
-
-The [round Rev C kit](Rev-C-PCBWay.zip) belongs to the earlier cylindrical housing.
+B.2 ordering ZIPs were withdrawn. B/B.1/C/2A archives are historical snapshots and must not be substituted. A future approved package must identify the qualified board revisions, matching B.3 firmware, manufacturer-verified substitutions and recorded bench results.

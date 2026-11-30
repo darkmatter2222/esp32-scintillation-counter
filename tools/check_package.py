@@ -1,74 +1,34 @@
-"""Cross-check the published first-article ZIP against the editable design and firmware."""
-import csv
-import hashlib
-import json
+"""Validate current B.3 engineering-review exports, not fabrication approval."""
+import csv,hashlib,json
 from pathlib import Path
 from zipfile import ZipFile
-
-from package_pcbway_upload import KIT, build, verify
-
-ROOT = Path(__file__).resolve().parents[1]
-ORDER = ROOT / "manufacturing/pcbway/revB2"
-
-
-def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
-def verify_archive(path, files):
-    with ZipFile(path) as archive:
-        assert len(archive.namelist()) == len(files), path
-        for name, expected in files.items():
-            assert archive.read(name) == expected.read_bytes(), (path, name)
-
-
-def rows(path):
-    with path.open(newline="") as file:
-        return list(csv.DictReader(file))
-
-
-for board in ("analog", "digital"):
-    folder = ORDER / board
-    sources = ROOT / "hardware" / board
-    design = {part["ref"]: part for part in json.loads((sources / "design.json").read_text())}
-    fitted = {ref for ref in design if not ref.startswith("TP")}
-    bom = rows(folder / "BOM.csv")
-    placements = rows(folder / "CPL.csv")
-    assert len(bom) == len(placements) == len(fitted)
-    assert {p["Designator"] for p in bom} == {p["Ref"] for p in placements} == fitted
-    for row in bom:
-        part = design[row["Designator"]]
-        assert (row["MPN"], row["Footprint"], row["Value"], row["Side"]) == (
-            part["mpn"], part["footprint"], part["value"], part["side"])
-    for row in placements:
-        part = design[row["Ref"]]
-        assert row["Side"] == {"front": "top", "back": "bottom"}[part["side"]]
-        assert row["Val"] == part["value"]
-        assert abs(float(row["PosX"]) - part["pos"][0]) < .001
-        assert abs(float(row["PosY"]) + part["pos"][1]) < .001
-    for name, checksum in json.loads((folder / "source-sha256.json").read_text()).items():
-        assert digest(ROOT / name) == checksum, name
-    verify_archive(folder / "gerbers.zip", {p.name:p for p in (folder / "gerbers").iterdir()})
-    print(f"{board}: {len(fitted)} BOM/placement rows and Gerber files match")
-
-firmware = ROOT / "firmware/dist/revB"
-manifest = json.loads((firmware / "manifest.json").read_text())
-assert manifest["flash_files"] == {"0x0":"bootloader.bin", "0x8000":"partitions.bin", "0x10000":"firmware.bin"}
-for name, checksum in manifest["source_sha256"].items():
-    assert digest(ROOT / name) == checksum, name
-for name, checksum in manifest["sha256"].items():
-    assert digest(firmware / name) == checksum, name
-assert (ORDER / "revB-firmware.zip").read_bytes() == (firmware.parent / "revB-firmware.zip").read_bytes()
-with ZipFile(ORDER / "revB-firmware.zip") as archive:
-    assert {Path(n).name for n in archive.namelist()} == {p.name for p in firmware.iterdir()}
-    for name in archive.namelist():
-        assert archive.read(name) == (firmware / Path(name).name).read_bytes()
-
-files = {str(p.relative_to(ORDER)):p for p in ORDER.rglob("*") if p.is_file()}
-verify_archive(ORDER.parent / "revB2-first-article.zip", files)
-expected = json.loads(files.pop("SHA256SUMS.json").read_text())
-assert expected == {name:digest(p) for name,p in files.items()}
-print("Firmware binaries, source manifests and complete order archive match")
-
-verify(KIT.read_bytes(), build())
-print("PCBWay upload kit matches the audited sources")
+from package_pcbway_upload import KIT,build,verify
+R=Path(__file__).resolve().parents[1];O=R/'manufacturing/pcbway/revB3'
+def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def rows(p):
+ with p.open(newline='') as f:return list(csv.DictReader(f))
+for side in ['analog','digital']:
+ folder=O/side;design={p['ref']:p for p in json.loads((R/f'hardware/{side}/design.json').read_text())};fitted={ref for ref in design if not ref.startswith('TP')};bom=rows(folder/'BOM.csv');cpl=rows(folder/'CPL.csv')
+ assert {r['Designator'] for r in bom}=={r['Ref'] for r in cpl}==fitted
+ assert len(bom)==len(cpl)==len(fitted)
+ for row in bom:
+  d=design[row['Designator']]
+  for key,source in [('MPN','mpn'),('Footprint','footprint'),('Value','value'),('Side','side')]:assert row[key]==d[source]
+ for row in cpl:
+  d=design[row['Ref']];assert row['Val']==d['value'];assert row['Side']=={'front':'top','back':'bottom'}[d['side']]
+  assert abs(float(row['PosX'])-d['pos'][0])<.001 and abs(float(row['PosY'])+d['pos'][1])<.001
+ for name,sha in json.loads((folder/'source-sha256.json').read_text()).items():assert digest(R/name)==sha,name
+ with ZipFile(folder/'gerbers.zip') as z:
+  assert set(z.namelist())=={p.name for p in (folder/'gerbers').iterdir()}
+  for p in (folder/'gerbers').iterdir():assert z.read(p.name)==p.read_bytes()
+ for name in ['drc','erc']:
+  report=(R/f'verification/revB3/{side}-{name}.txt').read_text()
+  assert ('Found 0 DRC violations' in report and 'Found 0 unconnected pads' in report) if name=='drc' else 'ERC messages: 0' in report
+ print(side,len(fitted),'assembly items: values, MPNs, placement, source hashes and plots match')
+verify(KIT.read_bytes(),build(review=True))
+try:build()
+except RuntimeError as e:assert 'SAFETY HOLD' in str(e)
+else:raise AssertionError('HOLD must block ordinary package generation')
+manifest=json.loads((O/'SHA256SUMS.json').read_text())
+assert manifest=={str(p.relative_to(O)):digest(p) for p in sorted(O.rglob('*')) if p.is_file() and p.name!='SHA256SUMS.json'}
+print('PASS review package; ordinary ordering remains blocked by HOLD.')

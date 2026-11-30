@@ -17,7 +17,7 @@ with tempfile.TemporaryDirectory() as td:
     if pad.GetNumber() in ['', 'MP']:continue
     want=nets.get((ref,pad.GetNumber()),'');got=pad.GetNetname()
     assert want==got,(side,ref,pad.GetNumber(),want,got)
-  bom={x['Designator'] for x in csv.DictReader(open(R/f'bom/revB2-{side}.csv'))}
+  bom={x['Designator'] for x in csv.DictReader(open(R/f'bom/revB3-{side}.csv'))}
   assert refs==bom,(refs^bom)
   assert b.GetCopperLayerCount()==4
   assert len(list(b.GetTracks()))>100

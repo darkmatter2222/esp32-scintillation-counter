@@ -1,0 +1,6 @@
+B.3 firmware build status at source publication:
+Native health/scaling and rate tests: PASS.
+ESP32 target build: in progress locally (first installation of pinned toolchain and ESP-IDF).
+No old binary is claimed to match the B.3 source. GitHub Actions builds B.3 separately
+and publishes a revision-named engineering firmware artifact on success.
+Physical flashing and hardware acceptance: NOT PERFORMED.

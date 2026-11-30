@@ -19,4 +19,4 @@ See individual reports and scripts in this directory. The amplifier calculation 
 
 Existing firmware is compatible with the unchanged electrical interface. Local PlatformIO clean-build dependency installation encountered registry delays and then temporary-storage exhaustion during extraction; no rebuilt binary is claimed. The repository CI builds the same source separately. Source/binary hashes and native host tests are the local evidence.
 
-The physical acceptance matrix and tuning process are in [B.2 low-energy guide](../../docs/revB2-low-energy.md). Record gain, threshold above baseline, bias, temperature, source geometry and enclosure state with every optical result.
+The physical acceptance matrix and tuning process are in [B.2 low-energy guide](../../../docs/revB2-low-energy.md). Record gain, threshold above baseline, bias, temperature, source geometry and enclosure state with every optical result.

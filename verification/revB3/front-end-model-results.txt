@@ -1,0 +1,14 @@
+Threshold endpoints 215.8..1053.8 mV absolute; baseline 187.0 mV assumed
+Above baseline 28.8..866.8 mV
+External hysteresis 6.94 mV (plus comparator internal hysteresis)
+Gain 11: raw peak 62.86 uV/avalanche, output 533.34 uV/avalanche; ideal min trigger 54.9 avalanches
+    1000 pulses/s: output excursion -3.7..53.3 mV; pileup characterization required
+   10000 pulses/s: output excursion -3.7..53.3 mV; pileup characterization required
+   50000 pulses/s: output excursion -4.4..53.3 mV; pileup characterization required
+  100000 pulses/s: output excursion -6.2..53.3 mV; pileup characterization required
+Gain 21: raw peak 62.86 uV/avalanche, output 915.34 uV/avalanche; ideal min trigger 32.0 avalanches
+    1000 pulses/s: output excursion -7.0..91.5 mV; pileup characterization required
+   10000 pulses/s: output excursion -7.0..91.5 mV; pileup characterization required
+   50000 pulses/s: output excursion -8.3..91.5 mV; pileup characterization required
+  100000 pulses/s: output excursion -11.7..91.5 mV; pileup characterization required
+PASS linear stability, threshold reset margin and single-event edge tests; no optical/keV/noise qualification

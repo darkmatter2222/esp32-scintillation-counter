@@ -1,7 +1,7 @@
-"""Export actual Rev B.2 fabrication/assembly files; refuses dirty DRC/ERC reports."""
+"""Export actual Rev B.3 fabrication/assembly files; refuses dirty DRC/ERC reports."""
 from pathlib import Path
 import subprocess,csv,json,hashlib,zipfile
-R=Path(__file__).resolve().parents[1];O=R/'manufacturing/pcbway/revB2';V=R/'verification/revB2';V.mkdir(parents=True,exist_ok=True);O.mkdir(parents=True,exist_ok=True)
+R=Path(__file__).resolve().parents[1];O=R/'manufacturing/pcbway/revB3';V=R/'verification/revB3';V.mkdir(parents=True,exist_ok=True);O.mkdir(parents=True,exist_ok=True)
 def run(*args):subprocess.run(['kicad-cli',*map(str,args)],check=True,stdout=subprocess.DEVNULL)
 for side in ['analog','digital']:
  folder=O/side;gerber=folder/'gerbers';gerber.mkdir(parents=True,exist_ok=True);src=R/f'hardware/{side}/{side}'
@@ -22,7 +22,7 @@ for side in ['analog','digital']:
   for box in boxes[1:]:rect|=box
   rect+=(-5,-5,5,5);rect&=page.rect;page.set_cropbox(rect)
   doc.save(str(pdf)+'.tmp');doc.close();os.replace(str(pdf)+'.tmp',pdf)
- rows=list(csv.DictReader(open(R/f'bom/revB2-{side}.csv')));fitted=[x for x in rows if not x['Designator'].startswith('TP')]
+ rows=list(csv.DictReader(open(R/f'bom/revB3-{side}.csv')));fitted=[x for x in rows if not x['Designator'].startswith('TP')]
  with open(folder/'BOM.csv','w') as f:
   w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(fitted)
  positions=list(csv.DictReader(open(folder/'positions-kicad.csv')));refs={x['Designator'] for x in fitted};positions=[x for x in positions if x['Ref'] in refs]

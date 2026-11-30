@@ -1,0 +1,31 @@
+R28: conservative 3.333 V short bound 0.1122 W / 0.25 W rating; ambient derating/temperature still require measurement.
+R14: conservative 3.333 V short bound 0.0510 W / 0.10 W rating; ambient derating/temperature still require measurement.
+R8: conservative 3.333 V short bound 0.0239 W / 0.10 W rating; ambient derating/temperature still require measurement.
++30 V on both signal inputs: reference-current bound 5.961 mA (<15 mA); NOT a measured clamp-voltage or transient result.
+Bias scale 13.10; max 4.5-ohm switch adds 0.000495.
+Powered-off switch leakage bound: 2 uA x 100k = 0.20 V; sequencing and capacitor discharge need bench verification.
+Amplifier supply >= 2.823 V under stated 4.4mA DC-load assumption; saturation/recovery remains unmeasured.
+PASS calculation/topology checks. HOLD retained; no claim of all-fault survival or measured sensitivity.
+10 C   BOOST 26.222..27.166 V   sensor 25.880..26.923 V
+25 C   BOOST 26.366..27.318 V   sensor 26.023..27.073 V
+40 C   BOOST 26.555..27.532 V   sensor 26.210..27.286 V
+1984 bounded DC cases; OVP rising envelope 27.858..28.787 V
+Minimum normal/trip separation 0.326 V; minimum branch current 166.4 uA
+SiPM modeled operating overvoltage 1.102..2.960 V; maximum static at trip 4.566 V
+Threshold endpoints 215.8..1053.8 mV absolute; baseline 187.0 mV assumed
+Above baseline 28.8..866.8 mV
+External hysteresis 6.94 mV (plus comparator internal hysteresis)
+Gain 11: raw peak 62.86 uV/avalanche, output 533.34 uV/avalanche; ideal min trigger 54.9 avalanches
+    1000 pulses/s: output excursion -3.7..53.3 mV; pileup characterization required
+   10000 pulses/s: output excursion -3.7..53.3 mV; pileup characterization required
+   50000 pulses/s: output excursion -4.4..53.3 mV; pileup characterization required
+  100000 pulses/s: output excursion -6.2..53.3 mV; pileup characterization required
+Gain 21: raw peak 62.86 uV/avalanche, output 915.34 uV/avalanche; ideal min trigger 32.0 avalanches
+    1000 pulses/s: output excursion -7.0..91.5 mV; pileup characterization required
+   10000 pulses/s: output excursion -7.0..91.5 mV; pileup characterization required
+   50000 pulses/s: output excursion -8.3..91.5 mV; pileup characterization required
+  100000 pulses/s: output excursion -11.7..91.5 mV; pileup characterization required
+PASS linear stability, threshold reset margin and single-event edge tests; no optical/keV/noise qualification
+PASS capture parsing, incomplete-window rejection, fault invalidation, excess rate
+PASS: wrap, rolling window, elapsed-time rate, 64-bit total
+PASS B.3 sources, links, bounded models and native firmware tests. Hardware HOLD unchanged.

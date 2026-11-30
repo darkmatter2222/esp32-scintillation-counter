@@ -1,0 +1,2 @@
+analog : all fitted pads agree with schematic; 76 BOM placements; four layers
+digital : all fitted pads agree with schematic; 30 BOM placements; four layers

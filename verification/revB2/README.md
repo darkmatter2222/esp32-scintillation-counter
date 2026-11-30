@@ -1,3 +1,5 @@
+> Historical B.2 record. Editable electronics now represent B.3; this page does not validate current sources.
+
 **SAFETY HOLD — 30 November 2026. Do not order, assemble or power B.2 from these files. The misuse audit found unresolved protection gaps. Previous readiness statements and numerical transient safety claims are superseded. See [complete audit](../../docs/safety-audit-2026-11-30.md).**
 
 # B.2 verification record — 30 November 2026
