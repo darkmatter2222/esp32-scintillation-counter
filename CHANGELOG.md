@@ -1,5 +1,9 @@
 # Rev B engineering update — 2026-11-29
 
+## Revision C engineering prototype
+
+Circular analog and digital layouts, a sealed crystal cup and optical head, rear OLED and side USB. Added KiCad reports, owner harness and fasteners, CAD interference checks, fit-check STLs and a revision-specific PCBWay kit. See [assembly and physical acceptance](docs/revC-probe.md).
+
 Routed both boards; corrected SiPM footprint; added independent bias OVP, filtering, branch current limiting, threshold safeguards and ADC health reporting. Added nominal OLED mounting/guide/housing, detailed silk legends and real PCBWay exports. Physical qualification and vendor acceptance remain outstanding. VERSION remains the historical tagged release; this engineering revision is not a qualified production release.
 
 # Unreleased — USB OLED audit

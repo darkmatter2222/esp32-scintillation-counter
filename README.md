@@ -2,6 +2,14 @@
 
 USB-C-powered scintillation counter with a separate analog SiPM head and ESP32-S3 digital board. An owner-supplied OLED shows CPS and a rolling minute count. No battery, radio operation, navigation buttons or dose-rate conversion is required. The XIAO ESP32S3's existing USB-C port powers and programs the whole device.
 
+## Revision C cylindrical probe
+
+The [Rev C assembly guide](docs/revC-probe.md) covers the round PCBs, direct optical coupling, USB port, rear OLED and printed screw-fastened stages. Start with the [fit-check STLs](hardware/mechanical/revC/fit-check-STLs.zip) and [owner parts list](bom/revC-owner.csv). The [Rev C PCBWay kit](manufacturing/pcbway/Rev-C-PCBWay.zip) contains fabrication and assembly inputs for both circular boards. Physical fit, optical sealing and powered performance await first-article testing.
+
+![Assembled and exploded Rev C probe](hardware/mechanical/revC/assembly.png)
+
+## Archived rectangular prototype
+
 **Rev B.1 analog + Rev B digital: engineering first article.** The bias regulation/shutdown overlap has been corrected in the routed design. Physical USB, optical and fault qualification remains outstanding. See the [end-to-end audit](docs/assembly-only-audit.md).
 
 **Ordering from PCBWay:** [Download the upload kit](manufacturing/pcbway/PCBWay-upload-kit.zip) and extract it once. Open one PCB + Assembly inquiry per folder. Each contains its own Gerbers, BOM, centroid and assembly details. The included START-HERE.txt lists the order settings.

@@ -1,0 +1,21 @@
+Item,Qty per probe,Specification,Source or part number,Use
+Crystal,1,Sealed 25 x 25 mm NaI(Tl),Shalom EO 541-001,Measure supplied can and factory window recess
+Detector,1,Populated Rev C analog round PCB,Rev-C-PCBWay.zip analog,Includes MICROFC-60035-SMT-TR
+Controller,1,Populated Rev C digital round PCB,Rev-C-PCBWay.zip digital,Includes ESP32S3 and 4-position socket
+Head cable,1,100 mm 5-conductor 2.0 mm PH female to female,https://www.pololu.com/product/5633,Check 1-to-1 on all five pins before installing
+OLED leads,4,75 mm 2.54 mm female to male,https://www.adafruit.com/product/1953,Four wires from one pack
+OLED,1,Owner ELEGOO four-hole SSD1306 module,ELEGOO B0D2RMQQHR,Verify hole spacing and header order
+Power,1 each,USB bank and slim USB-C cable,Owner supplied,Confirm plug boot and sustained low-load operation
+Optical couplant,1 small dab,EJ-550 optical grease,Eljen EJ-550,Confirm window and package compatibility
+Nose gasket,1,Black elastomer O-ring 35 mm ID x 1 mm cross section,Metric O-ring supplier,Flange seal
+Sensor gasket,1,Black opaque elastomer O-ring 30 mm ID x 0.8 mm cross section,Metric O-ring supplier,Outside clear aperture
+Head gasket,1,Black elastomer O-ring 84 mm ID x 1 mm cross section,Metric O-ring supplier,Bulkhead face seal
+Rear cushion,1,Black closed-cell compliant foam about 3 mm free thickness,Trim to fit,Target 2 mm installed after measuring can
+Feedthrough sealant,1 small quantity,Opaque black electronics-grade neutral-cure silicone compatible with wire jacket,Electronics supplier,Full-depth fill between every wire and plastic floor
+Optical stop shims,as needed,Insulating PET shim stock in measured thicknesses 0.025 to 0.10 mm,Shim stock supplier,Four matching board support shims if needed
+PCB screws,8,M3 x 6 nylon pan head plus insulating washers,Metric hardware supplier,Two independent sets of four
+Nose screws,3,M3 x 8 pan head,Metric hardware supplier,Through nose flange into blind pilots
+Body screws,3,M3 x 10 pan head,Metric hardware supplier,Through bulkhead flange into blind head pilots
+End cap screws,3,M2.5 x 8 pan head,Metric hardware supplier,Through lid into control shell
+OLED mounting,4 sets,M1.6 x 8 screws nuts and thin insulating washers,Metric hardware supplier,Verify thread engagement and glass clearance
+Printed parts,4,Black opaque filament,fit-check-STLs.zip,Nose head control and lid
