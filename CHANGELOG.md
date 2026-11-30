@@ -1,5 +1,9 @@
 # Revision history
 
+## Revision 2B · Widthwise optical cassette
+
+Four captive TPU flexures carry the sealed optical stage on a fixed spine. Added travel stops, fixed digital-board bosses, a strapped bank bay, dimensioned sections, sourced donor information and motion checks. [Assembly](docs/rev2B-suspension.md).
+
 ## Revision 2A · LF&C CD V-715 Model 1A retrofit
 
 Matched rectangular B.1/B electronics, four-post lid-suspended internal detector mount, protected optical chamber, free-standing sight-glass OLED, panel USB and a full half-case reservation for the bank. Added factory references, owner-photo estimates, CAD checks and print meshes. [Assembly and physical acceptance](docs/rev2A-retrofit.md).

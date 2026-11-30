@@ -1,8 +1,16 @@
 # ESP32 scintillation counter
 
-## Revision 2A · Civil Defense meter retrofit
+## Revision 2B · Widthwise suspended detector
 
-The active build uses a **Landers, Frary & Clark CD V-715 Model 1A** case, two rectangular PCBs, a crystal head suspended from the four original lid posts and an OLED behind the original sight glass. One longitudinal half of the case is reserved for the owner's USB power bank. Rev 2A names the retrofit assembly. PCB silkscreens and the order kit identify its matched boards as analog B.1 and digital B.
+The sealed crystal, SiPM and analog board move together on four captive printed flexures inside a Landers, Frary & Clark CD V-715 Model 1A. The digital board and battery bank stay on the lid carrier. The four original lid posts are preserved.
+
+![Installed detector and original lid mounting concept](hardware/mechanical/rev2B/installed.jpg)
+
+[Engineering drawing set (PDF)](hardware/mechanical/rev2B/assembly-views.pdf) · [Assembly and fit dimensions](docs/rev2B-suspension.md) · [Fit-check STL kit](hardware/mechanical/rev2B/fit-check-STLs.zip) · [Parts and five-wire cable](bom/rev2B-owner.csv) · [Motion and circuit audit](verification/rev2B/README.md) · [Matched PCBWay electronics](manufacturing/pcbway/Rev-2A-PCBWay.zip)
+
+## Archived Revision 2A · Civil Defense meter retrofit
+
+The 2A build used a **Landers, Frary & Clark CD V-715 Model 1A** case, two rectangular PCBs, a crystal head suspended from the four original lid posts and an OLED behind the original sight glass. One longitudinal half of the case is reserved for the owner's USB power bank. Rev 2A names the retrofit assembly. PCB silkscreens and the order kit identify its matched boards as analog B.1 and digital B.
 
 ![Revision 2A insert layout](hardware/mechanical/rev2A/insert-layout.png)
 

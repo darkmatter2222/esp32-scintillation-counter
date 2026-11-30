@@ -1,3 +1,7 @@
+# Revision 2B mechanical parts
+
+[Current owner BOM](rev2B-owner.csv) includes four printed TPU springs, shoulders, sleeves, catches and head harness.
+
 # Rev 2A parts and electronics cost basis
 
 The [owner parts list](rev2A-owner.csv) covers the LF&C insert, bank, port, screen leads and optical parts. Rev 2A reuses the rectangular B.1/B board population.

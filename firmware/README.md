@@ -1,4 +1,4 @@
-# Counter firmware for Rev 2A and Rev B
+# Counter firmware for Rev 2B, Rev 2A and Rev B
 
 The LF&C retrofit uses the existing rectangular board pair and this firmware image. To flash through its panel port, disconnect the bank from the XIAO and seat the panel extension in the XIAO USB-C receptacle. For portable use connect the bank's regulated 5 V USB output to the XIAO. See the [power-mode table](../docs/rev2A-retrofit.md#usb-and-battery-modes).
 
