@@ -1,0 +1,52 @@
+name: Rebuild PCBWay B.3 turnkey ZIP after BOM correction
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/pcbway-bom-rebuild.yml
+      - tools/package_pcbway_upload.py
+      - manufacturing/pcbway/revB3/analog/PCBWay-BOM.csv
+      - manufacturing/pcbway/revB3/digital/PCBWay-BOM.csv
+      - docs/pcbway-order-guide.md
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Rebuild kit, manifests and validate BOM/placement agreement
+        run: |
+          python tools/package_pcbway_upload.py
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json
+          base = Path("manufacturing/pcbway/revB3")
+          entries = {
+              str(p.relative_to(base)): hashlib.sha256(p.read_bytes()).hexdigest()
+              for p in sorted(base.rglob("*"))
+              if p.is_file() and p.name != "SHA256SUMS.json"
+          }
+          (base / "SHA256SUMS.json").write_text(json.dumps(entries, indent=2) + "\n")
+          kit = Path("manufacturing/pcbway/Rev-B3-R1-PCBWay-Turnkey.zip")
+          fw = Path("firmware/dist/revB3-firmware.zip")
+          digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+          (kit.parent / "Rev-B3-R1-SHA256SUMS.txt").write_text(
+              f"{digest(kit)}  {kit.name}\n{digest(fw)}  {fw.name}\n")
+          PY
+          python tools/check_package.py
+      - name: Commit verified corrected ZIP to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manufacturing/pcbway/Rev-B3-R1-PCBWay-Turnkey.zip manufacturing/pcbway/Rev-B3-R1-SHA256SUMS.txt manufacturing/pcbway/revB3/SHA256SUMS.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Rebuild B.3 PCBWay ZIP with corrected manufacturer BOMs"
+            git push origin HEAD:main
+          fi
