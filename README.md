@@ -8,6 +8,10 @@ Both routed boards pass fresh ERC and DRC with schematic parity, with zero viola
 
 This is a first prototype fabrication release, not a claim of physically validated performance. The owner has authorized ordinary turnkey assembly without mandatory custom factory qualification. Earlier engineering holds and the proposed factory acceptance contract are superseded for this prototype order; unperformed tests remain unperformed.
 
+## PCBWay BOM correction — December 1, 2026
+
+PCBWay requested complete sourcing BOMs for quote T-1C24W1098548A. The corrected grouped turnkey lists are [analog](manufacturing/pcbway/revB3/analog/PCBWay-BOM.csv) (67 fitted components) and [digital](manufacturing/pcbway/revB3/digital/PCBWay-BOM.csv) (27 fitted components). The initial R1 ZIP had insufficient vendor sourcing columns and should not be reused for BOM upload without replacement. PCBWay also flagged analog vias in solder pads; this separate assembly-process issue requires quote confirmation. See [order guide](docs/pcbway-order-guide.md).
+
 ## Owner workflow
 
 Order equal quantities of the two populated boards. Supply the straight-through PH-5 cable, SSD1306-compatible OLED with GND/VCC/SCL/SDA pin order, crystal, optical coupling and insulated enclosure. Connect with power removed, then use ordinary regulated 5 V USB-C and flash the [included B.3 firmware](firmware/README.md). No battery circuit or external programmer is required. Threshold sensitivity is adjustable and may require tuning after optical assembly.
