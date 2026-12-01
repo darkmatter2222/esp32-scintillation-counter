@@ -70,14 +70,38 @@ def build():
         if extensions != set(layers) or len(plots) != 13:
             raise ValueError(f"Incomplete fabrication plots for {board}")
         files[prefix + "Gerbers.zip"] = archive(plots)
-        with (folder / "BOM.csv").open(newline="") as source:
-            rows = csv.DictReader(source)
-            data = io.StringIO(newline="")
-            writer = csv.writer(data,lineterminator="\n")
-            writer.writerow(["Designator", "Quantity", "Manufacturer Part Number", "Value", "Package", "Side"])
-            for row in rows:
-                writer.writerow([row[k] for k in ("Designator", "Quantity", "MPN", "Value", "Footprint", "Side")])
-        files[prefix + "BOM.csv"] = data.getvalue().encode()
+        # PCBWay quote BOM has sourcing columns and groups repeated MPNs.
+        with (folder / "BOM.csv").open(newline="") as fd:
+            originals = {r["Designator"]: r for r in csv.DictReader(fd)}
+        vendor = folder / "PCBWay-BOM.csv"
+        with vendor.open(newline="") as fd:
+            groups = list(csv.DictReader(fd))
+        mandatory = {"Designator", "Quantity", "MFG Part Number", "Manufacturer",
+                     "Description", "Footprint", "Type (SMD/THT)", "Assembly Side"}
+        seen = set()
+        if not groups:
+            raise ValueError(f"Missing vendor BOM: {board}")
+        for item in groups:
+            if not mandatory.issubset(item) or any(not item[k].strip() for k in mandatory):
+                raise ValueError(f"Missing sourcing details: {board} {item}")
+            refs = [r.strip() for r in item["Designator"].split(",")]
+            if len(refs) != int(item["Quantity"]):
+                raise ValueError(f"Quantity vs references mismatch: {board} {item}")
+            for ref in refs:
+                if ref in seen or ref not in originals:
+                    raise ValueError(f"Duplicate/missing reference: {board} {ref}")
+                original = originals[ref]
+                if item["MFG Part Number"] != original["MPN"]:
+                    raise ValueError(f"MPN differs from CAD BOM: {board} {ref}")
+                if item["Assembly Side"] != {"front": "Top", "back": "Bottom"}[original["Side"]]:
+                    raise ValueError(f"Incorrect assembly side: {board} {ref}")
+                type_expected = "THT" if board == "digital" and ref == "J2" else "SMD"
+                if item["Type (SMD/THT)"] != type_expected:
+                    raise ValueError(f"Incorrect SMT/THT type: {board} {ref}")
+                seen.add(ref)
+        if seen != set(originals):
+            raise ValueError(f"Missing fitted references in vendor BOM: {board}")
+        files[prefix + "BOM.csv"] = vendor.read_bytes()
         files[prefix + "Centroid-mm.csv"] = (folder / "CPL.csv").read_bytes()
         docs = {p.name: p.read_bytes() for p in folder.glob("*.pdf")}
         docs["ASSEMBLY-NOTES.md"] = (ORDER / "TUNING-AND-ACCEPTANCE.md").read_bytes()
