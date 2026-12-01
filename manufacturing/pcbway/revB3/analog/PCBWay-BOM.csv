@@ -1,0 +1,50 @@
+Line,Designator,Quantity,MFG Part Number,Manufacturer,Description,Footprint,Type (SMD/THT),Assembly Side,Your Instructions / Notes
+1,"C1, C2",2,GRM188R71C225KE15D,Murata,2.2uF 16V,0603 / 1608 metric,SMD,Bottom,
+2,C3,1,GRM21BR71C475KA73L,Murata,4.7uF 16V,0805 / 2012 metric,SMD,Bottom,
+3,C4,1,GRM31CR71H475KA12L,Murata,4.7uF 50V,1206 / 3216 metric,SMD,Bottom,
+4,C5,1,GRM31CR71H105KA61L,Murata,1uF 50V,1206 / 3216 metric,SMD,Bottom,
+5,"C6, C7, C16",3,GRM188R71H104KA93D,Murata,100 nF multilayer ceramic capacitor,0603 / 1608 metric,SMD,Bottom,
+6,"C8, C9, C11",3,GRM188R71C104KA01D,Murata,100 nF multilayer ceramic capacitor,0603 / 1608 metric,SMD,Bottom,
+7,C10,1,GRM21BR71A106KE51L,Murata,10uF 10V,0805 / 2012 metric,SMD,Bottom,
+8,C12,1,EEE-FK1H470P,Panasonic,"47 uF, 50 V polarized SMD aluminum electrolytic capacitor","SMD aluminum electrolytic, 8 x 6.2 mm",SMD,Bottom,Observe polarized positive terminal orientation in assembly drawing.
+9,C13,1,GRM1885C1H102JA01D,Murata,1nF C0G,0603 / 1608 metric,SMD,Bottom,
+10,C14,1,GRM1885C1H100JA01D,Murata,10pF C0G,0603 / 1608 metric,SMD,Bottom,
+11,C15,1,GRM188R71C105KA12D,Murata,"1 uF, 16 V multilayer ceramic capacitor",0603 / 1608 metric,SMD,Bottom,
+12,C17,1,GRM188C71C475KE21D,Murata,4.7uF 16V X7S,0603 / 1608 metric,SMD,Bottom,
+13,C18,1,GRM1885C1H101JA01D,Murata,100pF C0G,0603 / 1608 metric,SMD,Bottom,
+14,"D1, D2",2,"PMEG4010BEA,115",Nexperia,40 V 1 A Schottky diode,SOD-323,SMD,Bottom,Observe diode cathode/polarity marks on assembly drawing.
+15,"D3, D4",2,"BAS70H,115",Nexperia,Schottky clamp diode,SOD-123F,SMD,Bottom,Observe diode cathode/polarity marks on assembly drawing.
+16,J1,1,B5B-PH-SM4-TB(LF)(SN),JST,JST PH 5-position SMT vertical connector,"JST PH vertical SMT, 5 positions, 2.00 mm pitch",SMD,Bottom,Board-side 2.00 mm pitch JST PH header. Cable/harness supplied separately. Orient per assembly drawing.
+17,L1,1,NRS4018T470MDGJ,Taiyo Yuden,47uH,NR40xx shielded SMD inductor,SMD,Bottom,
+18,Q1,1,MMBT3904LT1G,onsemi,OVP shutdown,SOT-23-3,SMD,Bottom,Observe pin-1/orientation in assembly drawing; no substitutions without approval.
+19,R1,1,RT0603BRD0731K6L,YAGEO,31.6k 0.1%,0603 / 1608 metric,SMD,Bottom,
+20,R2,1,RT0603BRD075K11L,YAGEO,5.11k 0.1%,0603 / 1608 metric,SMD,Bottom,
+21,R3,1,RT0603BRD072K43L,YAGEO,2.43k 0.1%,0603 / 1608 metric,SMD,Bottom,
+22,R4,1,CRCW25121K00FKEG,Vishay,1k 1W,2512 / 6332 metric,SMD,Bottom,
+23,R5,1,RC0603FR-07100RL,YAGEO,100R,0603 / 1608 metric,SMD,Bottom,
+24,"R6, R8",2,RC0603FR-07470RL,YAGEO,470R,0603 / 1608 metric,SMD,Bottom,
+25,R7,1,RC0603FR-0727KL,YAGEO,27k,0603 / 1608 metric,SMD,Bottom,
+26,R9,1,RT0603BRD0757K6L,YAGEO,57.6k 0.1%,0603 / 1608 metric,SMD,Bottom,
+27,R10,1,RT0603BRD0710K1L,YAGEO,10.1k 0.1%,0603 / 1608 metric,SMD,Bottom,
+28,"R11, R20, R21",3,RC0603FR-0710KL,YAGEO,10k,0603 / 1608 metric,SMD,Bottom,
+29,"R12, R16",2,RC0603FR-07100KL,YAGEO,100k,0603 / 1608 metric,SMD,Bottom,
+30,R13,1,RC0603FR-0747KL,YAGEO,47k,0603 / 1608 metric,SMD,Bottom,
+31,R14,1,RC0603FR-07220RL,YAGEO,220R,0603 / 1608 metric,SMD,Bottom,
+32,R15,1,RC0603FR-07330RL,YAGEO,330R,0603 / 1608 metric,SMD,Bottom,
+33,R17,1,RT0603BRD07100KL,YAGEO,100k 0.1%,0603 / 1608 metric,SMD,Bottom,
+34,R18,1,RT0603BRD0710KL,YAGEO,10k 0.1%,0603 / 1608 metric,SMD,Bottom,
+35,"R19, R25",2,RC0603FR-07470KL,YAGEO,470k,0603 / 1608 metric,SMD,Bottom,
+36,"R22, R23, R24, R27",4,RC0603FR-071KL,YAGEO,1k,0603 / 1608 metric,SMD,Bottom,
+37,R26,1,RC0603FR-0715KL,YAGEO,15k,0603 / 1608 metric,SMD,Bottom,
+38,R28,1,RC1206FR-07100RL,YAGEO,100R,1206 / 3216 metric,SMD,Bottom,
+39,R29,1,RC0603FR-071ML,YAGEO,1M,0603 / 1608 metric,SMD,Bottom,
+40,RV1,1,3224W-1-103E,Bourns,10k 12-turn threshold,Bourns 3224W SMD vertical potentiometer,SMD,Bottom,
+41,SW1,1,JS102011SABN,C&K,SPDT right-angle SMT gain slide switch,C&K JS102011 right-angle SMD SPDT,SMD,Bottom,"Specified MPN is SABN, while KiCad footprint filename says SAQN. Confirm manufacturer land pattern fits the exact SABN before assembly; no unapproved substitution."
+42,TH1,1,NTCS0603E3103FLT,Vishay,10k NTC,0603 / 1608 metric,SMD,Bottom,
+43,U1,1,TLV75533PDBVR,Texas Instruments,3.3V LDO,SOT-23-5,SMD,Bottom,Observe pin-1/orientation in assembly drawing; no substitutions without approval.
+44,U2,1,MAX5026EUT+T,Analog Devices (Maxim Integrated),High-voltage bias boost converter,SOT-23-6,SMD,Bottom,Observe pin-1/orientation in assembly drawing; no substitutions without approval.
+45,U3,1,MICROFC-60035-SMT-TR,onsemi,"6 mm active-area SiPM, SMT optical detector","onsemi MICROFC SMT, 7 x 7 mm, custom land pattern",SMD,Top,Front-side optical SiPM; assemble all four peripheral pads per drawing; protect optical window; do not coat or pot.
+46,U4,1,TLV3201AIDBVR,Texas Instruments,High-speed comparator/discriminator,SOT-23-5,SMD,Bottom,Observe pin-1/orientation in assembly drawing; no substitutions without approval.
+47,U5,1,TLV3012BIDBVR,Texas Instruments,Comparator with reference for overvoltage protection,SOT-23-6,SMD,Bottom,Observe pin-1/orientation in assembly drawing; no substitutions without approval.
+48,"U6, U7, U8, U9",4,LM4040AIM3-10.0/NOPB,Texas Instruments,10 V precision shunt voltage reference,SOT-23-3,SMD,Bottom,Observe pin-1/orientation in assembly drawing; no substitutions without approval.
+49,U10,1,OPA2320AIDR,Texas Instruments,Dual precision operational amplifier,"SOIC-8, 3.9 x 4.9 mm, 1.27 mm pitch",SMD,Bottom,Observe pin-1/orientation in assembly drawing; no substitutions without approval.
