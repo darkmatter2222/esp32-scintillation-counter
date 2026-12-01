@@ -1,0 +1,18 @@
+Line,Designator,Quantity,MFG Part Number,Manufacturer,Description,Footprint,Type (SMD/THT),Assembly Side,Your Instructions / Notes
+1,"C1, C7, C8",3,GRM188R71H104KA93D,Murata,100 nF multilayer ceramic capacitor,0603 / 1608 metric,SMD,Top,
+2,"C2, C3, C4, C5",4,GRM188R71C105KA12D,Murata,"1 uF, 16 V multilayer ceramic capacitor",0603 / 1608 metric,SMD,Top,
+3,C6,1,GRM188R71C104KA01D,Murata,100 nF multilayer ceramic capacitor,0603 / 1608 metric,SMD,Top,
+4,"D1, D2",2,"BAT54S,235",Nexperia,input clamp,SOT-23-3,SMD,Top,Observe diode cathode/polarity marks on assembly drawing.
+5,F1,1,1206L050YR,Littelfuse,500 mA hold resettable PPTC fuse,1206 / 3216 metric,SMD,Top,
+6,J1,1,B5B-PH-SM4-TB(LF)(SN),JST,JST PH 5-position SMT vertical connector,"JST PH vertical SMT, 5 positions, 2.00 mm pitch",SMD,Top,Board-side 2.00 mm pitch JST PH header. Cable/harness supplied separately. Orient per assembly drawing.
+7,J2,1,SSW-104-01-G-S,Samtec,4-position 2.54 mm vertical female socket,"Through-hole 1x4 female socket, 2.54 mm pitch",THT,Top,THROUGH-HOLE item. Install/solder 4-pin female OLED socket. OLED display is owner-supplied and not included.
+8,R1,1,CRCW25122K70FKEG,Vishay,2.7k,2512 / 6332 metric,SMD,Top,
+9,"R2, R3, R6",3,RC0603FR-07100KL,YAGEO,100k,0603 / 1608 metric,SMD,Top,
+10,R4,1,RC0603FR-07210KL,YAGEO,210k,0603 / 1608 metric,SMD,Top,
+11,R5,1,RC1206FR-0710KL,YAGEO,10k,1206 / 3216 metric,SMD,Top,
+12,"R7, R8",2,RC0603FR-074K7L,YAGEO,4.7k,0603 / 1608 metric,SMD,Top,
+13,R9,1,RC0603FR-071KL,YAGEO,1k,0603 / 1608 metric,SMD,Top,
+14,U1,1,113991114,Seeed Studio,Seeed Studio XIAO ESP32S3 standard module (unsoldered headers),"Seeed XIAO ESP32S3, 21 x 17.8 mm module",SMD,Top,Populate the whole XIAO ESP32S3 module onto carrier PCB; do not install the loose header pins; keep USB-C accessible.
+15,"U2, U3",2,TPS2553DBVR,Texas Instruments,Power distribution switch with programmable current limiting,SOT-23-6,SMD,Top,Observe pin-1/orientation in assembly drawing; no substitutions without approval.
+16,U4,1,LM4040AIM3-3.0/NOPB,Texas Instruments,3.0 V precision shunt voltage reference,SOT-23-3,SMD,Top,Observe pin-1/orientation in assembly drawing; no substitutions without approval.
+17,U5,1,TMUX1511PWR,Texas Instruments,4-channel analog switch with powered-off protection,"TSSOP-14, 4.4 mm body, 0.65 mm pitch",SMD,Top,Observe pin-1/orientation in assembly drawing; no substitutions without approval.
