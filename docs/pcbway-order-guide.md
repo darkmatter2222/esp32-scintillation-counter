@@ -1,6 +1,8 @@
-# PCBWay order guide — B.3 R1
+# PCBWay order guide — B.3 R1 (BOM correction, 1 December 2026)
 
-Use **Rev-B3-R1-PCBWay-Turnkey.zip**. Extract it first. Create two PCB + Assembly jobs with matching quantities. One complete counter needs one of each board.
+**PCBWay quote T-1C24W1098548A:** The original BOMs were not detailed enough for turnkey sourcing. The corrected quote BOMs are [analog](../manufacturing/pcbway/revB3/analog/PCBWay-BOM.csv) and [digital](../manufacturing/pcbway/revB3/digital/PCBWay-BOM.csv). They include manufacturer, exact MPN, grouped references, quantity per PCB, package, SMD/THT type and assembly notes. Copper-only testpoints and separately owner-supplied items are not assembly line items. Do not reuse the old six-column BOM files.
+
+Use **Rev-B3-R1-PCBWay-Turnkey.zip** only after its embedded BOMs have been regenerated. Extract it first. Create two PCB + Assembly jobs with matching quantities. One complete counter needs one of each board.
 
 | PCBWay upload field | Analog job | Digital job |
 |---|---|---|
@@ -19,7 +21,7 @@ Do not upload the outer kit as a Gerber ZIP. Firmware is for you to install afte
 | Copper | 1 oz | 1 oz |
 | Surface finish | ENIG | ENIG |
 | Solder mask / legend | Black / white | Black / white |
-| Via covering | Tented | Tented |
+| Via covering | PCBWay flagged vias inside analog solder pads; resin-fill decision pending | Tented |
 | Controlled impedance | No | No |
 | Parts sourcing | Turnkey | Turnkey |
 | Assembly sides | Both sides | Top side; includes through-hole OLED socket |
@@ -51,3 +53,7 @@ Centroid positions are millimetres, X positive right and Y negative downward rel
 No order has been submitted or paid. PCBWay's quote establishes component availability, price, and schedule.
 
 Sources checked 2026-11-30: [PCBWay manufacturing tolerances](https://www.pcbway.com/pcb_prototype/PCB_Manufacturing_tolerances.html), [Seeed XIAO documentation](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/).
+
+## Separate analog via-in-pad fabrication question
+
+PCBWay's December 1 engineering email flagged vias in solder pads on analog Gerbers W1098548AS1C23. It recommends resin filling to avoid solder paste wicking into vias and asks whether to fill all vias or just vias in pads. This is a **fabrication process decision**, not a BOM issue. Ask for the quote for **resin filling vias inside pads only**, and expand the scope only if PCBWay's DFM review requires it. Standard tenting alone does not resolve the reported assembly concern. Written approval of the processing option and updated fabrication quote is still required.
