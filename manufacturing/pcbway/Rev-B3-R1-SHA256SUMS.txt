@@ -1,2 +1,2 @@
-7fb1bcf3959ca6a90d13469e295ac1c78d2c731322a9bc2c95a02c3ace465642  Rev-B3-R1-PCBWay-Turnkey.zip
+5b73c34ea2e21c6e64aa43d85f4b434b9a5ebb11d6a762b0734babc70944d4d3  Rev-B3-R1-PCBWay-Turnkey.zip
 48800a81e08a7c65806ea255bf19c95d28496c6adf2b36a199554d8ddce4f083  revB3-firmware.zip
