@@ -50,7 +50,7 @@ The gain switch selects 11× or 21×. RV1 adjusts detection threshold; lowering 
 
 Centroid positions are millimetres, X positive right and Y negative downward relative to the CAD origin. Rotations and top/bottom fields are KiCad's exported convention; do not manually mirror the CSV. The bottom assembly PDF is already mirrored for a bottom-side view. Copper layer order is F.Cu, In1.Cu, In2.Cu, B.Cu; do not swap the inner files. Separate PTH and NPTH drill files are included. Assembly PDFs also show pin-1 and polarity references; PDF text maps are not component coordinates.
 
-No order has been submitted or paid. PCBWay's quote establishes component availability, price, and schedule.
+PCBWay has opened quotation/DFM inquiries for B.3 boards, including BOM quote T-1C24W1098548A and analog vias-in-pad reference W1098548AS1C23. Payment, build start and verified component availability have not been confirmed here; PCBWay's written revised quote establishes final pricing and process.
 
 Sources checked 2026-11-30: [PCBWay manufacturing tolerances](https://www.pcbway.com/pcb_prototype/PCB_Manufacturing_tolerances.html), [Seeed XIAO documentation](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/).
 
